@@ -1,0 +1,210 @@
+Summary for /Users/kieranclaessens/sgw-pentest-prep/capig_2_4_0_jars/infra-solutions.jar
+Decompiled with CFR 0.152
+
+
+com.facebook.business.cloudbridge.infra.solutions.updates.impl.gcp.UpdateRunner
+----------------------------
+
+runUpdate(com.facebook.business.cloudbridge.infra.solutions.BuiltinSolution java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.infra.solutions.updates.impl.gcp.GKESolutionUpdates
+----------------------------
+
+isAutomaticUpdateBlockEnabled(kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+isAutomaticUpdateBlocked(com.facebook.business.cloudbridge.infra.solutions.BuiltinSolution kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+runUpdate(com.facebook.business.cloudbridge.infra.solutions.BuiltinSolution java.lang.String boolean kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.infra.solutions.updates.SolutionUpdates$Result> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.infra.solutions.updates.impl.gcp.GCPSolutionVersionsResolver
+----------------------------
+
+getAvailableVersions(com.facebook.business.cloudbridge.infra.solutions.BuiltinSolution kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.infra.solutions.BuiltinSolutionVersion>> )
+  Unable to fully structure code
+getPendingUpdateVersion(com.facebook.business.cloudbridge.infra.solutions.BuiltinSolution kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.infra.solutions.BuiltinSolutionVersion> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.infra.solutions.updates.impl.gcp.GCPAutomaticUpdateManager
+----------------------------
+
+syncBuildTriggerStatus(java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+  Could not resolve type clashes
+setSolutionUpdatePlan(com.facebook.business.cloudbridge.infra.solutions.updates.SolutionUpdatePlan kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.infra.solutions.updates.SolutionUpdatePlan> )
+  Unable to fully structure code
+setSolutionUpdatePlans(java.util.List<com.facebook.business.cloudbridge.infra.solutions.updates.SolutionUpdatePlan> kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.infra.solutions.updates.SolutionUpdatePlan>> )
+  Unable to fully structure code
+sync(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.infra.solutions.updates.impl.gcp.BuildTopicConfigBucketProvider
+----------------------------
+
+getConfigEndpointUrl(kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+get(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.infra.solutions.updates.impl.gcp.BuildTopicConfig> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.infra.solutions.updates.impl.aws.eks.EKSAutomaticUpdateManager
+----------------------------
+
+sync(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [0[TRYBLOCK]], but top level block is 9[WHILELOOP]
+
+
+com.facebook.business.cloudbridge.infra.solutions.updates.impl.aws.LongRunningJobUpdateRunner
+----------------------------
+
+runUpdate(com.facebook.business.cloudbridge.infra.solutions.BuiltinSolution java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.infra.solutions.updates.impl.aws.CodebuildUpdateRunner
+----------------------------
+
+runUpdate(com.facebook.business.cloudbridge.infra.solutions.BuiltinSolution java.lang.String java.lang.String software.amazon.awssdk.services.codebuild.CodeBuildClient kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.infra.solutions.updates.impl.aws.CodeBuildEnvironmentVariables
+----------------------------
+
+getEnvironmentVariables(com.facebook.business.cloudbridge.infra.solutions.BuiltinSolution java.lang.String java.lang.String kotlin.coroutines.Continuation<? super java.util.List<software.amazon.awssdk.services.codebuild.model.EnvironmentVariable>> )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.facebook.business.cloudbridge.infra.solutions.updates.impl.aws.AWSSolutionVersionsResolver
+----------------------------
+
+getAvailableVersions(com.facebook.business.cloudbridge.infra.solutions.BuiltinSolution kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.infra.solutions.BuiltinSolutionVersion>> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.infra.solutions.updates.impl.aws.AWSSolutionUpdates
+----------------------------
+
+runUpdate(com.facebook.business.cloudbridge.infra.solutions.BuiltinSolution java.lang.String boolean kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.infra.solutions.updates.SolutionUpdates$Result> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [5[CASE], 3[SWITCH]], but top level block is 1[TRYBLOCK]
+
+
+com.facebook.business.cloudbridge.infra.solutions.updates.impl.VersionResolver
+----------------------------
+
+getUpdatePlanConfig(com.facebook.business.cloudbridge.infra.solutions.BuiltinSolution boolean kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.infra.solutions.updates.impl.UpdatePlanConfig> )
+  Unable to fully structure code
+getUpdateVersion(com.facebook.business.cloudbridge.infra.solutions.BuiltinSolution java.lang.String boolean kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.infra.solutions.updates.impl.UpdateVersion>> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.infra.solutions.updates.impl.UpdateUrlProvider
+----------------------------
+
+overrideUpdateUrl(kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+baseUrl(com.facebook.business.cloudbridge.infra.core.BuildType kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+getSolutionUpdateUrl(java.lang.String kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+getSolutionInstallUrl(java.lang.String com.facebook.business.cloudbridge.infra.core.BuildType kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.infra.solutions.updates.impl.UpdatePlanConfigProvider
+----------------------------
+
+get(com.facebook.business.cloudbridge.infra.solutions.BuiltinSolution kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.infra.solutions.updates.impl.UpdatePlanConfig> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.infra.solutions.updates.impl.SolutionUpdatesBase
+----------------------------
+
+update$suspendImpl(com.facebook.business.cloudbridge.infra.solutions.updates.impl.SolutionUpdatesBase com.facebook.business.cloudbridge.infra.solutions.BuiltinSolution java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.infra.solutions.updates.SolutionUpdates$Result> )
+  Unable to fully structure code
+updateAutomatic$suspendImpl(com.facebook.business.cloudbridge.infra.solutions.updates.impl.SolutionUpdatesBase kotlin.jvm.functions.Function3<? super com.facebook.business.cloudbridge.infra.solutions.BuiltinSolution, ? super java.lang.String, ? super kotlin.coroutines.Continuation<? super java.lang.Boolean>, ? extends java.lang.Object> kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.infra.solutions.updates.SolutionUpdates$Result> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.infra.solutions.updates.impl.AutomaticUpdateManagerBase
+----------------------------
+
+setSolutionUpdatePlanImpl(com.facebook.business.cloudbridge.infra.solutions.updates.SolutionUpdatePlan kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.infra.solutions.updates.SolutionUpdatePlan> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Extractable last case doesn't follow previous, and can't clone.
+getSolutionUpdatePlan$suspendImpl(com.facebook.business.cloudbridge.infra.solutions.updates.impl.AutomaticUpdateManagerBase com.facebook.business.cloudbridge.infra.solutions.BuiltinSolutionType kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.infra.solutions.updates.SolutionUpdatePlan> )
+  Unable to fully structure code
+setSolutionUpdatePlans$suspendImpl(com.facebook.business.cloudbridge.infra.solutions.updates.impl.AutomaticUpdateManagerBase java.util.List<com.facebook.business.cloudbridge.infra.solutions.updates.SolutionUpdatePlan> kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.infra.solutions.updates.SolutionUpdatePlan>> )
+  Unable to fully structure code
+getSolutionUpdatePlans$suspendImpl(com.facebook.business.cloudbridge.infra.solutions.updates.impl.AutomaticUpdateManagerBase java.util.List<? extends com.facebook.business.cloudbridge.infra.solutions.BuiltinSolutionType> kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.infra.solutions.updates.SolutionUpdatePlan>> )
+  Unable to fully structure code
+isAutomaticUpdateEnabled$suspendImpl(com.facebook.business.cloudbridge.infra.solutions.updates.impl.AutomaticUpdateManagerBase com.facebook.business.cloudbridge.infra.solutions.BuiltinSolutionType kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.infra.solutions.impl.SolutionsListImpl
+----------------------------
+
+getInstalledSolutions(kotlin.coroutines.Continuation<? super java.util.List<? extends com.facebook.business.cloudbridge.infra.solutions.BuiltinSolution>> )
+  Unable to fully structure code
+getInstalledSolutionsSortedByVersion(kotlin.coroutines.Continuation<? super java.util.List<? extends com.facebook.business.cloudbridge.infra.solutions.BuiltinSolution>> )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.facebook.business.cloudbridge.infra.solutions.impl.AddonSolutionsInstallationImpl
+----------------------------
+
+resolveInstallerLocation(java.lang.String kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+startInstallation(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.infra.solutions.AddonSolutionsInstallation$RESULT> )
+  Unable to fully structure code
+getInstallationResult(java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.infra.solutions.AddonSolutionsInstallation$RESULT> )
+  Unable to fully structure code
+setInstallationComplete(java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+handleExecutionResult(java.lang.String com.facebook.business.cloudbridge.infra.solutions.executor.Executor$ExecutionResult kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.infra.solutions.AddonSolutionsInstallation$RESULT> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [1[CASE]], but top level block is 4[SWITCH]
+
+
+com.facebook.business.cloudbridge.infra.solutions.executor.gcp.GCPExecutor
+----------------------------
+
+run(java.lang.String java.lang.String java.util.Map<java.lang.String, java.lang.String> java.util.Map<java.lang.String, ? extends java.lang.Object> java.time.Duration kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.infra.solutions.executor.Executor$ExecutionResult> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.infra.solutions.executor.gcp.CloudBuild
+----------------------------
+
+waitBuildComplete(java.lang.String java.time.Duration kotlin.coroutines.Continuation<? super com.google.cloudbuild.v1.Build$Status> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [0[TRYBLOCK]], but top level block is 7[WHILELOOP]
+
+
+com.facebook.business.cloudbridge.infra.solutions.executor.dual.DualExecutor
+----------------------------
+
+isForceLocalExecutorEnabled(kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+run(java.lang.String java.lang.String java.util.Map<java.lang.String, java.lang.String> java.util.Map<java.lang.String, ? extends java.lang.Object> java.time.Duration kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.infra.solutions.executor.Executor$ExecutionResult> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.infra.solutions.executor.aws.CodeBuild
+----------------------------
+
+waitBuildComplete(java.lang.String java.time.Duration kotlin.coroutines.Continuation<? super software.amazon.awssdk.services.codebuild.model.StatusType> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [0[TRYBLOCK]], but top level block is 8[CASE]
+
+
+com.facebook.business.cloudbridge.infra.solutions.executor.aws.AWSExecutor
+----------------------------
+
+run(java.lang.String java.lang.String java.util.Map<java.lang.String, java.lang.String> java.util.Map<java.lang.String, ? extends java.lang.Object> java.time.Duration kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.infra.solutions.executor.Executor$ExecutionResult> )
+  Unable to fully structure code

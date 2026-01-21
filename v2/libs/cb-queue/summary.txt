@@ -1,0 +1,11 @@
+Summary for /Users/kieranclaessens/sgw-pentest-prep/capig_2_4_0_jars/cb-queue.jar
+Decompiled with CFR 0.152
+
+
+com.facebook.business.cloudbridge.queue.GcpPubSubQueueService
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code

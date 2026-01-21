@@ -1,0 +1,101 @@
+Summary for /Users/kieranclaessens/sgw-pentest-prep/capig_2_4_0_jars/cb-domain-management.jar
+Decompiled with CFR 0.152
+
+
+com.facebook.business.cloudbridge.domainmanagement.noop.NoOpDomainHelper
+----------------------------
+
+getInstanceDomain(kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+getOptimalHostDomain(kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+getFallbackHostDomain(kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+getOptimalAndFallbackDomain(com.facebook.business.cloudbridge.datamodels.tenant.Tenant kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.domainmanagement.DomainHelper$OptimalAndFallbackDomain> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.domainmanagement.lcs.LCSDomainServiceImpl
+----------------------------
+
+getInstanceDomain(kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+isCloudflareEnabled(kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+getDomainSetupType(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.storage.config.dataobjects.DomainSetupTypeDTO> )
+  Unable to fully structure code
+isDefaultDomainEnabled(kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+getOptimalHostDomain(kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+getFallbackHostDomain(kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+getTenantDomainFromId(java.lang.String kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+getOptimalAndFallbackDomain(com.facebook.business.cloudbridge.datamodels.tenant.Tenant kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.domainmanagement.DomainHelper$OptimalAndFallbackDomain> )
+  Unable to fully structure code
+getControlPlaneDomain(kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+getStaticDomainForTenant(java.lang.String kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.domainmanagement.gcp.GCPDomainHelper
+----------------------------
+
+getInstanceDomain(kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+isCloudflareEnabled(kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+getDomainSetupType(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.storage.config.dataobjects.DomainSetupTypeDTO> )
+  Unable to fully structure code
+isDefaultDomainEnabled(kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+getOptimalHostDomain(kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+getFallbackHostDomain(kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+getTenantDomain(com.facebook.business.cloudbridge.datamodels.tenant.Tenant kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+  Could not resolve type clashes
+getTenantDomainFromId(java.lang.String kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+getOptimalAndFallbackDomain(com.facebook.business.cloudbridge.datamodels.tenant.Tenant kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.domainmanagement.DomainHelper$OptimalAndFallbackDomain> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.domainmanagement.eks.nlb.NLBDomainServiceImpl
+----------------------------
+
+getInstanceDomain(kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+getTenantDomainFromId(java.lang.String kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+getOptimalAndFallbackDomain(com.facebook.business.cloudbridge.datamodels.tenant.Tenant kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.domainmanagement.DomainHelper$OptimalAndFallbackDomain> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.domainmanagement.eks.alb.ALBDomainServiceImpl
+----------------------------
+
+getInstanceDomain(kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+isCloudflareEnabled(kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+getDomainSetupType(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.storage.config.dataobjects.DomainSetupTypeDTO> )
+  Unable to fully structure code
+isDefaultDomainEnabled(kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+getOptimalHostDomain(kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+getFallbackHostDomain(kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+getTenantDomain(com.facebook.business.cloudbridge.datamodels.tenant.Tenant kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+  Could not resolve type clashes
+getTenantDomainFromId(java.lang.String kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+getOptimalAndFallbackDomain(com.facebook.business.cloudbridge.datamodels.tenant.Tenant kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.domainmanagement.DomainHelper$OptimalAndFallbackDomain> )
+  Unable to fully structure code
+getStaticDomainForTenant(java.lang.String kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code

@@ -1,0 +1,156 @@
+Summary for /Users/kieranclaessens/sgw-pentest-prep/capig_2_4_0_jars/pipeline-sources-common.jar
+Decompiled with CFR 0.152
+
+
+com.facebook.business.cloudbridge.pipeline.source.util.DataSourceIdHelper
+----------------------------
+
+processWithContext(java.lang.String io.vertx.ext.web.RoutingContext boolean kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+getTenantId(java.lang.String kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+  Could not resolve type clashes
+getTenantStatus(java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.datamodel.tenant.TenantIdAndStatus> )
+  Unable to fully structure code
+  Could not resolve type clashes
+getDataSourceEnabled(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+validateId(java.lang.String boolean kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.pipeline.source.util.DataSourceIdValidationResult> )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.facebook.business.cloudbridge.pipeline.source.util.BlockedEventTypesHelper
+----------------------------
+
+getBlockedEventTypesForDataSource(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super java.util.List<java.lang.String>> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.pipeline.source.gatewayWhatsapp.GatewayWhatsAppManager
+----------------------------
+
+createDataSource(java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.storage.config.dataobjects.DataSourceConfig> )
+  Unable to fully structure code
+fetchWhatsAppConfig(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.pipeline.source.gatewayWhatsapp.vos.GatewayWhatsAppConfigVO> )
+  Unable to fully structure code
+updateConfig(java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String java.util.List<com.facebook.business.cloudbridge.pipeline.source.model.WhatsAppKeywordConfig> kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.pipeline.source.gatewayWhatsapp.vos.GatewayWhatsAppConfigVO> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.pipeline.source.gatewayWebhook.GenericWebhookManager
+----------------------------
+
+createDataSource(java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String boolean java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.storage.config.dataobjects.DataSourceConfig> )
+  Unable to fully structure code
+updateConfig(java.lang.String java.lang.String java.lang.String java.lang.String java.lang.Boolean java.lang.String java.lang.String java.util.Map<java.lang.String, ? extends java.lang.Object> kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.pipeline.source.gatewayWebhook.vos.GenericWebhookConfigVO> )
+  Unable to fully structure code
+fetchWebhookConfig(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.pipeline.source.gatewayWebhook.vos.GenericWebhookConfigVO> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.pipeline.source.customEventMapping.CustomEventMapper
+----------------------------
+
+getCustomEventMappingFromId(java.lang.String kotlin.coroutines.Continuation<? super java.util.List<kotlin.Pair<java.lang.String, java.lang.String>>> )
+  Unable to fully structure code
+createServerSideEventFromPayload(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.service.eventbridge.data.ServerSideEvent> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.pipeline.source.ahSdk.AppConfigMetaClient
+----------------------------
+
+loadSkanConversionBitsConfig(java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.pipeline.source.ahSdk.ConversionBitsConfig> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.pipeline.source.ahSdk.AhSdkService
+----------------------------
+
+createDataSource(java.lang.String java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.storage.config.dataobjects.DataSourceConfig> )
+  Unable to fully structure code
+fetchSdkConfig(java.lang.String java.lang.String java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.pipeline.source.ahSdk.vos.AhSdkConfigVO> )
+  Unable to fully structure code
+getStorageConfig(java.lang.String java.lang.String java.lang.String java.lang.String boolean kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.pipeline.source.model.AppSdkStorageConfig> )
+  Unable to fully structure code
+getDiagnosticConfig(java.lang.String java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.pipeline.source.model.AppSdkDiagnosticConfig> )
+  Unable to fully structure code
+refreshConfig(java.lang.String java.lang.String com.facebook.business.cloudbridge.storage.config.dataobjects.MetaCAPIConfig kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+updateConfig(java.lang.String java.lang.String java.lang.String java.lang.String com.facebook.business.cloudbridge.pipeline.source.ahSdk.vos.AhSdkConfigUpdateVO com.facebook.business.cloudbridge.storage.config.dataobjects.MetaCAPIConfig kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.pipeline.source.ahSdk.vos.AhSdkConfigVO> )
+  Unable to fully structure code
+getStorageConfigByVersion$signals_cloudbridge_v2_pipeline_sources_pipeline_sources_common_jar_java17(java.lang.String java.lang.String java.lang.String boolean kotlin.coroutines.Continuation<? super kotlin.Pair<com.facebook.business.cloudbridge.storage.config.dataobjects.DataSourceConfig, com.facebook.business.cloudbridge.pipeline.source.model.AppSdkStorageConfig>> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.pipeline.source.ahSdk.AhSdkConfigMetaClient
+----------------------------
+
+reportAppLinkSetupStatus(com.facebook.business.cloudbridge.storage.config.dataobjects.MetaCAPIConfig boolean kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.pipeline.source.ahSdk.AHSDKConfigHelper
+----------------------------
+
+toPersistenceEntity(com.facebook.business.cloudbridge.pipeline.source.model.AppSdkStorageConfig com.facebook.business.cloudbridge.pipeline.source.ahSdk.vos.AhSdkConfigUpdateVO java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.pipeline.source.model.AppSdkStorageConfig> )
+  Unable to fully structure code
+loadSkanConversionBitsConfig(com.facebook.business.cloudbridge.pipeline.source.model.AppSdkStorageConfig java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+loadConversionBits(java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.pipeline.source.ahSdk.ConversionBitsConfig> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.pipeline.source.ahPixel.MetaPixelConfigClient
+----------------------------
+
+loadMetaPixelConfigs(java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.storage.config.dataobjects.MetaPixelConfig> )
+  Unable to fully structure code
+  Could not resolve type clashes
+loadEstRules-gIAlu-s(java.lang.String kotlin.coroutines.Continuation<? super kotlin.Result<? extends java.util.List<com.facebook.business.cloudbridge.storage.config.dataobjects.EventRuleGroups>>> )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.facebook.business.cloudbridge.pipeline.source.ahPixel.AhPixelService
+----------------------------
+
+createDataSource(java.lang.String java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.storage.config.dataobjects.DataSourceConfig> )
+  Unable to fully structure code
+getAHPixel(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.pipeline.source.ahPixel.vos.AhPixelConfigVO> )
+  Unable to fully structure code
+getStorageConfig(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.storage.config.dataobjects.AHPixelStorageConfig> )
+  Unable to fully structure code
+getPluginScripts(java.lang.String java.lang.String boolean boolean kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+updateConfig(java.lang.String java.lang.String com.facebook.business.cloudbridge.pipeline.source.ahPixel.vos.AhPixelConfigUpdateVO kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.pipeline.source.ahPixel.vos.AhPixelConfigVO> )
+  Unable to fully structure code
+updateMetaCAPIConfig(java.lang.String java.lang.String java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+saveConfig(java.lang.String java.lang.String com.facebook.business.cloudbridge.storage.config.dataobjects.AHPixelStorageConfig kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.pipeline.source.ahPixel.vos.AhPixelConfigVO> )
+  Unable to fully structure code
+importFromMetaPixel(java.lang.String java.lang.String java.lang.String boolean boolean kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.pipeline.source.ahPixel.vos.AhPixelMigrationResultVO> )
+  Unable to fully structure code
+  Could not resolve type clashes
+updateESTRule(java.lang.String java.lang.String java.lang.String com.facebook.business.cloudbridge.storage.config.dataobjects.IWLRuleEventType java.lang.String kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+updateIWLParameter(java.lang.String java.lang.String java.lang.String java.lang.String com.facebook.business.cloudbridge.storage.config.dataobjects.IWLParameterExtractor com.facebook.business.cloudbridge.storage.config.dataobjects.IWLExtractorConfig com.facebook.business.cloudbridge.storage.config.dataobjects.IWLRuleEventType java.lang.String kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+deleteESTRules(java.lang.String java.lang.String java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+deleteIWLParameter(java.lang.String java.lang.String java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+addNewESTRule(java.lang.String java.lang.String com.facebook.business.cloudbridge.storage.config.dataobjects.IWLRuleEventType java.lang.String java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.pipeline.source.ahPixel.vos.EventRuleGroupVO> )
+  Unable to fully structure code
+addNewIWLParam(java.lang.String java.lang.String java.lang.String com.facebook.business.cloudbridge.storage.config.dataobjects.IWLParameterExtractor com.facebook.business.cloudbridge.storage.config.dataobjects.IWLExtractorConfig com.facebook.business.cloudbridge.storage.config.dataobjects.IWLRuleEventType java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.storage.config.dataobjects.IWLParameter> )
+  Unable to fully structure code
+loadAndValidateSourceAndStorageConfig$signals_cloudbridge_v2_pipeline_sources_pipeline_sources_common_jar_java17(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super kotlin.Pair<com.facebook.business.cloudbridge.storage.config.dataobjects.DataSourceConfig, com.facebook.business.cloudbridge.storage.config.dataobjects.AHPixelStorageConfig>> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.pipeline.source.ahPixel.AhPixelConfigSgwDbManager
+----------------------------
+
+loadSourceAndStorageConfig(java.lang.String java.lang.String boolean kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.pipeline.source.ahPixel.SourceAndStorageConfig> )
+  Unable to fully structure code

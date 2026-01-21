@@ -1,0 +1,107 @@
+Summary for /Users/kieranclaessens/sgw-pentest-prep/capig_2_4_0_jars/audience.jar
+Decompiled with CFR 0.152
+
+
+com.facebook.business.storage.daos.impl.StorageTableCreatorImpl
+----------------------------
+
+createTables(java.util.List<com.facebook.business.audience.infra.db.Table> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.audience.managers.impls.AudienceRuleMatcher
+----------------------------
+
+isMatchedByRule(com.facebook.business.audience.dos.AudienceRuleDO com.facebook.business.audience.dos.AudienceRecordDO com.facebook.business.audience.dos.AudienceRecordDO )
+  Unable to fully structure code
+
+
+com.facebook.business.audience.managers.impls.AudienceRuleManagerImpl
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.audience.daos.impl.AudienceDaoImpl
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+optimizeAudienceStorage(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.audience.consumer.services.impls.AudienceConsumerServiceImpl
+----------------------------
+
+triggerConsumerJob(java.lang.String java.lang.String com.facebook.business.audience.consumer.vos.ConsumerJobSourceTypeVO kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+processRuleForConsumer(com.facebook.business.audience.consumer.vos.AudienceConsumerVO java.lang.String com.facebook.business.audience.consumer.vos.ConsumerJobSourceTypeVO kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.audience.consumer.managers.impls.MetaAudienceConsumerPublishManagerImpl
+----------------------------
+
+publishAudience(java.lang.String java.lang.String com.facebook.business.audience.vos.PaginatedAudienceVO kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+createAndSaveCustomAudience(java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+ensureCAToSAccepted(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+validateSetup(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+setupConsumerDestination(java.lang.String java.lang.String com.facebook.business.audience.vos.AudienceConsumerConfig kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+
+
+com.facebook.business.audience.consumer.managers.impls.AudienceConsumerPublishManagerImpl
+----------------------------
+
+publishAudience(java.lang.String java.lang.String com.facebook.business.audience.vos.PaginatedAudienceVO kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.audience.consumer.client.DfcaApiClient
+----------------------------
+
+checkCAToS(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.audience.consumer.client.DfcaApiResponse<java.lang.Boolean>> )
+  Unable to fully structure code
+acceptCAToS(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.audience.consumer.client.DfcaApiResponse<java.lang.Boolean>> )
+  Unable to fully structure code
+createCustomAudience(java.lang.String java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.audience.consumer.client.DfcaApiResponse<java.lang.String>> )
+  Unable to fully structure code
+updateAudience(java.lang.String java.lang.String java.util.List<com.facebook.business.audience.consumer.vos.MetaAudienceRecordVO> io.vertx.core.json.JsonObject io.vertx.core.http.HttpMethod kotlin.coroutines.Continuation<? super com.facebook.business.audience.consumer.client.DfcaApiResponse<java.lang.Boolean>> )
+  Unable to fully structure code
+deleteCustomAudience(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.audience.consumer.client.DfcaApiResponse<java.lang.Boolean>> )
+  Unable to fully structure code
+checkCustomAudienceStatus(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.audience.consumer.client.DfcaApiResponse<java.lang.Boolean>> )
+  Unable to fully structure code
+executeRequest(java.lang.String java.lang.String java.util.Map<java.lang.String, java.lang.String> io.vertx.core.json.JsonObject io.vertx.core.http.HttpMethod kotlin.coroutines.Continuation<? super com.facebook.business.audience.consumer.client.DfcaApiResponse<io.vertx.ext.web.client.HttpResponse<io.vertx.core.buffer.Buffer>>> )
+  Unable to fully structure code
+
+
+com.facebook.business.audience.consumer.client.AudienceConsumerApiClient
+----------------------------
+
+updateAudience(java.lang.String java.lang.String io.vertx.core.http.HttpMethod java.util.List<com.facebook.business.audience.vos.AudienceRecordVO> java.lang.String com.facebook.business.audience.consumer.vos.CustomPublisherStatusConfig com.facebook.business.cloudbridge.storage.config.dataobjects.AuthType java.util.Map<java.lang.String, java.lang.String> kotlin.coroutines.Continuation<? super com.facebook.business.audience.consumer.client.AudienceConsumerApiResponse<java.lang.Boolean>> )
+  Unable to fully structure code
+executeRequest(java.lang.String java.lang.String io.vertx.core.json.JsonObject io.vertx.core.http.HttpMethod com.facebook.business.cloudbridge.storage.config.dataobjects.AuthType java.util.Map<java.lang.String, java.lang.String> kotlin.coroutines.Continuation<? super com.facebook.business.audience.consumer.client.AudienceConsumerApiResponse<io.vertx.ext.web.client.HttpResponse<io.vertx.core.buffer.Buffer>>> )
+  Unable to fully structure code
+addAuth(java.lang.String com.facebook.business.cloudbridge.storage.config.dataobjects.AuthType java.util.Map<java.lang.String, java.lang.String> io.vertx.ext.web.client.HttpRequest<io.vertx.core.buffer.Buffer> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code

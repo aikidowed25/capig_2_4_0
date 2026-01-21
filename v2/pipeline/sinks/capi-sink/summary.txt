@@ -1,0 +1,54 @@
+Summary for /Users/kieranclaessens/sgw-pentest-prep/capig_2_4_0_jars/capi-sink.jar
+Decompiled with CFR 0.152
+
+
+com.meta.business.cloudbridge.service.pipeline.PipelineServiceCAPIPublisherFactory
+----------------------------
+
+getPublisher(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.service.eventbridge.pipeline.EventsPublisher> )
+  Unable to fully structure code
+getPublisherInternal(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.service.eventbridge.pipeline.EventsPublisher> )
+  Unable to fully structure code
+
+
+com.meta.business.cloudbridge.service.pipeline.PartnerAgentService
+----------------------------
+
+getNormalizedPartnerName(kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+getPartnerAgent(kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+
+
+com.meta.business.cloudbridge.service.pipeline.ConversionsApiTestEventPublisher
+----------------------------
+
+publish(com.facebook.business.cloudbridge.service.eventbridge.data.ProcessableEvent java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+createRequestBody(java.util.List<? extends io.vertx.core.json.JsonObject> com.facebook.business.cloudbridge.storage.config.dataobjects.MetaCAPIConfig java.lang.String kotlin.coroutines.Continuation<? super io.vertx.core.json.JsonObject> )
+  Unable to fully structure code
+
+
+com.meta.business.cloudbridge.service.pipeline.ConversionsApiSingleDestPublisher
+----------------------------
+
+publish(java.util.List<com.facebook.business.cloudbridge.service.eventbridge.data.ProcessableEvent> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [15[SWITCH], 20[CASE]], but top level block is 5[TRYBLOCK]
+processPublishFailure(io.vertx.ext.web.client.HttpResponse<io.vertx.core.buffer.Buffer> java.util.List<com.facebook.business.cloudbridge.service.eventbridge.data.ProcessableEvent> java.lang.String java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+logFailedEventsPayload(java.util.List<com.facebook.business.cloudbridge.service.eventbridge.data.ProcessableEvent> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.meta.business.cloudbridge.service.pipeline.ConversionsAPIMultiDestPublisher
+----------------------------
+
+consume(com.facebook.business.pipeline.api.vos.PipelineDataRequestVO kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+process(com.facebook.business.pipeline.api.vos.PipelineDataRequestVO kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.service.eventbridge.data.ProcessableEvent>> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [0[TRYBLOCK], 1[TRYBLOCK]], but top level block is 13[WHILELOOP]
+processWithProcessors(com.facebook.business.cloudbridge.service.eventbridge.data.ProcessableEvent kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.service.eventbridge.data.ProcessableEvent>> )
+  Unable to fully structure code
+getProcessors$signals_cloudbridge_v2_pipeline_sinks_capi_sink_jar_java17(boolean kotlin.coroutines.Continuation<? super java.util.List<? extends com.facebook.business.pipeline.api.PipelineSinkProcessor>> )
+  Unable to fully structure code

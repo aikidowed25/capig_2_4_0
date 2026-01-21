@@ -1,0 +1,96 @@
+Summary for /Users/kieranclaessens/sgw-pentest-prep/capig_2_4_0_jars/ah-integrity-processor.jar
+Decompiled with CFR 0.152
+
+
+com.facebook.business.cloudbridge.dataplane.processors.CCRuleEvaluateProcessor
+----------------------------
+
+process(com.facebook.business.cloudbridge.service.eventbridge.data.ProcessableEvent kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.service.eventbridge.data.ProcessableEvent>> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.dataplane.processors.AhintegrityProcessorUtil
+----------------------------
+
+getPixelId(com.facebook.business.cloudbridge.service.eventbridge.data.ProcessableEvent kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+  Could not resolve type clashes
+getMetaPixelIntegrityConfig(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+getAppIntegrityData(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super io.vertx.core.json.JsonArray> )
+  Unable to fully structure code
+  Could not resolve type clashes
+getCachedPixelIntegrityResponse(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+getCachedIntegrityAppResponse(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super io.vertx.core.json.JsonArray> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.dataplane.processors.AhUnwantedEventNameBlockingProcessor
+----------------------------
+
+process(com.facebook.business.cloudbridge.service.eventbridge.data.ProcessableEvent kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.service.eventbridge.data.ProcessableEvent>> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [7[CASE], 5[SWITCH]], but top level block is 1[TRYBLOCK]
+getUnwantedEventNameFromPixelConfig(java.lang.String kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+blockUnwantedEventNameForPixel(com.facebook.business.cloudbridge.service.eventbridge.data.ProcessableEvent kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+getUnwantedEventNamesForApp(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super io.vertx.core.json.JsonArray> )
+  Unable to fully structure code
+blockUnwantedEventNameForApp(com.facebook.business.cloudbridge.service.eventbridge.data.ServerSideEvent java.lang.String java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.dataplane.processors.AhUnwantedDataFilteringProcessor
+----------------------------
+
+process(com.facebook.business.cloudbridge.service.eventbridge.data.ProcessableEvent kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.service.eventbridge.data.ProcessableEvent>> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [5[CASE], 3[SWITCH]], but top level block is 1[TRYBLOCK]
+getUnwantedDataFromPixelConfig(java.lang.String kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+removeUnwantedParamForPixel(com.facebook.business.cloudbridge.service.eventbridge.data.ProcessableEvent kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+  Could not resolve type clashes
+getUnwantedDataForSdk(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super io.vertx.core.json.JsonArray> )
+  Unable to fully structure code
+removeUnwantedParamForSDK(com.facebook.business.cloudbridge.service.eventbridge.data.ServerSideEvent java.lang.String java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.dataplane.processors.AhUnverifiedEventBlockingProcessor
+----------------------------
+
+process(com.facebook.business.cloudbridge.service.eventbridge.data.ProcessableEvent kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.service.eventbridge.data.ProcessableEvent>> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [7[CASE], 5[SWITCH]], but top level block is 1[TRYBLOCK]
+getUnverifiedEventDataFromPixelConfig(java.lang.String kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+blockUnverifiedEventNamesForPixel(com.facebook.business.cloudbridge.service.eventbridge.data.ProcessableEvent kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+getUnverifiedEventNamesForApp(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super io.vertx.core.json.JsonArray> )
+  Unable to fully structure code
+blockUnverifiedEventNamesForApp(com.facebook.business.cloudbridge.service.eventbridge.data.ServerSideEvent java.lang.String java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.dataplane.processors.AhProhibitedSourceBlockingProcessor
+----------------------------
+
+process(com.facebook.business.cloudbridge.service.eventbridge.data.ProcessableEvent kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.service.eventbridge.data.ProcessableEvent>> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [7[CASE], 5[SWITCH]], but top level block is 1[TRYBLOCK]
+getProhibitedSourceDataFromPixelConfig(java.lang.String kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+blockProhibitedSourcesForPixel(com.facebook.business.cloudbridge.service.eventbridge.data.ProcessableEvent kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+getProhibitedSourcesForSdk(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+blockProhibitedSourcesForApp(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.dataplane.processors.AhIntegrityPayloadBlockingProcessor
+----------------------------
+
+process(com.facebook.business.cloudbridge.service.eventbridge.data.ProcessableEvent kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.service.eventbridge.data.ProcessableEvent>> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [1[TRYBLOCK]], but top level block is 13[WHILELOOP]
+isPixelBlockedByIntegrityRule(java.lang.String java.lang.String java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code

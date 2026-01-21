@@ -1,0 +1,34 @@
+Summary for /Users/kieranclaessens/sgw-pentest-prep/capig_2_4_0_jars/file-event-source.jar
+Decompiled with CFR 0.152
+
+
+com.facebook.business.cloudbridge.dataplane.FileEventsHandler
+----------------------------
+
+featureEnabled$signals_cloudbridge_v2_pipeline_sources_file_event_source_jar_java17(kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+handleSuspend(java.lang.String java.lang.String boolean kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+processFile(java.lang.String com.facebook.business.cloudbridge.infra.core.storage.CloudStorageService java.lang.String java.lang.String boolean kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Started 3 blocks at once
+processRow$signals_cloudbridge_v2_pipeline_sources_file_event_source_jar_java17(java.util.Map<java.lang.String, java.lang.String> java.lang.String java.util.Set<java.lang.String> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+checkPixelToUse(java.lang.String kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+buildPipelineDataRequest(com.facebook.business.cloudbridge.service.eventbridge.data.ServerSideEvent java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.pipeline.api.vos.PipelineDataRequestVO> )
+  Unable to fully structure code
+sendRowsAsServerEvents$signals_cloudbridge_v2_pipeline_sources_file_event_source_jar_java17(java.util.Map<java.lang.String, java.lang.String> java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+generateCredString$signals_cloudbridge_v2_pipeline_sources_file_event_source_jar_java17(com.facebook.business.cloudbridge.storage.config.dataobjects.FileEventSourceTenantAwareConfig java.lang.String kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+rowToProcessableEvent$signals_cloudbridge_v2_pipeline_sources_file_event_source_jar_java17(java.util.Map<java.lang.String, java.lang.String> java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.service.eventbridge.data.ProcessableEvent> )
+  Unable to fully structure code
+sendServerSideEvents$signals_cloudbridge_v2_pipeline_sources_file_event_source_jar_java17(java.util.List<com.facebook.business.cloudbridge.service.eventbridge.data.ServerSideEvent> java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+handleAllTenants$signals_cloudbridge_v2_pipeline_sources_file_event_source_jar_java17(java.lang.String boolean kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+  Could not resolve type clashes

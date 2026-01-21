@@ -1,0 +1,97 @@
+Summary for /Users/kieranclaessens/sgw-pentest-prep/capig_2_4_0_jars/v2-common-telemetry.jar
+Decompiled with CFR 0.152
+
+
+com.facebook.business.cloudbridge.telemetry.web.TelemetryPublisher
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+  Could not resolve type clashes
+publish(io.vertx.core.json.JsonObject kotlin.coroutines.Continuation<? super io.vertx.ext.web.client.HttpResponse<io.vertx.core.buffer.Buffer>> )
+  Unable to fully structure code
+getPublishUrl(kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.telemetry.web.TelemetryLoggingHandler
+----------------------------
+
+handleCoro(io.vertx.ext.web.RoutingContext kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.telemetry.web.LoggerProcessor
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+processTelemetryBatch(java.util.List<? extends io.vertx.core.json.JsonObject> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+getMessage(java.util.List<? extends io.vertx.core.json.JsonObject> kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.commons.activeTelemetry.TelemetryMessage<java.util.List<io.vertx.core.json.JsonObject>>> )
+  Unable to fully structure code
+publish(io.vertx.core.json.JsonArray kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+publishStream(kotlinx.coroutines.flow.Flow<? extends io.vertx.core.json.JsonObject> kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+emit(io.vertx.core.json.JsonObject kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.telemetry.util.web.GetPixelsForAllTenantsKt
+----------------------------
+
+getPixelsForAllTenants(java.util.List<java.lang.String> com.facebook.business.cloudbridge.dao.datasource.DataSourceDbDaoCacheWrapper kotlin.coroutines.Continuation<? super java.util.List<java.lang.String>> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.telemetry.util.web.GetBusinessIdsForAllTenantsKt
+----------------------------
+
+getBusinessIdsForAllTenants(java.util.List<java.lang.String> com.facebook.business.cloudbridge.dao.datadestination.DataDestinationDbDaoCacheWrapper kotlin.coroutines.Continuation<? super java.util.List<java.lang.String>> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.telemetry.pixel.PixelSdkProflingTelemetryPublisher
+----------------------------
+
+log(io.vertx.core.json.JsonObject java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.telemetry.pixel.PixelSdkProfilingTelemetryProcessor
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+processBatchData(java.util.List<? extends io.vertx.core.json.JsonObject> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.telemetry.app.AppInstrumentTelemetryProcessor
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+processBatch(java.util.List<? extends io.vertx.core.json.JsonObject> java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+processTelemetryData(io.vertx.core.json.JsonObject kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+processCrashData(io.vertx.core.json.JsonObject kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+getTelemetryMessage(io.vertx.core.json.JsonObject java.util.List<java.lang.String> kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.commons.activeTelemetry.TelemetryMessage<io.vertx.core.json.JsonObject>> )
+  Unable to fully structure code
+getTargetId(java.lang.String kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.facebook.business.cloudbridge.telemetry.InfraTelemetryPublisher
+----------------------------
+
+log(com.facebook.business.cloudbridge.telemetry.InfraEvent kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [6[CASE], 3[SWITCH]], but top level block is 2[TRYBLOCK]
+logFunnelEvent(com.facebook.business.cloudbridge.telemetry.FunnelEvent kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [6[CASE], 3[SWITCH]], but top level block is 2[TRYBLOCK]

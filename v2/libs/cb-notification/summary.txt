@@ -1,0 +1,17 @@
+Summary for /Users/kieranclaessens/sgw-pentest-prep/capig_2_4_0_jars/cb-notification.jar
+Decompiled with CFR 0.152
+
+
+com.facebook.business.cloudbridge.notification.NotificationServiceImpl
+----------------------------
+
+getNotificationsImpl(com.facebook.business.cloudbridge.notification.NotificationFilter com.facebook.business.cloudbridge.common.PaginationInput kotlin.jvm.functions.Function1<? super com.facebook.business.cloudbridge.storage.config.dataobjects.NotificationSeverity, ? extends java.util.List<java.lang.String>> boolean kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.common.EntityPage<com.facebook.business.cloudbridge.notification.Notification>> )
+  Unable to fully structure code
+executeWithTracking(com.facebook.business.cloudbridge.notification.NotificationFilter kotlin.jvm.functions.Function1<? super kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.common.EntityPage<Notification>>, ? extends java.lang.Object> kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.common.EntityPage<Notification>> )
+  Unable to fully structure code
+batchDismissNotifications(java.util.List<com.facebook.business.cloudbridge.notification.Notification> kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.notification.NotificationResult>> )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+filterNotificationsForAgencyUser(com.facebook.business.cloudbridge.common.EntityPage<com.facebook.business.cloudbridge.config.access.NotificationConfigEntry> kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.common.EntityPage<com.facebook.business.cloudbridge.config.access.NotificationConfigEntry>> )
+  Unable to fully structure code

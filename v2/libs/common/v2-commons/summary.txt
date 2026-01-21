@@ -1,0 +1,52 @@
+Summary for /Users/kieranclaessens/sgw-pentest-prep/capig_2_4_0_jars/v2-commons.jar
+Decompiled with CFR 0.152
+
+
+com.meta.business.cloudbridge.util.PipelineUtilsKt
+----------------------------
+
+requestWithRetry(int kotlin.jvm.functions.Function1<? super java.lang.Integer, java.lang.Boolean> long kotlin.jvm.functions.Function0<kotlin.Unit> kotlin.jvm.functions.Function0<? extends io.vertx.core.Future<io.vertx.ext.web.client.HttpResponse<io.vertx.core.buffer.Buffer>>> kotlin.coroutines.Continuation<? super io.vertx.ext.web.client.HttpResponse<io.vertx.core.buffer.Buffer>> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.commons.web.WebRequestScreenerImpl
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+emit(java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.commons.web.UrlValidator
+----------------------------
+
+isUrlAccessible(java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.commons.web.GraphApiClient
+----------------------------
+
+post(java.lang.String java.util.Map<java.lang.String, java.lang.String> kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.commons.web.DNSValidator
+----------------------------
+
+aaaaValidation(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.commons.web.DNSValidator$CnameStatus> )
+  Unable to fully structure code
+isCnameValid(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+dnsValidation(java.lang.String java.lang.String com.facebook.business.cloudbridge.commons.web.DNSRecordType kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.commons.web.DNSValidator$CnameStatus> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [8[SWITCH], 10[CASE]], but top level block is 1[TRYBLOCK]
+isValidDNS(java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.commons.update.UpdateChecker
+----------------------------
+
+isEligibleForUpdate(java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.commons.update.RolloutConfigResponse> )
+  Unable to fully structure code

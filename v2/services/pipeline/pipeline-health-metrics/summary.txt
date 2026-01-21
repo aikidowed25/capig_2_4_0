@@ -1,0 +1,24 @@
+Summary for /Users/kieranclaessens/sgw-pentest-prep/capig_2_4_0_jars/pipeline-health-metrics.jar
+Decompiled with CFR 0.152
+
+
+com.facebook.business.pipeline.health.PipelineHealthMetricsService
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+getPipelineMetricsLookback(java.lang.String kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.storage.config.dataobjects.PipelineHealthMetricsConfig>> )
+  Unable to fully structure code
+upsertPipelineMetrics(com.facebook.business.cloudbridge.storage.config.dataobjects.PipelineConfig com.facebook.business.cloudbridge.metricsAggregators.data.RangeVectorResponse kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+prunePipelineMetrics(com.facebook.business.cloudbridge.storage.config.dataobjects.PipelineConfig kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+fetchMetricsData(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.metricsAggregators.data.RangeVectorResponse> )
+  Unable to fully structure code
+fetchEventCounts(java.util.List<java.lang.String> java.lang.String kotlin.coroutines.Continuation<? super java.lang.Long> )
+  Unable to fully structure code

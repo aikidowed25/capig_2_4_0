@@ -1,0 +1,37 @@
+Summary for /Users/kieranclaessens/sgw-pentest-prep/capig_2_4_0_jars/plugin-manager.jar
+Decompiled with CFR 0.152
+
+
+com.facebook.cloudbridge.plugin.PluginStatusManager
+----------------------------
+
+enableOutBoundPlugins(io.vertx.ext.web.RoutingContext kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+
+
+com.facebook.cloudbridge.plugin.PluginMutation
+----------------------------
+
+update(boolean boolean io.vertx.ext.web.RoutingContext kotlin.coroutines.Continuation<? super graphql.execution.DataFetcherResult<com.facebook.cloudbridge.plugin.dataobjects.UpdatePluginResultDTO>> )
+  Unable to fully structure code
+
+
+com.facebook.cloudbridge.plugin.MetaDfcaPluginMutation
+----------------------------
+
+updateImpl(boolean boolean io.vertx.ext.web.RoutingContext kotlin.coroutines.Continuation<? super graphql.execution.DataFetcherResult<com.facebook.cloudbridge.plugin.dataobjects.UpdatePluginResultDTO>> )
+  Unable to fully structure code
+
+
+com.facebook.cloudbridge.plugin.MetaCapiPluginMutation
+----------------------------
+
+updateImpl(boolean boolean io.vertx.ext.web.RoutingContext kotlin.coroutines.Continuation<? super graphql.execution.DataFetcherResult<com.facebook.cloudbridge.plugin.dataobjects.UpdatePluginResultDTO>> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [1[TRYBLOCK]], but top level block is 13[WHILELOOP]
+
+
+com.facebook.cloudbridge.plugin.GoogleBigQueryPluginMutation
+----------------------------
+
+updateImpl(boolean boolean io.vertx.ext.web.RoutingContext kotlin.coroutines.Continuation<? super graphql.execution.DataFetcherResult<com.facebook.cloudbridge.plugin.dataobjects.UpdatePluginResultDTO>> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [1[TRYBLOCK]], but top level block is 13[WHILELOOP]

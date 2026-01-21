@@ -1,0 +1,13 @@
+Summary for /Users/kieranclaessens/sgw-pentest-prep/capig_2_4_0_jars/cloudbridge-aws.jar
+Decompiled with CFR 0.152
+
+
+com.facebook.business.cloudbridge.aws.ACMManager
+----------------------------
+
+createCertificate(java.lang.String kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+createCertificateInCloudfront(java.lang.String kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+createCertificateInCloudfrontWithAlternativeDomain(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code

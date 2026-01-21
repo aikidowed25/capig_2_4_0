@@ -1,0 +1,75 @@
+Summary for /Users/kieranclaessens/sgw-pentest-prep/capig_2_4_0_jars/openbridge-client.jar
+Decompiled with CFR 0.152
+
+
+com.facebook.business.cloudbridge.openbridge.OpenBridgeCreationHandler
+----------------------------
+
+run(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.scheduler.task.SchedulerTaskResult> )
+  Unable to fully structure code
+handleCreateOBforBootstrap(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+createOBForBootStrap(java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.openbridge.OpenBridgeClientImpl
+----------------------------
+
+onboardOpenBridgeForSGWPixel(java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String boolean kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [1[TRYBLOCK]], but top level block is 11[WHILELOOP]
+onboardOpenBridgeForPixel(java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [1[TRYBLOCK]], but top level block is 12[WHILELOOP]
+onboardOpenBridgeForDestination(java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+bulkOnboardOrUpdateOpenBridge(java.lang.String java.util.List<java.lang.String> java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String boolean java.util.List<java.lang.String> java.lang.String java.lang.String java.lang.Boolean kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+createOpenBridge(java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String boolean java.lang.String java.lang.Boolean java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+updateOpenBridgeById(java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String boolean kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+updateOpenBridgeForPixel(java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+getOpenBridgeForPixel(java.lang.String java.lang.String com.facebook.business.cloudbridge.storage.config.dataobjects.MetaCAPIConfig java.util.List<java.lang.String> kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.openbridge.OpenBridgeConfig> )
+  Unable to fully structure code
+getOpenBridgeForDestination(java.lang.String java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.openbridge.OpenBridgeConfig> )
+  Unable to fully structure code
+getAllOpenBridgeForBusiness(java.lang.String java.lang.String java.lang.String java.lang.String java.util.List<java.lang.String> kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.openbridge.OpenBridgeConfig>> )
+  Unable to fully structure code
+offboardAllOpenBridgeForTenant(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+deleteMbeForPixel(java.lang.String java.lang.String java.lang.String java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+offboardOpenBridgeForPixel(java.lang.String java.lang.String java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+offboardOpenBridgeForDestination(java.lang.String java.lang.String java.lang.String java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+deleteOpenBridge(java.lang.String java.lang.String java.lang.String java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+getCapiConfig(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super java.util.Map<java.lang.String, java.lang.String>> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.openbridge.OpenBridgeClientDomainServiceImpl
+----------------------------
+
+updateOB(com.facebook.business.cloudbridge.openbridge.UpdateOBModel kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+createOB(com.facebook.business.cloudbridge.openbridge.CreateOBModel kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+createOBForFirstPartyPipeline(com.facebook.business.cloudbridge.datamodels.tenant.Tenant java.lang.String java.lang.String boolean kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [2[TRYBLOCK]], but top level block is 15[WHILELOOP]
+updateOrCreateOBFromDestination(java.lang.String java.lang.String java.lang.String java.lang.String boolean java.lang.String java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [8[CASE], 3[SWITCH]], but top level block is 1[TRYBLOCK]
+createOBForBootstrap(com.facebook.business.cloudbridge.datamodels.tenant.Tenant java.lang.String java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+getIsTenantHasMultiDataset(com.facebook.business.cloudbridge.datamodels.tenant.Tenant kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+updateOrCreateOB(com.facebook.business.cloudbridge.datamodels.tenant.Tenant java.lang.String java.lang.String java.lang.String java.lang.String boolean kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [1[TRYBLOCK]], but top level block is 20[WHILELOOP]
+updateOpenBridgeIfDomainChanged(java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+updateOBForFirstPartyPipeline(com.facebook.business.cloudbridge.datamodels.tenant.Tenant java.lang.String java.lang.String java.lang.String boolean kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+getDestConfigFromFirstPartyPipeline(java.lang.String kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.storage.config.dataobjects.DataDestinationConfig>> )
+  Unable to fully structure code

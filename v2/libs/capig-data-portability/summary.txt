@@ -1,0 +1,45 @@
+Summary for /Users/kieranclaessens/sgw-pentest-prep/capig_2_4_0_jars/capig-data-portability.jar
+Decompiled with CFR 0.152
+
+
+com.facebook.business.capig.data.portability.util.MigrateDataSetToAhpSchemaKt
+----------------------------
+
+migrateDataSetToAhpSchema(java.lang.String com.facebook.business.cloudbridge.datamodels.dataset.DataSet com.facebook.business.cloudbridge.telemetry.InfraTelemetryPublisher java.lang.String java.lang.String java.util.Map<java.lang.String, com.facebook.business.cloudbridge.storage.config.dataobjects.EventBridgeConfigPerPixel> com.facebook.business.cloudbridge.dao.datasource.DataSourceDbDao com.meta.business.cloudbridge.idgenerator.PipelineServiceIdGenerator com.facebook.business.cloudbridge.dao.pipeline.PipelineDbDao java.util.Map<java.lang.String, com.facebook.business.cloudbridge.storage.config.dataobjects.CAPIConfigPerPixel> com.facebook.business.cloudbridge.dao.datadestination.DataDestinationDbDao java.util.List<com.facebook.business.cloudbridge.storage.config.dataobjects.DataDestinationConfig> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+migrateToPipeline(com.meta.business.cloudbridge.idgenerator.PipelineServiceIdGenerator java.util.Map<java.lang.String, com.facebook.business.cloudbridge.storage.config.dataobjects.EventBridgeConfigPerPixel> com.facebook.business.cloudbridge.datamodels.dataset.DataSet com.facebook.business.cloudbridge.storage.config.dataobjects.DataSourceConfig com.facebook.business.cloudbridge.dao.pipeline.PipelineDbDao java.lang.String com.facebook.business.cloudbridge.storage.config.dataobjects.DataDestinationConfig kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+  Could not resolve type clashes
+migrateToDataDestination(java.util.Map<java.lang.String, com.facebook.business.cloudbridge.storage.config.dataobjects.CAPIConfigPerPixel> com.facebook.business.cloudbridge.datamodels.dataset.DataSet com.meta.business.cloudbridge.idgenerator.PipelineServiceIdGenerator com.facebook.business.cloudbridge.dao.datadestination.DataDestinationDbDao java.lang.String com.facebook.business.cloudbridge.telemetry.InfraTelemetryPublisher java.lang.String java.lang.String java.util.List<com.facebook.business.cloudbridge.storage.config.dataobjects.DataDestinationConfig> kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.storage.config.dataobjects.DataDestinationConfig> )
+  Unable to fully structure code
+  Could not resolve type clashes
+migrateToDataSource(com.facebook.business.cloudbridge.datamodels.dataset.DataSet java.lang.String java.util.Map<java.lang.String, com.facebook.business.cloudbridge.storage.config.dataobjects.EventBridgeConfigPerPixel> com.facebook.business.cloudbridge.telemetry.InfraTelemetryPublisher com.facebook.business.cloudbridge.dao.datasource.DataSourceDbDao java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.storage.config.dataobjects.DataSourceConfig> )
+  Unable to fully structure code
+
+
+com.facebook.business.capig.data.portability.CapigDataMigrationServiceImpl
+----------------------------
+
+getCapigTenantData(java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.storage.config.dataobjects.CapigTenantData> )
+  Unable to fully structure code
+restoreCapigTenantLevelConfigs(com.facebook.business.cloudbridge.datamodel.tenant.Tenant com.facebook.business.cloudbridge.storage.config.dataobjects.CapigTenantData kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+restoreCAPIConfigData(java.lang.String com.facebook.business.cloudbridge.storage.config.dataobjects.CapigTenantData kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+restoreEventBridgeData(java.lang.String com.facebook.business.cloudbridge.storage.config.dataobjects.CapigTenantData kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+getDataSetExist(java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+migrateMetaPipelineToSGW(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+migrateALLPipelinesToSGW(kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+restoreDataset(java.lang.String com.facebook.business.cloudbridge.datamodel.dataset.DataSetData com.facebook.business.cloudbridge.storage.config.dataobjects.CapigTenantData boolean kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+updateOpenBridgeConfig(java.lang.String java.lang.String java.lang.String com.facebook.business.cloudbridge.infra.core.ClusterType java.lang.String boolean kotlin.coroutines.Continuation<? super com.facebook.business.capig.data.portability.RestorePixelResult> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [13[CASE], 7[SWITCH]], but top level block is 5[TRYBLOCK]
+updateNonMetaPipelineConfigs(com.facebook.business.cloudbridge.datamodel.tenant.Tenant java.util.List<com.facebook.business.cloudbridge.storage.config.dataobjects.DataSourceConfig> java.util.List<com.facebook.business.cloudbridge.storage.config.dataobjects.DataDestinationConfig> java.util.List<com.facebook.business.cloudbridge.storage.config.dataobjects.PipelineConfig> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+restorePipeline(com.facebook.business.cloudbridge.datamodel.tenant.Tenant com.facebook.business.cloudbridge.storage.config.dataobjects.PipelineConfig java.util.List<com.facebook.business.cloudbridge.storage.config.dataobjects.DataSourceConfig> java.util.List<com.facebook.business.cloudbridge.storage.config.dataobjects.DataDestinationConfig> boolean kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+  Could not resolve type clashes

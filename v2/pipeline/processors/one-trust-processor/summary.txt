@@ -1,0 +1,24 @@
+Summary for /Users/kieranclaessens/sgw-pentest-prep/capig_2_4_0_jars/one-trust-processor.jar
+Decompiled with CFR 0.152
+
+
+com.facebook.business.cloudbridge.plugin.onetrust.OneTrustClient
+----------------------------
+
+getDataSubjectPurposes(java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.plugin.onetrust.OneTrustPurposeResult> )
+  Unable to fully structure code
+getDataSubjectPurposesActual(java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.plugin.onetrust.OneTrustPurposeResult> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.dataplane.processors.OneTrustPipelineProcessor
+----------------------------
+
+process(com.facebook.business.pipeline.api.vos.PipelineDataRequestVO kotlin.coroutines.Continuation<? super com.facebook.business.pipeline.api.vos.PipelineDataRequestVO> )
+  Unable to fully structure code
+processEvent(com.facebook.business.cloudbridge.service.eventbridge.data.ServerSideEvent kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.service.eventbridge.data.ServerSideEvent> )
+  Unable to fully structure code
+getConsentStates(java.lang.String com.facebook.business.cloudbridge.storage.config.dataobjects.OneTrustConfig java.lang.String kotlin.coroutines.Continuation<? super java.util.Map<java.lang.String, ? extends com.facebook.business.cloudbridge.plugin.onetrust.ConsentOptState>> )
+  Unable to fully structure code
+evaluateConsentStates(java.util.List<com.facebook.business.cloudbridge.plugin.onetrust.OneTrustPurpose> com.facebook.business.cloudbridge.storage.config.dataobjects.OneTrustConfig )
+  Unable to fully structure code

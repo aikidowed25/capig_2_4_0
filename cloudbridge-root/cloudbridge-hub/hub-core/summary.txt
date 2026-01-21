@@ -1,0 +1,1758 @@
+Summary for /Users/kieranclaessens/sgw-pentest-prep/capig_2_4_0_jars/hub-core.jar
+Decompiled with CFR 0.152
+
+
+com.facebook.business.cloudbridge.hub.web.update.SolutionUpdateHandler
+----------------------------
+
+updateAutomatic(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+run(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.scheduler.task.SchedulerTaskResult> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.web.update.AutomaticUpdateStatusSyncHandler
+----------------------------
+
+run(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.scheduler.task.SchedulerTaskResult> )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.facebook.business.cloudbridge.hub.web.update.AddonSolutionsManagerRoutesProvider
+----------------------------
+
+handleCoro(io.vertx.ext.web.RoutingContext kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+handleCoro(io.vertx.ext.web.RoutingContext kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [8[CASE], 4[SWITCH]], but top level block is 3[TRYBLOCK]
+handleCoro(io.vertx.ext.web.RoutingContext kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.facebook.business.cloudbridge.hub.web.update.AddonSolutionInstallationCheckHandler
+----------------------------
+
+run(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.scheduler.task.SchedulerTaskResult> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.web.sgwsdk.GatewaySDKManager
+----------------------------
+
+isEnabled(kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+getCurrentVersion(kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+getInstallationResult(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.web.sgwsdk.GatewaySDKInstallation> )
+  Unable to fully structure code
+startInstallation(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.web.sgwsdk.GatewaySDKInstallation> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.web.scheduler.HubSchedulerTriggerHandler
+----------------------------
+
+handleCoro(io.vertx.ext.web.RoutingContext kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.web.scaling.ReconcileScalingHandler
+----------------------------
+
+run(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.scheduler.task.SchedulerTaskResult> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.web.recovery.RecoveryTriggerHandler
+----------------------------
+
+run(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.scheduler.task.SchedulerTaskResult> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.web.profileTelemetry.ProfileTelemetryHandler
+----------------------------
+
+handleCoro(io.vertx.ext.web.RoutingContext kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.web.metrics.handler.MetricsRoutesHandler
+----------------------------
+
+run(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.scheduler.task.SchedulerTaskResult> )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.web.metrics.CloudbridgeMetricsServiceImpl
+----------------------------
+
+publishMetrics(java.time.Instant kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+  Could not resolve type clashes
+checkIfMetaLoggingEnabled(kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.web.metrics.CloudbridgeMetricsCollector
+----------------------------
+
+fetchMetrics(java.time.Instant kotlin.coroutines.Continuation<? super java.util.Map<java.lang.String, java.lang.String>> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.web.logview.LogviewHandler
+----------------------------
+
+run(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.scheduler.task.SchedulerTaskResult> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.web.inframigration.partnermigration.TenantDomainMigrationServiceImpl
+----------------------------
+
+handleMigration(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [8[SWITCH], 12[CASE]], but top level block is 3[TRYBLOCK]
+updateOpenBridgeConfig(com.facebook.business.cloudbridge.datamodels.tenant.Tenant kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.web.inframigration.partnermigration.SmtpMigrationServiceImpl
+----------------------------
+
+handleMigration(java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+  Could not resolve type clashes
+fetchRemoteInstanceSmtpConfiguration(com.facebook.business.cloudbridge.storage.config.dataobjects.InfraMigrationConfig kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.account.PartnerSMTPDTO> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.web.inframigration.partnermigration.PartnerFeaturesMigrationServiceImpl
+----------------------------
+
+migrateDomain(java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.web.inframigration.partnermigration.DomainMigrationServiceImpl
+----------------------------
+
+fetchRemoteInstanceDomainConfiguration(com.facebook.business.cloudbridge.storage.config.dataobjects.InfraMigrationConfig kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.web.inframigration.data.DomainMigrationConfigDTO> )
+  Unable to fully structure code
+migrate(java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [19[CASE], 13[SWITCH]], but top level block is 4[TRYBLOCK]
+deleteCloudflareAgencyRecordAndFallbackDomain(com.facebook.business.cloudbridge.storage.config.dataobjects.CloudflareConfig kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+deleteFallbackOriginAndPollForDeletion(com.facebook.business.cloudbridge.storage.config.dataobjects.CloudflareConfig kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+deleteCNameRecords(com.facebook.business.cloudbridge.storage.config.dataobjects.CloudflareConfig kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+fetchRecordAndDelete(com.facebook.business.cloudbridge.storage.config.dataobjects.CloudflareConfig java.lang.String java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+deleteRemoteInstanceAppRunnerCertificateAndCheckForSuccess(com.facebook.business.cloudbridge.storage.config.dataobjects.InfraMigrationConfig kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+stopSourceInstanceDomainManagementCronJobs(com.facebook.business.cloudbridge.storage.config.dataobjects.InfraMigrationConfig kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+pollFallbackDomainIsPresent(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+pollCloudflareSetupCompletion(kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+setDomainMigrationStatus(com.facebook.business.cloudbridge.storage.config.dataobjects.InfraMigrationConfig com.facebook.business.cloudbridge.storage.config.dataobjects.migration.EntityMigrationStatus java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.storage.config.dataobjects.InfraMigrationConfig> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.web.inframigration.handler.PartnerDataHandler
+----------------------------
+
+handleCoro(io.vertx.ext.web.RoutingContext kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.web.inframigration.handler.InstanceMetadataHandler
+----------------------------
+
+handleCoro(io.vertx.ext.web.RoutingContext kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.web.inframigration.handler.HubDataMigrationDataHandler
+----------------------------
+
+handleCoro(io.vertx.ext.web.RoutingContext kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.web.inframigration.handler.CapigDataMigrationHandler
+----------------------------
+
+handleCoro(io.vertx.ext.web.RoutingContext kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [6[CASE], 3[SWITCH]], but top level block is 2[TRYBLOCK]
+
+
+com.facebook.business.cloudbridge.hub.web.inframigration.handler.AutomaticMigrationHandler
+----------------------------
+
+run(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.scheduler.task.SchedulerTaskResult> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.web.inframigration.common.RemoteInstanceClientImpl
+----------------------------
+
+executeGraphQLCall(java.lang.String java.lang.String java.util.Map<java.lang.String, ? extends java.lang.Object> com.facebook.business.cloudbridge.hub.web.inframigration.common.RemoteClientSessionAuthToken java.lang.String kotlin.coroutines.Continuation<? super io.vertx.ext.web.client.HttpResponse<io.vertx.core.buffer.Buffer>> )
+  Unable to fully structure code
+executeGraphQLCall(com.facebook.business.cloudbridge.storage.config.dataobjects.InfraMigrationConfig java.lang.String kotlin.coroutines.Continuation<? super io.vertx.ext.web.client.HttpResponse<io.vertx.core.buffer.Buffer>> )
+  Unable to fully structure code
+getSystemAccessToken(com.facebook.business.cloudbridge.storage.config.dataobjects.InfraMigrationConfig kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+getSystemAccessToken(java.lang.String java.lang.String java.lang.String kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+checkHubStatus(java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+getHealthCheckData(java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.web.inframigration.data.HealthCheckDataDTO> )
+  Unable to fully structure code
+getWebSessionCookie(java.lang.String java.lang.String java.lang.String kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+getXSRFTokenAndRefreshedWebSessionCookie(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.web.inframigration.common.RemoteClientSessionAuthToken> )
+  Unable to fully structure code
+getInstanceMetadata(java.lang.String com.facebook.business.cloudbridge.hub.web.inframigration.common.RemoteClientSessionAuthToken java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.storage.config.dataobjects.InstanceMetadata> )
+  Unable to fully structure code
+getPartnerData(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.storage.config.dataobjects.PartnerData> )
+  Unable to fully structure code
+getTenantDataFromRemoteHost(java.lang.String com.facebook.business.cloudbridge.storage.config.dataobjects.InfraMigrationConfig java.lang.String kotlin.reflect.KClass<T> kotlin.coroutines.Continuation<? super T> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.web.inframigration.InfraTenantPreMigrationServiceImpl
+----------------------------
+
+getAllTenantsFromRemoteHost(java.lang.String kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.storage.config.dataobjects.migration.stages.TenantMigrationData>> )
+  Unable to fully structure code
+partnerFeatureMigrationConsentRequest(java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.inframigration.PartnerFeatureMigrationConsentRequestDTO> )
+  Unable to fully structure code
+fetchRemoteInstanceFeatureAvailabilityInternal(com.facebook.business.cloudbridge.storage.config.dataobjects.InfraMigrationConfig kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.storage.config.dataobjects.PartnerFeaturesAvailability> )
+  Unable to fully structure code
+getAllTenantDataFromRemoteHostInternal(com.facebook.business.cloudbridge.storage.config.dataobjects.InfraMigrationConfig kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.account.TenantsDTO> )
+  Unable to fully structure code
+fetchAccessToken(com.facebook.business.cloudbridge.storage.config.dataobjects.InfraMigrationConfig kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+saveSelectedTenantsAndSettingsForMigration(java.lang.String com.facebook.business.cloudbridge.hub.web.inframigration.data.AccountAndSettingsMigrationState kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+fetchDuplicateTenants(java.lang.String kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.datamodel.tenant.Tenant>> )
+  Unable to fully structure code
+handleUserSelectedDuplicateTenants(java.lang.String java.util.List<com.facebook.business.cloudbridge.hub.web.inframigration.data.TenantDuplicateMigrationAction> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.web.inframigration.InfraMigrationServiceImpl
+----------------------------
+
+setMigrationRestoreJobAsStarted(com.facebook.business.cloudbridge.storage.config.dataobjects.InfraMigrationConfig kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.storage.config.dataobjects.InfraMigrationConfig> )
+  Unable to fully structure code
+migrateInstance(java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [0[TRYBLOCK]], but top level block is 24[WHILELOOP]
+restoreTenant(java.lang.String java.lang.String com.facebook.business.cloudbridge.storage.config.dataobjects.migration.stages.AccountMigrationAction kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.web.inframigration.data.MigrationOperationStatus> )
+  Unable to fully structure code
+  Could not resolve type clashes
+setMigrationStatusFailed(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+getAllMigrations(java.lang.Integer java.lang.String boolean java.util.List<java.lang.String> kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.common.EntityPage<com.facebook.business.cloudbridge.hub.web.inframigration.data.InfraMigrationStatusDTO>> )
+  Unable to fully structure code
+getOrCreateTenant(com.facebook.business.cloudbridge.storage.config.dataobjects.TenantMigrationConfig com.facebook.business.cloudbridge.storage.config.dataobjects.migration.stages.AccountMigrationAction kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.datamodels.tenant.Tenant> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.web.inframigration.InfraMigrationJobDetailsServiceImpl
+----------------------------
+
+getMigrationTenantStatuses(java.lang.String java.lang.Integer java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.common.EntityPage<com.facebook.business.cloudbridge.hub.web.inframigration.data.TenantMigrationStatusDTO>> )
+  Unable to fully structure code
+getMigrationStatus(java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.web.inframigration.data.InfraMigrationStatusDTO> )
+  Unable to fully structure code
+tenantBackups(java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.web.inframigration.data.TenantBackupsDTO> )
+  Unable to fully structure code
+getTenantMigrationStatus(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.web.inframigration.data.TenantMigrationStatusDTO> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.web.inframigration.InfraMigrationCredentialServiceImpl
+----------------------------
+
+storeClientCredentials(java.lang.String java.lang.String java.lang.String kotlin.coroutines.Continuation<? super java.lang.String> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [13[CASE], 9[SWITCH]], but top level block is 3[TRYBLOCK]
+storeClientCredentials(java.lang.String java.lang.String java.lang.String java.lang.String kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+storeClientCredentialsForTenant(java.lang.String java.lang.String java.lang.String java.lang.String kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.web.inframigration.InfraMigrationBaseService
+----------------------------
+
+getSystemAccessToken(com.facebook.business.cloudbridge.storage.config.dataobjects.InfraMigrationConfig kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+recordTenantMigrationError(java.lang.String java.lang.String java.lang.String com.facebook.business.cloudbridge.dao.inframigration.TenantMigrationConfigDbDao kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+getRemoteClientSessionAuthToken(java.lang.String java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.web.inframigration.common.RemoteClientSessionAuthToken> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.web.inframigration.InfraMigrationBackupServiceImpl
+----------------------------
+
+backupTenantsForMigration(java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+backupTenant(java.lang.String java.lang.String com.facebook.business.cloudbridge.storage.config.dataobjects.TenantMigrationConfig kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.web.inframigration.data.MigrationOperationStatus> )
+  Unable to fully structure code
+getCurrentSystemBackup(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.storage.config.dataobjects.BackupData> )
+  Unable to fully structure code
+getNonLegacyBackupData(java.lang.String com.facebook.business.cloudbridge.storage.config.dataobjects.InstanceMetadata kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.storage.config.dataobjects.BackupData> )
+  Unable to fully structure code
+getTenantBackupData(java.lang.String java.util.List<java.lang.String> kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.storage.config.dataobjects.TenantData>> )
+  Unable to fully structure code
+processBackupData(java.lang.String com.facebook.business.cloudbridge.storage.config.dataobjects.BackupData kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+updateTenantConfiguration(java.lang.String java.lang.String com.facebook.business.cloudbridge.storage.config.dataobjects.InfraMigrationConfig kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+saveBackupFromRemoteHostIntoOneTenant(java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String com.facebook.business.cloudbridge.storage.config.dataobjects.InstanceMetadata kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+getFileBasedBackupFromRemoteHostEC2Legacy(java.lang.String java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.storage.config.dataobjects.BackupData> )
+  Unable to fully structure code
+saveBackup(com.facebook.business.cloudbridge.storage.config.dataobjects.BackupData kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+  Could not resolve type clashes
+markInstanceDataFetched(java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.web.inframigration.HubDataBackupAndRestoreServiceImpl
+----------------------------
+
+backupHubData(java.lang.String java.lang.String com.facebook.business.cloudbridge.storage.config.dataobjects.TenantMigrationConfig kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.storage.config.dataobjects.HubTenantData> )
+  Unable to fully structure code
+  Could not resolve type clashes
+restoreHubData(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+restorePartnerHubData(java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+restoreUserData(java.util.List<com.facebook.business.cloudbridge.storage.config.dataobjects.UserData> java.lang.String java.lang.String java.lang.String boolean kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [6[SWITCH], 11[CASE]], but top level block is 3[TRYBLOCK]
+createHubTenantDataConfigs(com.facebook.business.cloudbridge.storage.config.dataobjects.HubTenantData java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+backupPartner(java.lang.String com.facebook.business.cloudbridge.storage.config.dataobjects.PartnerData kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.facebook.business.cloudbridge.hub.web.inframigration.CapigDataBackupAndRestoreServiceImpl
+----------------------------
+
+backupCapigData(java.lang.String java.lang.String com.facebook.business.cloudbridge.storage.config.dataobjects.TenantMigrationConfig kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.storage.config.dataobjects.CapigTenantData> )
+  Unable to fully structure code
+  Could not resolve type clashes
+restoreCapigData(java.lang.String com.facebook.business.cloudbridge.datamodel.tenant.Tenant kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.web.inframigration.data.MigrationOperationStatus> )
+  Unable to fully structure code
+  Could not resolve type clashes
+createConfigsFromTenantData(com.facebook.business.cloudbridge.storage.config.dataobjects.CapigTenantData java.lang.String java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+restoreDataset(com.facebook.business.cloudbridge.datamodel.tenant.Tenant java.util.List<com.facebook.business.cloudbridge.datamodel.dataset.DataSetData> java.lang.String java.lang.String java.lang.String com.facebook.business.cloudbridge.infra.core.ClusterType com.facebook.business.cloudbridge.storage.config.dataobjects.CapigTenantData boolean java.lang.String boolean kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.web.inframigration.data.MigrationOperationStatus> )
+  Unable to fully structure code
+processDatasetMigration(com.facebook.business.cloudbridge.datamodel.dataset.DataSetData java.lang.String java.lang.String com.facebook.business.cloudbridge.datamodel.tenant.Tenant com.facebook.business.cloudbridge.storage.config.dataobjects.CapigTenantData boolean java.lang.String com.facebook.business.cloudbridge.infra.core.ClusterType java.lang.String boolean kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.web.inframigration.CapigDataBackupAndRestoreServiceImpl$DatasetMigrationResult> )
+  Unable to fully structure code
+startDatasetMigration(com.facebook.business.cloudbridge.storage.config.dataobjects.DatasetMigrationConfig com.facebook.business.cloudbridge.datamodel.dataset.DataSetData java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.storage.config.dataobjects.DatasetMigrationConfig> )
+  Unable to fully structure code
+updateBridgeConfigAndSaveStatus(com.facebook.business.cloudbridge.storage.config.dataobjects.DatasetMigrationConfig com.facebook.business.cloudbridge.datamodel.dataset.DataSetData java.lang.String java.lang.String com.facebook.business.cloudbridge.infra.core.ClusterType java.lang.String boolean java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.web.inframigration.CapigDataBackupAndRestoreServiceImpl$DatasetMigrationResult> )
+  Unable to fully structure code
+handleDatasetMigrationError(java.lang.Throwable com.facebook.business.cloudbridge.datamodel.dataset.DataSetData java.lang.String java.lang.String com.facebook.business.cloudbridge.datamodel.tenant.Tenant kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.web.inframigration.AutomaticInfraMigrationServiceImpl
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+fetchInstallationLink(com.facebook.business.cloudbridge.infra.core.ClusterType java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.web.inframigration.data.InstallationDetailsDTO> )
+  Unable to fully structure code
+checkOnLatestVersion(kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+runBootstrapMigration(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+getAutomaticMigrationLink(kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.web.info.ProductInfoHandler
+----------------------------
+
+handleCoro(io.vertx.ext.web.RoutingContext kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.web.eventMetricsCollection.EventMetricsCollectionHandler
+----------------------------
+
+run(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.scheduler.task.SchedulerTaskResult> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.web.domain.DomainSetupChangeDetectorHandler
+----------------------------
+
+run(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.scheduler.task.SchedulerTaskResult> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.web.domain.CloudFlareDomainSetupChangeDetectorService
+----------------------------
+
+detectAndCompleteDomainSetup(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [13[CASE], 7[SWITCH]], but top level block is 5[TRYBLOCK]
+
+
+com.facebook.business.cloudbridge.hub.web.diagnostic.rules.tenant.HubTenant1PDomainSetupRule
+----------------------------
+
+run(com.facebook.business.cloudbridge.datamodels.tenant.Tenant kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.diagnostic.DiagnosticResultStatus> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.web.diagnostic.HubDiagnosticService
+----------------------------
+
+runJob(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+processTenantNotifications(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+processSystemNotifications(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+processNotifications(com.facebook.business.cloudbridge.diagnostic.DiagnosticNotificationResult java.util.List<com.facebook.business.cloudbridge.notification.Notification> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+createTenantNotifications(com.facebook.business.cloudbridge.datamodels.tenant.Tenant java.util.List<? extends com.facebook.business.cloudbridge.hub.web.diagnostic.HubTenantDiagnosticRule> kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.diagnostic.DiagnosticNotificationResult> )
+  Unable to fully structure code
+createSystemNotifications(java.util.List<? extends com.facebook.business.cloudbridge.hub.web.diagnostic.HubSystemDiagnosticRule> kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.diagnostic.DiagnosticNotificationResult> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.web.diagnostic.HubDiagnosticRouteHandler
+----------------------------
+
+run(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.scheduler.task.SchedulerTaskResult> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.web.datausage.PipelineUsageService
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.web.config.FeatureRolloutSyncHandler
+----------------------------
+
+run(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.scheduler.task.SchedulerTaskResult> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.web.clienttype.ClientTypeCalculatorRouteHandler
+----------------------------
+
+run(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.scheduler.task.SchedulerTaskResult> )
+  Unable to fully structure code
+isPossiblyAgency(kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.web.client.handler.ClientTokenHandler
+----------------------------
+
+handleCoro(io.vertx.ext.web.RoutingContext kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.web.cert.CertificateManagementHandler
+----------------------------
+
+run(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.scheduler.task.SchedulerTaskResult> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.web.backup.userData.ConfigUserDataBackupService
+----------------------------
+
+getUserDataForPartner(kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.storage.config.dataobjects.UserData>> )
+  Unable to fully structure code
+getUserDataForTenant(java.lang.String kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.storage.config.dataobjects.UserData>> )
+  Unable to fully structure code
+putUserDataForPartner(java.util.List<com.facebook.business.cloudbridge.storage.config.dataobjects.UserData> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+putUserDataForTenant(java.util.List<com.facebook.business.cloudbridge.storage.config.dataobjects.UserData> java.lang.String java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+putDataForUser(com.facebook.business.cloudbridge.storage.config.dataobjects.UserData kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.web.backup.routes.BackupRoutesHandler
+----------------------------
+
+run(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.scheduler.task.SchedulerTaskResult> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.web.backup.handler.BackupRestoreHandler
+----------------------------
+
+handleCoro(io.vertx.ext.web.RoutingContext kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.web.backup.handler.BackupKeyVerificationHandler
+----------------------------
+
+handleCoro(io.vertx.ext.web.RoutingContext kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.web.backup.encryption.BackupEncryptionServiceImpl
+----------------------------
+
+encryptBackup(com.facebook.business.cloudbridge.storage.config.dataobjects.BackupData kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+decryptBackup(java.io.InputStream byte[] kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.storage.config.dataobjects.BackupData> )
+  Unable to fully structure code
+getEncryptionKey(kotlin.coroutines.Continuation<? super java.security.Key> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.web.backup.CloudbridgeBackupServiceImpl
+----------------------------
+
+performBackup(kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+restoreBackup(com.facebook.business.cloudbridge.storage.config.dataobjects.BackupData kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.web.backup.RestoreResult> )
+  Unable to fully structure code
+localStorageBackup(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+cloudStorageBackup(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.web.backup.BackupSecretInitializationService
+----------------------------
+
+initializeBackupSecret(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.web.backup.AutomaticBackupServiceImpl
+----------------------------
+
+performBackup(kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.web.activeTelemetry.TelemetryProcessor
+----------------------------
+
+publishTelemetry(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+publishHubTelemetry(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+publishCapigTelemetry(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Started 2 blocks at once
+publishProducerTelemetry(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Started 2 blocks at once
+
+
+com.facebook.business.cloudbridge.hub.web.activeTelemetry.PublishMetricsTelemetryHandler
+----------------------------
+
+run(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.scheduler.task.SchedulerTaskResult> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.web.activeTelemetry.LogsTelemetryService
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.web.activeTelemetry.HubTelemetryService
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+  Could not resolve type clashes
+getVersion(kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+getInlineMetricsProviders(com.facebook.business.cloudbridge.infra.core.ClusterType kotlin.coroutines.Continuation<? super java.util.List<? extends com.facebook.business.cloudbridge.cb.telemetry.MetricsProvider>> )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.web.HubHealthChecks
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.updates.phasedrollouts.S3ConfigReadService
+----------------------------
+
+getConfigByVersion(java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.updates.phasedrollouts.RolloutConfig> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.updates.phasedrollouts.RolloutConfigCacheWrapper
+----------------------------
+
+getConfigByVersion(java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.updates.phasedrollouts.RolloutConfig> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.updates.phasedrollouts.PhasedSolutionRolloutPolicy
+----------------------------
+
+isRolloutEnabled(com.facebook.business.cloudbridge.infra.solutions.BuiltinSolution java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.updates.featurerollouts.FeatureRolloutsManagerImpl
+----------------------------
+
+updateFeatureRolloutConfig(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+downloadAndUpdate(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.updates.featurerollouts.FeatureConfigDownloader
+----------------------------
+
+getConfig(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.updates.featurerollouts.model.EnabledComponentFeatureConfigs> )
+  Unable to fully structure code
+getGraphApiUrl(kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.k8s.certificates.gcp.GCPDomainHandler
+----------------------------
+
+requestCert(java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.domainmanage.CertificateCreationResultDTO> )
+  Unable to fully structure code
+getDomainManageStatus(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.storage.config.dataobjects.DomainManageStatusTypeDTO> )
+  Unable to fully structure code
+getDNSRecords(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.domainmanage.DomainRecordsDTO> )
+  Unable to fully structure code
+deleteCertificate(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.domainmanage.CertificateStatusTypeDTO> )
+  Unable to fully structure code
+deleteTenantCertificate(java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.domainmanage.CertificateStatusTypeDTO> )
+  Unable to fully structure code
+requestTenantCert(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.domainmanage.CertificateCreationResultDTO> )
+  Unable to fully structure code
+getTenantDNSRecords(java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.domainmanage.DomainRecordsDTO> )
+  Unable to fully structure code
+getTenantDomainManageStatus(java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.storage.config.dataobjects.DomainManageStatusTypeDTO> )
+  Unable to fully structure code
+  Could not resolve type clashes
+getCertificateCounts(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.k8s.certificates.CertificateCountsDTO> )
+  Unable to fully structure code
+  Could not resolve type clashes
+isTenantDataRoutingEnabled(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.k8s.certificates.TenantDataRoutingEnabledStatusDTO> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.k8s.certificates.gcp.GCPCloudRunManager
+----------------------------
+
+updateFallbackDomain(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.k8s.certificates.gcp.GCPCertificateManager
+----------------------------
+
+process(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+processTenantsCertificateSetup(java.lang.String java.util.List<? extends com.facebook.business.cloudbridge.datamodels.tenant.Tenant> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+  Could not resolve type clashes
+isCertificateActive(java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+getCertificateDomain(java.lang.String kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+updateOBRecordsWhenAgencySetupIsComplete(java.util.List<? extends com.facebook.business.cloudbridge.datamodels.tenant.Tenant> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.k8s.certificates.aws.NoOpDomainHandler
+----------------------------
+
+requestCert(java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.domainmanage.CertificateCreationResultDTO> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.k8s.certificates.aws.EKSDomainHandler
+----------------------------
+
+requestCert(java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.domainmanage.CertificateCreationResultDTO> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [6[SWITCH], 9[CASE]], but top level block is 2[TRYBLOCK]
+requestWildcardCert(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.domainmanage.CertificateCreationResultDTO> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [16[CASE], 13[SWITCH]], but top level block is 2[TRYBLOCK]
+handleRequestCertException(java.lang.Exception java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.domainmanage.CertificateCreationResultDTO> )
+  Unable to fully structure code
+requestTenantCert(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.domainmanage.CertificateCreationResultDTO> )
+  Unable to fully structure code
+isAuthorizedToIssueCertificate(java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+getDomainManageStatus(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.storage.config.dataobjects.DomainManageStatusTypeDTO> )
+  Unable to fully structure code
+getDNSRecords(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.domainmanage.DomainRecordsDTO> )
+  Unable to fully structure code
+getTenantDNSRecords(java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.domainmanage.DomainRecordsDTO> )
+  Unable to fully structure code
+getTenantDomainManageStatus(java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.storage.config.dataobjects.DomainManageStatusTypeDTO> )
+  Unable to fully structure code
+  Could not resolve type clashes
+getCertificateCounts(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.k8s.certificates.CertificateCountsDTO> )
+  Unable to fully structure code
+isTenantDataRoutingEnabled(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.k8s.certificates.TenantDataRoutingEnabledStatusDTO> )
+  Unable to fully structure code
+getDNSRecords(java.lang.String java.lang.String java.lang.String boolean kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.domainmanage.DomainRecordsDTO> )
+  Unable to fully structure code
+getDNSRecordsFromCertDetail(java.lang.String software.amazon.awssdk.services.acm.model.CertificateDetail java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.domainmanage.DomainRecordsDTO> )
+  Unable to fully structure code
+  Could not resolve type clashes
+getCertStatus(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.domainmanage.CertificateDetailDTO> )
+  Unable to fully structure code
+deleteCertificate(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.domainmanage.CertificateStatusTypeDTO> )
+  Unable to fully structure code
+deleteTenantCertificate(java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.domainmanage.CertificateStatusTypeDTO> )
+  Unable to fully structure code
+getMissingPermissions(kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.k8s.certificates.aws.CloudfrontManager
+----------------------------
+
+bindCloudfrontID(java.lang.String kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+associateDomainToCloudfront(java.lang.String java.lang.String java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [10[CASE], 5[SWITCH]], but top level block is 4[TRYBLOCK]
+
+
+com.facebook.business.cloudbridge.hub.k8s.certificates.aws.CloudfrontHandler
+----------------------------
+
+updateCloudFrontHostnameForUrl(java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+bindCloudfrontID(java.lang.String kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+associateDomainToCloudfront(java.lang.String java.lang.String java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+deleteAlias(java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+isCloudfront1pDomainInUse(java.lang.String java.lang.String java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+getMissingCloudfrontPermission(java.lang.String kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.k8s.certificates.aws.AppRunnerDomainHandler
+----------------------------
+
+load(java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.domainmanage.DNSValidationStatusTypeDTO> )
+  Unable to fully structure code
+requestCert(java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.domainmanage.CertificateCreationResultDTO> )
+  Unable to fully structure code
+requestHubCert(java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.domainmanage.CertificateCreationResultDTO> )
+  Unable to fully structure code
+requestGeneralCert(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.domainmanage.CertificateCreationResultDTO> )
+  Unable to fully structure code
+requestApprunnerCertficateInternal(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+getHubDomainManageStatus(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.storage.config.dataobjects.DomainManageStatusTypeDTO> )
+  Unable to fully structure code
+getCustomDomainAssociationStatus(java.lang.String java.lang.String boolean kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+getDomainManageStatus(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.storage.config.dataobjects.DomainManageStatusTypeDTO> )
+  Unable to fully structure code
+getCapigDomainManageStatus(java.lang.String java.lang.String boolean kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.storage.config.dataobjects.DomainManageStatusTypeDTO> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [6[SWITCH], 11[CASE]], but top level block is 4[TRYBLOCK]
+cleanUpPrimaryDomain(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+getDNSRecords(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.domainmanage.DomainRecordsDTO> )
+  Unable to fully structure code
+getHubDNSRecords(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.domainmanage.DomainRecordsDTO> )
+  Unable to fully structure code
+getCapigDNSRecords(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.domainmanage.DomainRecordsDTO> )
+  Unable to fully structure code
+getCapigDNSRecordsInternal(java.lang.String boolean kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.domainmanage.DomainRecordsDTO> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [5[SWITCH], 8[CASE]], but top level block is 2[TRYBLOCK]
+getCertStatus(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.domainmanage.CertificateDetailDTO> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [13[CASE], 6[SWITCH]], but top level block is 5[TRYBLOCK]
+deleteCertificate(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.domainmanage.CertificateStatusTypeDTO> )
+  Unable to fully structure code
+deleteTenantCertificate(java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.domainmanage.CertificateStatusTypeDTO> )
+  Unable to fully structure code
+requestTenantCert(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.domainmanage.CertificateCreationResultDTO> )
+  Unable to fully structure code
+updateIngressDomainForTenant(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.domainmanage.CertificateCreationResultDTO> )
+  Unable to fully structure code
+getTenantDNSRecords(java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.domainmanage.DomainRecordsDTO> )
+  Unable to fully structure code
+getTenantDomainManageStatus(java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.storage.config.dataobjects.DomainManageStatusTypeDTO> )
+  Unable to fully structure code
+getCertificateCounts(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.k8s.certificates.CertificateCountsDTO> )
+  Unable to fully structure code
+isTenantDataRoutingEnabled(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.k8s.certificates.TenantDataRoutingEnabledStatusDTO> )
+  Unable to fully structure code
+getDescribeCustomDomainsResult(kotlin.coroutines.Continuation<? super software.amazon.awssdk.services.apprunner.model.DescribeCustomDomainsResponse> )
+  Unable to fully structure code
+validateConnectionToInstance(java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.k8s.certificates.aws.AppRunnerCertificateManager
+----------------------------
+
+process(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+updateDomainManageStatus(kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+updateOBRecords(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.k8s.certificates.aws.AWSCertificateManager
+----------------------------
+
+process(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+  Could not resolve type clashes
+updateTenantDomainStatuses(java.util.List<com.facebook.business.cloudbridge.hub.k8s.certificates.aws.AWSCertificateManager$TenantCertToStatusMapping> java.util.List<com.facebook.business.cloudbridge.hub.k8s.certificates.aws.AWSCertificateManager$TenantCertToStatusMapping> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+updateTenantDomainForIssuedOrInactiveCerts(java.util.List<com.facebook.business.cloudbridge.hub.k8s.certificates.aws.AWSCertificateManager$TenantCertToStatusMapping> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+updateTenantDomainForFailedOrTimedOutCerts(java.util.List<com.facebook.business.cloudbridge.hub.k8s.certificates.aws.AWSCertificateManager$TenantCertToStatusMapping> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+getTenants(kotlin.coroutines.Continuation<? super java.util.List<? extends com.facebook.business.cloudbridge.datamodels.tenant.Tenant>> )
+  Unable to fully structure code
+  Could not resolve type clashes
+recordCertificateDetail(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+getCertArn(kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+getCloudfrontCertArn(kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+getPrimaryDomainName(kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+validateDNSRecords(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+validateDNSRecordsInternal(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+  Could not resolve type clashes
+validateCloudfrontDNSRecordsInternal(java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+  Could not resolve type clashes
+validateConnectionToInstance(java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+restoreDomainRelatedConfigToDefault(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+restoreCloudfrontDomainRelatedConfigToDefault(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+checkAgencyDomainCertificate(software.amazon.awssdk.services.acm.model.CertificateStatus java.lang.String java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+checkCloudfrontAgencyDomainCertificate(software.amazon.awssdk.services.acm.model.CertificateStatus java.lang.String com.facebook.business.cloudbridge.storage.config.dataobjects.DomainConfig kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+getAgencyDomain(kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.k8s.certificates.DomainHandlerBaseService
+----------------------------
+
+load(java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.domainmanage.DNSValidationStatusTypeDTO> )
+  Unable to fully structure code
+updateIngressDomainForTenant(java.lang.String java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.domainmanage.CertificateCreationResultDTO> )
+  Unable to fully structure code
+getTenant(java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.datamodels.tenant.Tenant> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.k8s.certificates.CertificateBootstrapTask
+----------------------------
+
+storeCertificateARN(java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+updateCertificateARN(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+storeAlbUrl(java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+storePrimaryDomainName(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.mutators.sgwsdk.SDKMutations
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.mutators.scheduler.ChangeSchedulerTaskFrequencyMutations
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.facebook.business.cloudbridge.hub.graphql.mutators.inframigration.StoreClientCredentialsMutations
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.mutators.inframigration.StopDomainManagementCronJobsMutations
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.mutators.inframigration.SetIsMigratingInstanceMutations
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.mutators.inframigration.SelectTenantsAndSettingsToMigrateMutations
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.facebook.business.cloudbridge.hub.graphql.mutators.inframigration.MigratePartnerFeaturesMutations
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.mutators.inframigration.MigrateInstanceMutations
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.mutators.inframigration.HandleDuplicateTenantsMutations
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.mutators.inframigration.BackupFromHostMutations
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.mutators.costmanagement.CostManagementMutation
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.mutators.config.TenantConfigObjectMutations
+----------------------------
+
+writeConfigObject(graphql.schema.DataFetchingEnvironment kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.config.ConfigObjectDTO> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.mutators.config.PartnerConfigObjectMutations
+----------------------------
+
+writeConfigObject(graphql.schema.DataFetchingEnvironment kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.config.ConfigObjectDTO> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.mutators.client.ClientMutations
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.mutators.backup.PerformBackupMutations
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.mutators.backup.BackupPrivateKeyMutations
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.mutators.autoscalelimits.nodeBasedScale.NodeBasedAutoscaleLimitsMutator
+----------------------------
+
+updateAutoscaleLimits(int kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.mutators.autoscalelimits.eventBasedScale.EventBasedAutoscaleLimitsMutator
+----------------------------
+
+updateAutoscaleLimits(int kotlin.coroutines.Continuation<? super graphql.execution.DataFetcherResult<com.facebook.business.cloudbridge.hub.graphql.data.autoscalelimits.EventBasedAutoscaleLimitsDTO>> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.mutators.autoscalelimits.dataPipelineBasedScale.DataPipelineBasedAutoscaleLimitsMutator
+----------------------------
+
+updateAutoscaleDataPipelinesLimits(int kotlin.coroutines.Continuation<? super graphql.execution.DataFetcherResult<com.facebook.business.cloudbridge.hub.graphql.data.autoscalelimits.DataPipelineBasedAutoscaleLimitsDTO>> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.mutators.account.UserMutations
+----------------------------
+
+checkIsLastAdminRole(com.facebook.business.cloudbridge.hub.graphql.data.account.UserDTO com.facebook.business.cloudbridge.datamodel.role.Role kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+attachRoleForUserInternal(java.lang.String java.lang.String io.vertx.ext.web.RoutingContext kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+detachRoleForUserInternal(java.lang.String java.lang.String io.vertx.ext.web.RoutingContext kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+changeRoleForUserInternal(java.util.Map<java.lang.String, ? extends java.lang.Object> io.vertx.ext.web.RoutingContext kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.account.ChangeRoleForUserResponseDTO> )
+  Unable to fully structure code
+isAuthorizedOnRole(com.facebook.business.cloudbridge.datamodel.role.Role io.vertx.ext.web.RoutingContext kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+addUserWithRoleInternal(java.util.Map<java.lang.String, ? extends java.lang.Object> io.vertx.ext.web.RoutingContext kotlin.coroutines.Continuation<? super graphql.execution.DataFetcherResult<com.facebook.business.cloudbridge.hub.graphql.data.account.AddUserResponseDTO>> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [16[CASE], 13[SWITCH]], but top level block is 2[TRYBLOCK]
+createUser(java.lang.String io.vertx.ext.web.RoutingContext kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.account.AddUserResponseDTO> )
+  Unable to fully structure code
+addEmptyUserInternal(java.lang.String io.vertx.ext.web.RoutingContext java.lang.String kotlin.coroutines.Continuation<? super graphql.execution.DataFetcherResult<com.facebook.business.cloudbridge.hub.graphql.data.account.AddUserResponseDTO>> )
+  Unable to fully structure code
+changePasswordInternal(io.vertx.ext.web.RoutingContext java.lang.String java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+deleteUserInternal(io.vertx.ext.web.RoutingContext java.util.Map<java.lang.String, ? extends java.lang.Object> kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+sendUserVerificationEmailInternal(io.vertx.ext.web.RoutingContext kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+updateUserTwoFAInternal(io.vertx.ext.web.RoutingContext java.util.Map<java.lang.String, ? extends java.lang.Object> kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+changePasswordByEmailInternal(java.util.Map<java.lang.String, ? extends java.lang.Object> io.vertx.ext.web.RoutingContext kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+changePasswordByLinkInternal(io.vertx.ext.web.RoutingContext java.lang.String kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+sendInvitationInternal(io.vertx.ext.web.RoutingContext java.util.Map<java.lang.String, ? extends java.lang.Object> kotlin.coroutines.Continuation<? super graphql.execution.DataFetcherResult<java.lang.String>> )
+  Unable to fully structure code
+bulkRolesUpdateForUserInternal(java.util.Map<java.lang.String, ? extends java.lang.Object> io.vertx.ext.web.RoutingContext kotlin.coroutines.Continuation<? super graphql.execution.DataFetcherResult<com.facebook.business.cloudbridge.hub.graphql.data.account.ChangeRoleForUserResponseDTO>> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.mutators.account.TenantMutations
+----------------------------
+
+createTenantInternal(java.util.Map<java.lang.String, ? extends java.lang.Object> io.vertx.ext.web.RoutingContext kotlin.coroutines.Continuation<? super graphql.execution.DataFetcherResult<com.facebook.business.cloudbridge.hub.graphql.data.account.CreateTenantResponseDTO>> )
+  Unable to fully structure code
+updateTenantInternal(java.util.Map<java.lang.String, ? extends java.lang.Object> graphql.schema.DataFetchingEnvironment kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.account.TenantMutationResponse> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [11[SWITCH], 19[CASE]], but top level block is 7[TRYBLOCK]
+updateTenantStatusInternal(java.util.Map<java.lang.String, ? extends java.lang.Object> graphql.schema.DataFetchingEnvironment kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.account.TenantMutationResponse> )
+  Unable to fully structure code
+deleteTenantInternal(java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+removeTenantSpecificMetrics(java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+removeTenantSpecificIngress(java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+  Could not resolve type clashes
+removeTenantPipelines(java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.facebook.business.cloudbridge.hub.graphql.mutators.account.AutomaticSystemOptimizationsMutations
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.mutators.SolutionsVersionsMutations
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.mutators.SignalsGatewayInstanceMutation
+----------------------------
+
+setIsSignalsGatewayInstanceInternal(boolean io.vertx.ext.web.RoutingContext kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.mutators.PartnerMutations
+----------------------------
+
+activatePartnerInternal(java.lang.String java.lang.String java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+acceptSignalsGatewayTermsInternal(boolean boolean io.vertx.ext.web.RoutingContext kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [1[TRYBLOCK]], but top level block is 16[WHILELOOP]
+updatePartnerNameInternal(java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+saveSMTPConfigurationInternal(java.util.Map<java.lang.String, ? extends java.lang.Object> kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.account.PartnerSMTPDTO> )
+  Unable to fully structure code
+updateSMTPEnabledInternal(boolean kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.account.SMTPStatusDTO> )
+  Unable to fully structure code
+sendEmailInternal(io.vertx.ext.web.RoutingContext java.lang.String java.lang.String java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+cleanupEmailConfigurationInternal(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.account.PartnerSMTPDTO> )
+  Unable to fully structure code
+getSMTPConfiguration(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.account.PartnerSMTPDTO> )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+update2FAConfigurationInternal(java.util.Map<java.lang.String, ? extends java.lang.Object> kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.account.TwoFactorAuthenticationDTO> )
+  Unable to fully structure code
+confirmPluginStateInternal(boolean kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.facebook.business.cloudbridge.hub.graphql.mutators.IngressDomainMutation
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+updateIngressInternal(com.facebook.business.cloudbridge.datamodels.tenant.Tenant java.lang.String kotlin.coroutines.Continuation<? super graphql.execution.DataFetcherResult<com.facebook.business.cloudbridge.hub.graphql.data.IngressDomainDTO>> )
+  Unable to fully structure code
+updateSnippetRules(java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+createCustomHostnameIfNeeded(java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.mutators.FileEventSourceMutator
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.facebook.business.cloudbridge.hub.graphql.mutators.DownloadSystemLogsMutations
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.mutators.CertificateMutations
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.mutators.AutomaticSubscriptionMutations
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.mutators.ActiveTelemetryMutations
+----------------------------
+
+updateShouldUseActiveTelemetry(boolean kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.fetchers.subscription.AutomaticSubscriptionEnabledQueries
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.fetchers.sgwsdk.SDKVersionInfoQuery
+----------------------------
+
+getSDKVersion(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.sgwsdk.SDKVersionInfoDTO> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.fetchers.sgwsdk.SDKInstallationResultQuery
+----------------------------
+
+getSDKInstallationResult(io.vertx.ext.web.RoutingContext kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.web.sgwsdk.GatewaySDKInstallation> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.fetchers.scheduler.GetAllScheduledTaskQuery
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.fetchers.plugins.PartnerIntegrationPluginQuery
+----------------------------
+
+partnerPlugins(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.plugins.PartnerIntegrationPluginDTO> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.fetchers.inframigration.TenantBackupsQuery
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.fetchers.inframigration.PartnerFeaturesAvailabilityQuery
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.fetchers.inframigration.GetTenantMigrationStatusQuery
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.fetchers.inframigration.GetMigrationTenantsQuery
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.fetchers.inframigration.GetMigrationStatusQuery
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.fetchers.inframigration.GetDuplicateTenantsQuery
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.fetchers.inframigration.GetAllTenantQuery
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.fetchers.inframigration.GetAllMigrationsQuery
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.fetchers.inframigration.GetAllMigratingTenantDataQuery
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.fetchers.inframigration.DomainMigrationConfigQuery
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.fetchers.domainmanage.cloudflare.gcp.CloudflareGcpCertificateHandler
+----------------------------
+
+getCertificateId(kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+configureCertificate(java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+performCertificateActivationCheck(java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.fetchers.domainmanage.cloudflare.aws.CloudflareAwsCertificateHandler
+----------------------------
+
+createCertificate(java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.fetchers.domainmanage.model.CertificateCreationResponse> )
+  Unable to fully structure code
+getDnsValidationRecords(java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.fetchers.domainmanage.model.CertificateCreationResponse> )
+  Unable to fully structure code
+  Could not resolve type clashes
+getActivateCertificateStep(java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.fetchers.domainmanage.model.SetupDomainStepStatus> )
+  Unable to fully structure code
+isCertificateAssociatedWithALB(kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+getCreateDNSRecordsStep(java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.fetchers.domainmanage.model.SetupDomainStepStatus> )
+  Unable to fully structure code
+configureCertificate(java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+performCertificateActivationCheck(java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+getCertificateId(kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.fetchers.domainmanage.cloudflare.aws.CloudflareApprunnerCertificateHandler
+----------------------------
+
+getActivateCertificateStep(java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.fetchers.domainmanage.model.SetupDomainStepStatus> )
+  Unable to fully structure code
+getCreateDNSRecordsStep(java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.fetchers.domainmanage.model.SetupDomainStepStatus> )
+  Unable to fully structure code
+configureCertificate(java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [1[TRYBLOCK]], but top level block is 20[UNCONDITIONALDOLOOP]
+performCertificateActivationCheck(java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+getCertificateId(kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+createCertificate(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.fetchers.domainmanage.cloudflare.SkipCloudflareQuery
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.fetchers.domainmanage.cloudflare.DomainUpdater
+----------------------------
+
+updateDomainAndZoneId(java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.fetchers.domainmanage.model.SaveDomainResult> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.fetchers.domainmanage.cloudflare.DomainSetupChangeDetector
+----------------------------
+
+isDomainSetupIncomplete(kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.fetchers.domainmanage.cloudflare.DomainManagementStatusQuery
+----------------------------
+
+getDomainManagementStatus(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.fetchers.domainmanage.cloudflare.model.DomainManagementStatus> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.fetchers.domainmanage.cloudflare.DomainManagementHandler
+----------------------------
+
+handleDomainManagement(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+updateCloudflareDomainIfApplicable(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.fetchers.domainmanage.cloudflare.CloudflareZoneIdRefresher
+----------------------------
+
+refreshZoneId(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.fetchers.domainmanage.cloudflare.model.CloudflareZoneIdRefreshResult> )
+  Unable to fully structure code
+reloadZoneId(kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.fetchers.domainmanage.cloudflare.CloudflareSnippetCreator
+----------------------------
+
+createSnippet(java.lang.String java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.domainmanage.CloudflareSnippetCreationResultDTO> )
+  Unable to fully structure code
+hasSnippetOrCreate(java.lang.String java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.domainmanage.CloudflareSnippetCreationResultDTO> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.fetchers.domainmanage.cloudflare.CloudflareFallbackDomainCreator
+----------------------------
+
+createFallbackDomain(java.lang.String java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.fetchers.domainmanage.cloudflare.model.CloudflareStepResult> )
+  Unable to fully structure code
+getCreateFallbackDomainStep(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.fetchers.domainmanage.model.SetupDomainStepStatus> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.fetchers.domainmanage.cloudflare.CloudflareDnsRecordsHelper
+----------------------------
+
+getParameters(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.fetchers.domainmanage.cloudflare.model.CloudflareDnsParameters> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.fetchers.domainmanage.cloudflare.CloudflareDnsRecordsCreator
+----------------------------
+
+getCreateDNSRecordsStep(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.fetchers.domainmanage.model.SetupDomainStepStatus> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.fetchers.domainmanage.cloudflare.CloudflareApiTokenUpdater
+----------------------------
+
+update(java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.fetchers.domainmanage.cloudflare.model.CloudflareTokenAndZoneIdSaveResult> )
+  Unable to fully structure code
+cleanToken(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.fetchers.domainmanage.cloudflare.model.CloudflareTokenAndZoneIdSaveResult> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.fetchers.domainmanage.SuggestedDomainsQuery
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.fetchers.domainmanage.SetupDomainStatusQuery
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+setupDetails(kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.hub.graphql.fetchers.domainmanage.model.SetupDomainStepStatus>> )
+  Unable to fully structure code
+status(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.fetchers.domainmanage.model.SetupDomainStatusTypes> )
+  Unable to fully structure code
+  Could not resolve type clashes
+setSetupCompleteIfApplicable(java.util.List<com.facebook.business.cloudbridge.hub.graphql.fetchers.domainmanage.model.SetupDomainStepStatus> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.fetchers.domainmanage.DomainManagementVerticle
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.fetchers.domainmanage.DomainManagementQueries
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.fetchers.domainmanage.DomainDNSQueries
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.fetchers.costmanagement.CostManagementQuery
+----------------------------
+
+costManagement(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.CostDTO> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.fetchers.config.TenantConfigObjectQuery
+----------------------------
+
+getConfigObject(graphql.schema.DataFetchingEnvironment kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.config.ConfigObjectDTO> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.fetchers.config.TenantCacheQuery
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.fetchers.config.PartnerConfigObjectQuery
+----------------------------
+
+getConfigObject(graphql.schema.DataFetchingEnvironment kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.config.ConfigObjectDTO> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.fetchers.config.ConfigDaoDebugService
+----------------------------
+
+readPartnerConfig(java.lang.String boolean kotlin.coroutines.Continuation<? super io.vertx.core.json.JsonObject> )
+  Unable to fully structure code
+readTenantConfig(java.lang.String java.lang.String boolean kotlin.coroutines.Continuation<? super io.vertx.core.json.JsonObject> )
+  Unable to fully structure code
+updatePartnerConfig(java.lang.String io.vertx.core.json.pointer.JsonPointer java.lang.String kotlin.coroutines.Continuation<? super io.vertx.core.json.JsonObject> )
+  Unable to fully structure code
+updateTenantConfig(java.lang.String java.lang.String io.vertx.core.json.pointer.JsonPointer java.lang.String kotlin.coroutines.Continuation<? super io.vertx.core.json.JsonObject> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.fetchers.config.ConfigCacheQuery
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.facebook.business.cloudbridge.hub.graphql.fetchers.client.ClientQuery
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.fetchers.backup.BackupPrivateKeyQuery
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.fetchers.autoscalelimits.nodeBasedScale.NodeBasedAutoscaleLimitsQuery
+----------------------------
+
+getAutoscaleLimits(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.autoscalelimits.EKSAutoscaleLimitsDTO> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.fetchers.autoscalelimits.eventBasedScale.EventBasedAutoscaleLimitsQuery
+----------------------------
+
+getAutoscaleLimits(kotlin.coroutines.Continuation<? super graphql.execution.DataFetcherResult<com.facebook.business.cloudbridge.hub.graphql.data.autoscalelimits.EventBasedAutoscaleLimitsDTO>> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.fetchers.autoscalelimits.dataPipelineBasedScale.DataPipelineBasedAutoscaleLimitsQuery
+----------------------------
+
+getAutoscaleDataPipelinesLimits(kotlin.coroutines.Continuation<? super graphql.execution.DataFetcherResult<com.facebook.business.cloudbridge.hub.graphql.data.autoscalelimits.DataPipelineBasedAutoscaleLimitsDTO>> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.fetchers.account.UserQuery
+----------------------------
+
+getUsersPage(graphql.schema.DataFetchingEnvironment java.lang.String java.lang.String int kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.common.EdgeDTO<com.facebook.business.cloudbridge.hub.graphql.data.account.UserDTO>>> )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.facebook.business.cloudbridge.hub.graphql.fetchers.account.TenantsQuery
+----------------------------
+
+getTenants(graphql.schema.DataFetchingEnvironment kotlin.coroutines.Continuation<? super graphql.execution.DataFetcherResult<com.facebook.business.cloudbridge.common.ConnectionDTO<com.facebook.business.cloudbridge.hub.graphql.data.account.TenantDTO>>> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [1[TRYBLOCK]], but top level block is 11[WHILELOOP]
+getTenantDTO(com.facebook.business.cloudbridge.datamodel.tenant.Tenant com.facebook.business.cloudbridge.controlplane.account.role.RoleStore com.facebook.business.cloudbridge.controlplane.account.AuthzEngine graphql.schema.DataFetchingEnvironment kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.account.TenantDTO> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.fetchers.account.TenantsAccountStatusQuery
+----------------------------
+
+getTenantsAccountStatusDTO(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.account.TenantsAccountStatusDTO> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.fetchers.account.TenantsAccountIssuesQuery
+----------------------------
+
+getTenantsDomainSetupIncomplete(com.facebook.business.cloudbridge.controlplane.account.role.RoutingContextRoleStore kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.account.TenantsDTO> )
+  Unable to fully structure code
+getTenantsDataSetInvalidToken(com.facebook.business.cloudbridge.controlplane.account.role.RoutingContextRoleStore kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.account.TenantsDTO> )
+  Unable to fully structure code
+  Could not resolve type clashes
+getTenantsDataSetNotPublishing(com.facebook.business.cloudbridge.controlplane.account.role.RoutingContextRoleStore kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.account.TenantsDTO> )
+  Unable to fully structure code
+getTenantsDataSetNotReceiving(com.facebook.business.cloudbridge.controlplane.account.role.RoutingContextRoleStore kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.account.TenantsDTO> )
+  Unable to fully structure code
+getTenant(com.facebook.business.cloudbridge.datamodels.tenant.Tenant com.facebook.business.cloudbridge.controlplane.account.role.RoutingContextRoleStore kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.account.TenantDTO> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.fetchers.account.TenantUsageQuery
+----------------------------
+
+getTenantUsageDTO(java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.account.TenantUsageDTO> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.fetchers.account.TenantSearchQuery
+----------------------------
+
+searchTenants(java.util.Map<java.lang.String, ? extends java.lang.Object> kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.account.TenantSearchResultDTO> )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.facebook.business.cloudbridge.hub.graphql.fetchers.account.TenantQuery
+----------------------------
+
+getTenantDTO(java.lang.String boolean graphql.schema.DataFetchingEnvironment boolean kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.account.TenantDTO> )
+  Unable to fully structure code
+getRoles(com.facebook.business.cloudbridge.datamodel.tenant.TenantId kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.hub.graphql.data.account.RoleDTO>> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.fetchers.account.PartnerQuery
+----------------------------
+
+getPartnerDTO(graphql.schema.DataFetchingEnvironment kotlin.coroutines.Continuation<? super graphql.execution.DataFetcherResult<com.facebook.business.cloudbridge.hub.graphql.data.account.PartnerDTO>> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Started 2 blocks at once
+getRoles(kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.hub.graphql.data.account.RoleDTO>> )
+  Unable to fully structure code
+getSMTPConfiguration(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.account.PartnerSMTPDTO> )
+  Unable to fully structure code
+get2FAConfiguration(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.account.TwoFactorAuthenticationDTO> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.fetchers.account.CurrentUserQuery
+----------------------------
+
+getCurrentUserById(java.lang.String boolean boolean graphql.schema.DataFetchingEnvironment kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.account.CurrentUserDTO> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.fetchers.account.AutomaticSystemOptimizationsQuery
+----------------------------
+
+getAutomaticSystemOptimizationsStatus(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.account.AutomaticSystemOptimizationsDTO> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.fetchers.account.AccountUtils
+----------------------------
+
+isOnlyAdmin(java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+getTenantStatus(com.facebook.business.cloudbridge.datamodel.tenant.Tenant kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.controlplane.account.tenant.TenantStatus> )
+  Unable to fully structure code
+getUserById(java.lang.String boolean io.vertx.ext.web.RoutingContext boolean kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.account.UserDTO> )
+  Unable to fully structure code
+  Could not resolve type clashes
+getDefaultTenantAccountId(java.lang.String io.vertx.ext.web.RoutingContext kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.fetchers.RoutesQuery
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+processPartnerConfig(java.util.List<com.facebook.business.cloudbridge.hub.graphql.data.PartnerConfigDTO> graphql.schema.DataFetchingEnvironment kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.hub.graphql.data.PartnerConfigDTO>> )
+  Unable to fully structure code
+processSolutions(java.util.List<com.facebook.business.cloudbridge.hub.graphql.data.RouteDTO> kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.hub.graphql.data.RouteDTO>> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.fetchers.PartnerDisplayNameQuery
+----------------------------
+
+getPartnerDisplayName(kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.fetchers.IngressDomainQuery
+----------------------------
+
+fetchIngressDomains(com.facebook.business.cloudbridge.commons.web.DNSValidator java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.hub.graphql.data.IngressDomainDTO> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.fetchers.FileEventSourceQueries
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.hub.graphql.fetchers.CombinedSolutionVersionsQuery
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.facebook.business.cloudbridge.hub.graphql.fetchers.ClusterRegionSupportedQuery
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.web.firstPartyMigration.FirstPartyMigrationHandler
+----------------------------
+
+featureEnabled(kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+handleCoro(io.vertx.ext.web.RoutingContext kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code

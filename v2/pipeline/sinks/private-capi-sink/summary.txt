@@ -1,0 +1,23 @@
+Summary for /Users/kieranclaessens/sgw-pentest-prep/capig_2_4_0_jars/private-capi-sink.jar
+Decompiled with CFR 0.152
+
+
+com.meta.business.cloudbridge.service.pipeline.PrivatePipelineServiceCAPIPublisherFactory
+----------------------------
+
+getPublisher(java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.service.eventbridge.pipeline.EventsPublisher> )
+  Unable to fully structure code
+
+
+com.meta.business.cloudbridge.service.pipeline.PrivateConversionsApiSingleDestPublisher
+----------------------------
+
+publish(java.util.List<com.facebook.business.cloudbridge.service.eventbridge.data.ProcessableEvent> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [18[CASE], 13[SWITCH]], but top level block is 4[TRYBLOCK]
+
+
+com.meta.business.cloudbridge.service.pipeline.PrivateConversionsAPIMultiDestPublisher
+----------------------------
+
+consume(com.facebook.business.pipeline.api.vos.PipelineDataRequestVO kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code

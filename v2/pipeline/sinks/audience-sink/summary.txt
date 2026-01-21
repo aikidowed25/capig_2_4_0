@@ -1,0 +1,9 @@
+Summary for /Users/kieranclaessens/sgw-pentest-prep/capig_2_4_0_jars/audience-sink.jar
+Decompiled with CFR 0.152
+
+
+com.facebook.business.cloudbridge.service.eventbridge.pipeline.PipelineServiceAudienceStorePublisherFactory
+----------------------------
+
+getPublisher(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.service.eventbridge.pipeline.EventsPublisher> )
+  Unable to fully structure code

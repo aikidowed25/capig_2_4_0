@@ -1,0 +1,13 @@
+Summary for /Users/kieranclaessens/sgw-pentest-prep/capig_2_4_0_jars/cb-meters-api.jar
+Decompiled with CFR 0.152
+
+
+com.facebook.business.cloudbridge.metricsAggregators.data.RangeVectorResponse
+----------------------------
+
+keyOf(java.lang.Object )
+  Ignored method signature, as it can't be verified against descriptor
+keyOf(java.lang.Object )
+  Ignored method signature, as it can't be verified against descriptor
+keyOf(java.lang.Object )
+  Ignored method signature, as it can't be verified against descriptor

@@ -1,0 +1,62 @@
+Summary for /Users/kieranclaessens/sgw-pentest-prep/capig_2_4_0_jars/cb-audience-infra.jar
+Decompiled with CFR 0.152
+
+
+com.facebook.business.audience.infra.impl.AudienceTableManagerImpl
+----------------------------
+
+createAudienceTables(java.util.List<com.facebook.business.audience.infra.db.Table> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [1[TRYBLOCK], 2[TRYBLOCK]], but top level block is 14[WHILELOOP]
+optimizeAudienceTables(java.util.List<com.facebook.business.audience.infra.db.Table> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [2[TRYBLOCK], 1[TRYBLOCK]], but top level block is 18[WHILELOOP]
+hasTable(java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Started 2 blocks at once
+updateTableVersion(java.util.List<com.facebook.business.audience.infra.TableVersion> kotlin.coroutines.Continuation<? super java.lang.Integer> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Started 2 blocks at once
+
+
+com.facebook.business.audience.infra.impl.AudienceStreamManagerImpl
+----------------------------
+
+ingestAudience(java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.audience.infra.AudienceStreamResponseStatus> )
+  Unable to fully structure code
+
+
+com.facebook.business.audience.infra.impl.AudienceFetcherImpl
+----------------------------
+
+fetchAudienceRecords(java.lang.String java.lang.String int java.lang.String com.facebook.business.audience.infra.AudienceFetcher$QueryType kotlin.coroutines.Continuation<? super kotlin.Pair<? extends java.util.Iterator<com.facebook.business.cloudbridge.config.access.AudienceRecordData>, java.lang.String>> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [7[SWITCH], 10[CASE]], but top level block is 3[TRYBLOCK]
+
+
+com.facebook.business.audience.infra.impl.AudienceAggregatorImpl
+----------------------------
+
+startAggregation(java.lang.String java.util.List<java.lang.String> java.util.List<java.lang.String> kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [1[TRYBLOCK], 2[TRYBLOCK]], but top level block is 16[WHILELOOP]
+getAggregateAudienceCount(java.lang.String java.lang.String java.lang.String kotlin.coroutines.Continuation<? super java.lang.Long> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Started 2 blocks at once
+eraseOldData(java.util.List<java.lang.String> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [1[TRYBLOCK], 2[TRYBLOCK]], but top level block is 14[WHILELOOP]
+outputQueryResults(com.facebook.business.audience.infra.db.QueryResults kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.audience.infra.db.impl.AthenaQueryResults
+----------------------------
+
+outputQueryResults(com.facebook.business.audience.infra.db.QueryResults kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.audience.infra.db.impl.AthenaConnection
+----------------------------
+
+waitForQueryToComplete(com.facebook.business.audience.infra.db.Query java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.audience.infra.db.ExecutionDetails> )
+  Unable to fully structure code
+executeQuery(com.facebook.business.audience.infra.db.Query kotlin.coroutines.Continuation<? super com.facebook.business.audience.infra.db.QueryResults> )
+  Unable to fully structure code
+listTables(kotlin.coroutines.Continuation<? super java.util.List<java.lang.String>> )
+  Unable to fully structure code
+hasTable(java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code

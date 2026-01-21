@@ -1,0 +1,1074 @@
+Summary for /Users/kieranclaessens/sgw-pentest-prep/capig_2_4_0_jars/capig-controlplane.jar
+Decompiled with CFR 0.152
+
+
+com.facebook.business.cloudbridge.capig.controlplane.web.scheduler.CapigSchedulerTriggerHandler
+----------------------------
+
+handleCoro(io.vertx.ext.web.RoutingContext kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.web.profileTelemetry.ProfileTelemetryService
+----------------------------
+
+profile(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.web.profileTelemetry.ProfileTelemetryHandler
+----------------------------
+
+handleCoro(io.vertx.ext.web.RoutingContext kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.web.pipelineHealth.PipelineHealthMetricsHandler
+----------------------------
+
+run(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.scheduler.task.SchedulerTaskResult> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.web.onboardMetaPixel.AccessTokenRetriever
+----------------------------
+
+getTenantIdAndAccessToken(java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.capig.controlplane.web.onboardMetaPixel.TenantIdAndAccessToken> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.web.offlineEvent.FileEventsAsyncJobHandler
+----------------------------
+
+featureEnabled$signals_cloudbridge_cloudbridge_root_cloudbridge_capig_capig_controlplane_jar_java17(kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+handleCoro(io.vertx.ext.web.RoutingContext kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.web.healthcheck.telemetry.HealthCheckTelemetryService
+----------------------------
+
+getMessage(java.util.List<java.lang.String> kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.commons.activeTelemetry.TelemetryMessage<com.facebook.business.cloudbridge.commons.healthcheck.HealthCheckTelemetryPayload>> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [1[TRYBLOCK]], but top level block is 10[WHILELOOP]
+getTenantCapiConfigMapping(java.util.List<java.lang.String> kotlin.coroutines.Continuation<? super java.util.Map<java.lang.String, ? extends java.util.List<com.facebook.business.cloudbridge.storage.config.dataobjects.MetaCAPIConfig>>> )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.facebook.business.cloudbridge.capig.controlplane.web.healthcheck.telemetry.CapigHealthCheckTelemetryHandler
+----------------------------
+
+run(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.scheduler.task.SchedulerTaskResult> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.web.healthcheck.rules.AccessTokenCheck
+----------------------------
+
+runCheckConfig(java.util.Map<java.lang.String, ? extends java.util.List<com.facebook.business.cloudbridge.storage.config.dataobjects.MetaCAPIConfig>> kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.commons.healthcheck.HealthCheckRuleDetail> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.web.gatewaysdk.AppSdkConfigHandler
+----------------------------
+
+handleCoro(io.vertx.ext.web.RoutingContext kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+getTelemetryConfig(kotlin.coroutines.Continuation<? super java.util.Map<java.lang.String, java.lang.Boolean>> )
+  Unable to fully structure code
+getCrashShieldConfig(kotlin.coroutines.Continuation<? super java.util.Map<java.lang.String, java.lang.Boolean>> )
+  Unable to fully structure code
+getSDKFeatures(kotlin.coroutines.Continuation<? super java.util.Map<java.lang.String, java.lang.Boolean>> )
+  Unable to fully structure code
+isSDKFeatureNotBlocklisted(java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.web.gatewaysdk.AppSDKConfigSyncService
+----------------------------
+
+run(kotlin.coroutines.Continuation<? super kotlinx.coroutines.Job> )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [2[TRYBLOCK]], but top level block is 14[WHILELOOP]
+
+
+com.facebook.business.cloudbridge.capig.controlplane.web.gatewaysdk.AppSDKConfigSyncRoutesHandler
+----------------------------
+
+run(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.scheduler.task.SchedulerTaskResult> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.web.gatewaysdk.AhsdkDownloadHandler
+----------------------------
+
+handleSuspend(io.vertx.ext.web.RoutingContext kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [8[CASE], 5[SWITCH]], but top level block is 2[TRYBLOCK]
+
+
+com.facebook.business.cloudbridge.capig.controlplane.web.diagnostics.utils.CapiEmqUtils
+----------------------------
+
+getCapiDestinationData(java.lang.String com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datadestination.DataDestinationDTO com.facebook.business.cloudbridge.dao.datadestination.DataDestinationDbDao kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.capig.controlplane.web.diagnostics.utils.CapiEmqUtils$CapiDestinationData> )
+  Unable to fully structure code
+fetchEmqData(io.vertx.ext.web.client.WebClient java.lang.String com.facebook.business.cloudbridge.capig.controlplane.web.diagnostics.utils.CapiEmqUtils$CapiDestinationData java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.capig.controlplane.web.diagnostics.utils.CapiEmqUtils$EmqApiResponse> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.web.diagnostics.rules.dataSource.VersionMismatchCheck
+----------------------------
+
+runImpl(com.facebook.business.cloudbridge.datamodels.tenant.Tenant java.util.List<com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datasource.DataSourceDTO> kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.capig.controlplane.web.diagnostics.CapigDiagnosticResult>> )
+  Unable to fully structure code
+genVersionMismatchResult(com.facebook.business.cloudbridge.datamodels.tenant.Tenant com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datasource.DataSourceDTO kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.capig.controlplane.web.diagnostics.CapigDiagnosticResult> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.web.diagnostics.rules.dataSource.SelectedEventTrafficCheck
+----------------------------
+
+runImpl(com.facebook.business.cloudbridge.datamodels.tenant.Tenant java.util.List<com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datasource.DataSourceDTO> kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.capig.controlplane.web.diagnostics.CapigDiagnosticResult>> )
+  Unable to fully structure code
+getSelectedEventTrafficStatus(com.facebook.business.cloudbridge.datamodels.tenant.Tenant com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datasource.DataSourceDTO kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.capig.controlplane.web.diagnostics.CapigDiagnosticResult> )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.facebook.business.cloudbridge.capig.controlplane.web.diagnostics.rules.dataSource.SKAdNetworkConfigCheck
+----------------------------
+
+runImpl(com.facebook.business.cloudbridge.datamodels.tenant.Tenant java.util.List<com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datasource.DataSourceDTO> kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.capig.controlplane.web.diagnostics.CapigDiagnosticResult>> )
+  Unable to fully structure code
+getSKAdNetworkConfigStatus(java.lang.String com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datasource.DataSourceDTO kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.diagnostic.DiagnosticResultStatus> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.web.diagnostics.rules.dataSource.RequiredParametersCheck
+----------------------------
+
+runImpl(com.facebook.business.cloudbridge.datamodels.tenant.Tenant java.util.List<com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datasource.DataSourceDTO> kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.capig.controlplane.web.diagnostics.CapigDiagnosticResult>> )
+  Unable to fully structure code
+genMissingRequiredParameterResult(com.facebook.business.cloudbridge.datamodels.tenant.Tenant com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datasource.DataSourceDTO kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.capig.controlplane.web.diagnostics.CapigDiagnosticResult> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [1[CASE]], but top level block is 5[SWITCH]
+
+
+com.facebook.business.cloudbridge.capig.controlplane.web.diagnostics.rules.dataSource.PurchaseEventCheck
+----------------------------
+
+runImpl(com.facebook.business.cloudbridge.datamodels.tenant.Tenant java.util.List<com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datasource.DataSourceDTO> kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.capig.controlplane.web.diagnostics.CapigDiagnosticResult>> )
+  Unable to fully structure code
+genPurchaseEventDiagnosticResult(com.facebook.business.cloudbridge.datamodels.tenant.Tenant com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datasource.DataSourceDTO kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.capig.controlplane.web.diagnostics.CapigDiagnosticResult> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [1[CASE]], but top level block is 5[SWITCH]
+
+
+com.facebook.business.cloudbridge.capig.controlplane.web.diagnostics.rules.dataSource.MetaPixelInstanceStatusCheck
+----------------------------
+
+runImpl(com.facebook.business.cloudbridge.datamodels.tenant.Tenant java.util.List<com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datasource.DataSourceDTO> kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.capig.controlplane.web.diagnostics.CapigDiagnosticResult>> )
+  Unable to fully structure code
+genIsMetaPixelOnboardedOnCurrentInstanceStatus(java.lang.String com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datasource.DataSourceDTO kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.diagnostic.DiagnosticResultStatus> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.web.diagnostics.rules.dataSource.InboundEventTrafficCheck
+----------------------------
+
+runImpl(com.facebook.business.cloudbridge.datamodels.tenant.Tenant java.util.List<com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datasource.DataSourceDTO> kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.capig.controlplane.web.diagnostics.CapigDiagnosticResult>> )
+  Unable to fully structure code
+getInboundTrafficStatus(com.facebook.business.cloudbridge.datamodels.tenant.Tenant com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datasource.DataSourceDTO kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.diagnostic.DiagnosticResultStatus> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.web.diagnostics.rules.dataSource.DataDestinationLinkingStatusCheck
+----------------------------
+
+runImpl(com.facebook.business.cloudbridge.datamodels.tenant.Tenant java.util.List<com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datasource.DataSourceDTO> kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.capig.controlplane.web.diagnostics.CapigDiagnosticResult>> )
+  Unable to fully structure code
+genDataDestinationLinkingStatus(java.lang.String com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datasource.DataSourceDTO kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.diagnostic.DiagnosticResultStatus> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.web.diagnostics.rules.dataSource.AHSDKUpgradeCheck
+----------------------------
+
+runImpl(com.facebook.business.cloudbridge.datamodels.tenant.Tenant java.util.List<com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datasource.DataSourceDTO> kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.capig.controlplane.web.diagnostics.CapigDiagnosticResult>> )
+  Unable to fully structure code
+genAHSDKUpgradeStatus(java.lang.String com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datasource.DataSourceDTO kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.diagnostic.DiagnosticResultStatus> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.web.diagnostics.rules.dataDestination.PublishErrorRateCheck
+----------------------------
+
+runImpl(com.facebook.business.cloudbridge.datamodels.tenant.Tenant java.util.List<com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datadestination.DataDestinationDTO> kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.capig.controlplane.web.diagnostics.CapigDiagnosticResult>> )
+  Unable to fully structure code
+getErrorRateStatus(com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datadestination.DataDestinationDTO kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.diagnostic.DiagnosticResultStatus> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.web.diagnostics.rules.dataDestination.OutboundEventTrafficCheck
+----------------------------
+
+runImpl(com.facebook.business.cloudbridge.datamodels.tenant.Tenant java.util.List<com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datadestination.DataDestinationDTO> kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.capig.controlplane.web.diagnostics.CapigDiagnosticResult>> )
+  Unable to fully structure code
+getOutboundTrafficStatus(com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datadestination.DataDestinationDTO kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.diagnostic.DiagnosticResultStatus> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.web.diagnostics.rules.dataDestination.CapiEventMatchQualityScoreCheck
+----------------------------
+
+runImpl(com.facebook.business.cloudbridge.datamodels.tenant.Tenant java.util.List<com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datadestination.DataDestinationDTO> kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.capig.controlplane.web.diagnostics.CapigDiagnosticResult>> )
+  Unable to fully structure code
+fetchEmqScore(java.lang.String com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datadestination.DataDestinationDTO kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.diagnostic.DiagnosticResultStatus> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.web.diagnostics.rules.dataDestination.CapiEventMatchQualityAvailabilityCheck
+----------------------------
+
+runImpl(com.facebook.business.cloudbridge.datamodels.tenant.Tenant java.util.List<com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datadestination.DataDestinationDTO> kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.capig.controlplane.web.diagnostics.CapigDiagnosticResult>> )
+  Unable to fully structure code
+checkEmqAvailability(java.lang.String com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datadestination.DataDestinationDTO kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.diagnostic.DiagnosticResultStatus> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.web.diagnostics.rules.dataDestination.CapiDestinationStatusCheck
+----------------------------
+
+runImpl(com.facebook.business.cloudbridge.datamodels.tenant.Tenant java.util.List<com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datadestination.DataDestinationDTO> kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.capig.controlplane.web.diagnostics.CapigDiagnosticResult>> )
+  Unable to fully structure code
+getMetaDatasetHasAppAssociatedStatus(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.diagnostic.DiagnosticResultStatus> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.web.diagnostics.rules.dataDestination.CapiAccessTokenStatusCheck
+----------------------------
+
+runImpl(com.facebook.business.cloudbridge.datamodels.tenant.Tenant java.util.List<com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datadestination.DataDestinationDTO> kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.capig.controlplane.web.diagnostics.CapigDiagnosticResult>> )
+  Unable to fully structure code
+genCapiAccessTokenStatusCheck(java.lang.String com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datadestination.DataDestinationDTO kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.diagnostic.DiagnosticResultStatus> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.web.diagnostics.rules.dataDestination.AudienceConsumerStatusCheck
+----------------------------
+
+runImpl(com.facebook.business.cloudbridge.datamodels.tenant.Tenant java.util.List<com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datadestination.DataDestinationDTO> kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.capig.controlplane.web.diagnostics.CapigDiagnosticResult>> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.web.diagnostics.DiagnosticsRoutesHandler
+----------------------------
+
+run(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.scheduler.task.SchedulerTaskResult> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.web.diagnostics.CapigNotificationDiagnosticRule
+----------------------------
+
+runWithNotifications(com.facebook.business.cloudbridge.datamodels.tenant.Tenant java.util.List<? extends T> kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.notification.Notification>> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.web.diagnostics.CapigDiagnosticsService
+----------------------------
+
+runJob(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+generateMessageNotifications(com.facebook.business.cloudbridge.datamodels.tenant.Tenant com.facebook.business.cloudbridge.storage.config.dataobjects.NotificationSubjectType com.facebook.business.cloudbridge.capig.controlplane.web.diagnostics.CapigNotificationDiagnosticRuleRepository<T> java.util.List<? extends T> kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.notification.Notification>> )
+  Unable to fully structure code
+  Could not resolve type clashes
+createDiagnosticNotifications(com.facebook.business.cloudbridge.capig.controlplane.web.diagnostics.CapigNotificationDiagnosticRule<T> com.facebook.business.cloudbridge.storage.config.dataobjects.NotificationSubjectType com.facebook.business.cloudbridge.datamodels.tenant.Tenant java.util.List<? extends T> kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.notification.Notification>> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.web.diagnostics.CapigDiagnosticRule
+----------------------------
+
+run(com.facebook.business.cloudbridge.datamodels.tenant.Tenant java.util.List<? extends T> kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.capig.controlplane.web.diagnostics.CapigDiagnosticResult>> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.web.dataDestination.DataDestinationAuthHandler
+----------------------------
+
+handleClientCredentialsAuth(graphql.schema.DataFetchingEnvironment io.vertx.ext.web.client.HttpRequest<io.vertx.core.buffer.Buffer> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.web.blockedEventTypes.CapigBlockedEventTypesHandler
+----------------------------
+
+handleCoro(io.vertx.ext.web.RoutingContext kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.web.audience.CustomAudienceOptimizationHandler
+----------------------------
+
+run(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.scheduler.task.SchedulerTaskResult> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.web.audience.CustomAudienceHandler
+----------------------------
+
+run(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.scheduler.task.SchedulerTaskResult> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.web.audience.CustomAudienceAggregationHandler
+----------------------------
+
+run(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.scheduler.task.SchedulerTaskResult> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.web.activeTelemetry.CapigTelemetryService
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+getVersion(kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+getInlineMetricsProviders(java.util.List<java.lang.String> com.facebook.business.cloudbridge.flags.CloudbridgeFlags boolean kotlin.coroutines.Continuation<? super java.util.List<? extends com.facebook.business.cloudbridge.cb.telemetry.MetricsProvider>> )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.utils.PluginUtilKt
+----------------------------
+
+isMetaCapiPluginEnabled(com.facebook.business.cloudbridge.storage.config.ConfigDao kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+isGoogleBigQueryPluginEnabled(com.facebook.business.cloudbridge.storage.config.ConfigDao kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+isMetaDfcaPluginEnabled(com.facebook.business.cloudbridge.storage.config.ConfigDao kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.utils.PipelineHealthUtils
+----------------------------
+
+hasComponentDiagnostics(com.facebook.business.cloudbridge.notification.NotificationService java.lang.String java.lang.String com.facebook.business.cloudbridge.storage.config.dataobjects.NotificationSeverity kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+getSubjectDiagnostics(com.facebook.business.cloudbridge.notification.NotificationService java.lang.String java.lang.String kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.notification.Notification>> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.service.DataSourceWebhookService
+----------------------------
+
+updateGatewayWhatsAppConfigForSource(java.lang.String java.util.Map<java.lang.String, ? extends java.lang.Object> kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.capig.controlplane.graphql.data.GatewayWhatsAppDataSourceConfigDTO> )
+  Unable to fully structure code
+updateGatewayWebhookConfigForSource(java.lang.String java.util.Map<java.lang.String, ? extends java.lang.Object> kotlin.coroutines.Continuation<? super java.util.Map<java.lang.String, ? extends java.lang.Object>> )
+  Unable to fully structure code
+validateWebhookSchema(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datasource.WebhookSchemaValidationDTO> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.service.DataSourceMigrationService
+----------------------------
+
+migrateMetaCAPIPipelineToAHP(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.service.DataSourceLifecycleService
+----------------------------
+
+createDataSource(java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datasource.DataSourceDTO> )
+  Unable to fully structure code
+deleteDataSource(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+updateRateLimitQps(java.lang.String java.lang.String int kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datasource.DataSourceDTO> )
+  Unable to fully structure code
+deleteRateLimitQps(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+validateMetaPixelConfig(com.facebook.business.cloudbridge.storage.config.dataobjects.DataSourceType kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+getAndValidatePipelineDataSource(java.lang.String java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.capig.controlplane.graphql.data.PipelineDTO> )
+  Unable to fully structure code
+validateDataSourceIdUniqueness(java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+createDataSourceConfig(java.lang.String java.lang.String java.lang.String com.facebook.business.cloudbridge.storage.config.dataobjects.DataSourceType java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.storage.config.dataobjects.DataSourceConfig> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Extractable last case doesn't follow previous, and can't clone.
+logDataPipelineEvents(java.lang.String java.lang.String java.lang.String com.facebook.business.cloudbridge.capig.controlplane.graphql.data.PipelineDTO java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.service.DataSourceGatewayPixelService
+----------------------------
+
+updateGatewayPixelConfig(java.lang.String java.lang.String java.util.Map<java.lang.String, ? extends java.lang.Object> kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.capig.controlplane.graphql.data.GatewayFirstPartyPixelConfigDTO> )
+  Unable to fully structure code
+updateConfigFromMetaPixel(java.lang.String java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.capig.controlplane.graphql.data.GatewayPixelMigrationResultDTO> )
+  Unable to fully structure code
+updateESTRulesFromMetaPixel(java.lang.String java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.capig.controlplane.graphql.data.GatewayPixelMigrationResultDTO> )
+  Unable to fully structure code
+updateSGWOBInfoForAHPPixel(java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String boolean kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+updateGatewayPixelSideLoading(java.lang.String java.lang.String boolean kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.manager.SignalStatusManager
+----------------------------
+
+getPixelConfigsFromPipelineSchema(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.capig.controlplane.graphql.data.PixelConfigDTO> )
+  Unable to fully structure code
+computeStatusForPixelID(java.lang.String java.lang.String int long kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.capig.controlplane.graphql.data.ConnectionStatusDTO> )
+  Unable to fully structure code
+fetchMetricsWithFallback(java.lang.String java.lang.String int long kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.metricsAggregators.data.EventMetricsSnapshot> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [4[SWITCH], 7[CASE]], but top level block is 2[TRYBLOCK]
+computeSignalStatusOfPipelineList(java.lang.String int long kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.capig.controlplane.graphql.data.SignalConfigDTO>> )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+computeSignalStatusOfPipelineListByPage(java.lang.String int long int java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.common.EntityPage<com.facebook.business.cloudbridge.capig.controlplane.graphql.data.SignalConfigDTO>> )
+  Could not resolve type clashes
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+fetchMetricsPerPixel(java.util.List<java.lang.String> int long kotlin.coroutines.Continuation<? super kotlin.Pair<? extends java.util.Map<java.lang.String, com.facebook.business.cloudbridge.metricsAggregators.data.EventMetricsSnapshot>, java.lang.Boolean>> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [4[SWITCH], 7[CASE]], but top level block is 2[TRYBLOCK]
+
+
+com.facebook.business.cloudbridge.capig.controlplane.manager.PipelineManager
+----------------------------
+
+createDataPipeline(java.lang.String java.lang.String com.facebook.business.cloudbridge.storage.config.dataobjects.PipelineType java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.capig.controlplane.graphql.data.PipelineDTO> )
+  Unable to fully structure code
+createDataPipelineWithMetaDestination(com.facebook.business.cloudbridge.datamodels.tenant.Tenant java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String java.lang.Boolean java.lang.String kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+createOrUpdateMetaCapiDataPipeline(com.facebook.business.cloudbridge.datamodels.tenant.Tenant java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String java.lang.Boolean java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+updateCapiDestinationIfExist(com.facebook.business.cloudbridge.datamodels.tenant.Tenant java.lang.String java.lang.String java.lang.String java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+  Could not resolve type clashes
+updateCapiDestination(java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datadestination.DataDestinationDTO kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+createMetaCAPIDataPipelineWithSGWPixel(com.facebook.business.cloudbridge.datamodels.tenant.Tenant java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String java.lang.Boolean java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.capig.controlplane.graphql.data.PipelineDTO> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [10[SWITCH], 16[CASE]], but top level block is 6[TRYBLOCK]
+createMetaCAPIDataPipeline(com.facebook.business.cloudbridge.datamodels.tenant.Tenant java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String java.lang.Boolean java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.capig.controlplane.graphql.data.PipelineDTO> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [9[SWITCH], 17[CASE]], but top level block is 5[TRYBLOCK]
+getPipelines(java.lang.String kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.capig.controlplane.graphql.data.PipelineDTO>> )
+  Unable to fully structure code
+getPipeline(java.lang.String java.lang.String java.util.List<com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datasource.DataSourceDTO> java.util.List<com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datadestination.DataDestinationDTO> java.util.List<com.facebook.business.cloudbridge.storage.config.dataobjects.PipelineConfig> boolean kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.capig.controlplane.graphql.data.PipelineDTO> )
+  Unable to fully structure code
+  Could not resolve type clashes
+deletePipeline(java.lang.String java.lang.String java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+updatePipeline(java.lang.String java.lang.String java.lang.String boolean kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+updatePipelineProcessor(java.lang.String java.lang.String java.util.List<com.facebook.business.cloudbridge.storage.config.dataobjects.PluginProcessorInfo> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+addDataSource(java.lang.String java.lang.String java.lang.String java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+addDataDestination(java.lang.String java.lang.String java.lang.String java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+disconnectOrDeleteDataDestination(java.lang.String java.lang.String java.lang.String com.facebook.business.cloudbridge.storage.config.dataobjects.PipelineType kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+getPipelineConfig(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.storage.config.dataobjects.PipelineConfig> )
+  Unable to fully structure code
+getPipelineType(com.facebook.business.cloudbridge.storage.config.dataobjects.PipelineConfig kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.storage.config.dataobjects.PipelineType> )
+  Unable to fully structure code
+getCAPIConfigFromDataSource(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.storage.config.dataobjects.MetaCAPIConfig> )
+  Unable to fully structure code
+getCAPIConfigFromPipelineConfig(java.lang.String com.facebook.business.cloudbridge.storage.config.dataobjects.PipelineConfig kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.storage.config.dataobjects.MetaCAPIConfig> )
+  Unable to fully structure code
+  Could not resolve type clashes
+mapConfigToDTO(com.facebook.business.cloudbridge.storage.config.dataobjects.PipelineConfig java.util.List<com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datasource.DataSourceDTO> java.util.List<com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datadestination.DataDestinationDTO> kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.capig.controlplane.graphql.data.PipelineDTO> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.manager.PipelineHealthManagerMetrics
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+getMetricsData(java.util.Collection<com.facebook.business.cloudbridge.capig.controlplane.graphql.data.PipelineDTO> kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.capig.controlplane.utils.PipelineHealthConstants$MetricsData> )
+  Could not resolve type clashes
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.manager.PipelineHealthManager
+----------------------------
+
+getHealthForTenant(java.lang.String boolean kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.capig.controlplane.graphql.data.PipelineHealthDTO>> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [3[TRYBLOCK]], but top level block is 16[WHILELOOP]
+getHealthFromPipelineId(java.lang.String java.lang.String boolean kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.capig.controlplane.graphql.data.PipelineHealthDTO> )
+  Unable to fully structure code
+getHealthFromPipeline(java.lang.String com.facebook.business.cloudbridge.capig.controlplane.graphql.data.PipelineDTO java.util.List<java.lang.String> com.facebook.business.cloudbridge.capig.controlplane.utils.PipelineHealthConstants$MetricsData kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.capig.controlplane.graphql.data.PipelineHealthDTO> )
+  Unable to fully structure code
+getPipelineDiagnostics(java.lang.String com.facebook.business.cloudbridge.capig.controlplane.graphql.data.PipelineDTO java.util.List<java.lang.String> kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.capig.controlplane.utils.PipelineHealthConstants$PipelineDiagnostics> )
+  Unable to fully structure code
+  Could not resolve type clashes
+getPipelineDiagnostics$getDiagnosticsWithErrorHandling(com.facebook.business.cloudbridge.capig.controlplane.manager.PipelineHealthManager java.lang.String java.util.List<java.lang.String> com.facebook.business.cloudbridge.capig.controlplane.graphql.data.PipelineDTO java.lang.String java.lang.String kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.notification.Notification>> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.manager.PipelineFilterManager
+----------------------------
+
+updatePipelineFilterWithBlockedEventTypes(java.lang.String java.lang.String java.util.List<java.lang.String> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+  Could not resolve type clashes
+updatePipelineFilterWithBlockedDomains(java.lang.String java.lang.String java.util.List<java.lang.String> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+  Could not resolve type clashes
+updatePipelineDestinationFilterWithBlockedEvents(java.lang.String java.lang.String java.lang.String java.util.List<java.lang.String> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.manager.DataSourceManager
+----------------------------
+
+getDataSource(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datasource.DataSourceDTO> )
+  Unable to fully structure code
+getDataSourceConfig(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.storage.config.dataobjects.DataSourceConfig> )
+  Unable to fully structure code
+createDataSource(java.lang.String com.facebook.business.cloudbridge.storage.config.dataobjects.DataSourceConfig kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.storage.config.dataobjects.DataSourceConfig> )
+  Unable to fully structure code
+getDataSourcesForTenant(java.lang.String java.util.List<com.facebook.business.cloudbridge.storage.config.dataobjects.PipelineConfig> kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datasource.DataSourceDTO>> )
+  Unable to fully structure code
+getDataSourceByPage(java.lang.String int java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.common.EntityPage<com.facebook.business.cloudbridge.storage.config.dataobjects.DataSourceConfig>> )
+  Unable to fully structure code
+updateDataSource(java.lang.String java.lang.String java.lang.String java.lang.Boolean kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datasource.DataSourceDTO> )
+  Unable to fully structure code
+updateOBForSGWPixel(java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String boolean kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+updateOBSideLoading(java.lang.String java.lang.String com.facebook.business.cloudbridge.storage.config.dataobjects.MetaCAPIConfig boolean kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+createGatewayPixelHeaderCode(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+toDTO(java.lang.String com.facebook.business.cloudbridge.storage.config.dataobjects.DataSourceConfig java.util.List<com.facebook.business.cloudbridge.storage.config.dataobjects.PipelineConfig> kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datasource.DataSourceDTO> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.manager.DataDestinationManager
+----------------------------
+
+getDataDestination(java.lang.String java.lang.String boolean java.util.List<com.facebook.business.cloudbridge.storage.config.dataobjects.PipelineConfig> kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datadestination.DataDestinationDTO> )
+  Unable to fully structure code
+getDataDestinationConfig(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.storage.config.dataobjects.DataDestinationConfig> )
+  Unable to fully structure code
+getDataDestinationCAPIConfig(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datadestination.DataDestinationCAPIConfigDTO> )
+  Unable to fully structure code
+getDataDestinationByPage(java.lang.String int java.lang.String java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.common.EntityPage<com.facebook.business.cloudbridge.storage.config.dataobjects.DataDestinationConfig>> )
+  Unable to fully structure code
+getDataDestinationAudienceStorageConfig(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datadestination.DataDestinationAudienceStorageConfigDTO> )
+  Unable to fully structure code
+  Could not resolve type clashes
+getMetaDestinationWithDataSetId(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.storage.config.dataobjects.DataDestinationConfig> )
+  Unable to fully structure code
+getDataDestinationsForTenant(java.lang.String java.lang.String java.util.List<com.facebook.business.cloudbridge.storage.config.dataobjects.PipelineConfig> kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datadestination.DataDestinationDTO>> )
+  Unable to fully structure code
+createDataDestination(java.lang.String com.facebook.business.cloudbridge.storage.config.dataobjects.DataDestinationConfig kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+createMetaCAPIDataDestination(java.lang.String com.facebook.business.cloudbridge.datamodels.tenant.Tenant java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String java.lang.Boolean boolean kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datadestination.DataDestinationDTO> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [10[CASE], 5[SWITCH]], but top level block is 3[TRYBLOCK]
+createOBForPixel(com.facebook.business.cloudbridge.datamodels.tenant.Tenant java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+deleteDataDestination(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+updateDataDestination(java.lang.String java.lang.String java.lang.String java.lang.Boolean kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datadestination.DataDestinationDTO> )
+  Unable to fully structure code
+updateDataDestinationCapiConfig(java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String boolean java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datadestination.DataDestinationDTO> )
+  Unable to fully structure code
+updateDataDestinationAudienceStorageConfig(java.lang.String java.lang.String int kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datadestination.DataDestinationAudienceStorageConfigDTO> )
+  Unable to fully structure code
+savedOrUpdateAudienceStore(java.lang.String com.facebook.business.cloudbridge.storage.config.dataobjects.DataDestinationConfig int kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+  Could not resolve type clashes
+updateDataDestinationHttpConfig(java.lang.String java.lang.String java.lang.String com.facebook.business.cloudbridge.storage.config.dataobjects.HttpMethod com.facebook.business.cloudbridge.storage.config.dataobjects.AuthType com.facebook.business.cloudbridge.storage.config.dataobjects.CustomSchema com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datadestination.ApiKeyAuth com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datadestination.BasicAuth com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datadestination.ClientCredentialsAuth com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datadestination.JsonWebTokenAuth java.util.Map<java.lang.String, java.lang.String> kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datadestination.DataDestinationDTO> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Extractable last case doesn't follow previous, and can't clone.
+updateOBIfNeeded(java.lang.String com.facebook.business.cloudbridge.storage.config.dataobjects.DataDestinationConfig java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+mapConfigToDTO(com.facebook.business.cloudbridge.storage.config.dataobjects.DataDestinationConfig boolean java.util.List<com.facebook.business.cloudbridge.storage.config.dataobjects.PipelineConfig> kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datadestination.DataDestinationDTO> )
+  Unable to fully structure code
+getHttpConfig(com.facebook.business.cloudbridge.storage.config.dataobjects.DataDestinationConfig kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datadestination.DataDestinationHttpConfigDTO> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [1[CASE]], but top level block is 7[SWITCH]
+
+
+com.facebook.business.cloudbridge.capig.controlplane.manager.CustomEventMappingManager
+----------------------------
+
+createCustomEventMapping(java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.storage.config.dataobjects.CustomEventMappingConfig> )
+  Unable to fully structure code
+getCustomEventMapping(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datasource.CustomEventMappingDTO> )
+  Unable to fully structure code
+updateCustomEventMappingMap(java.lang.String java.lang.String java.util.List<com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datasource.CustomEventMappingFieldMapDTO> kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datasource.CustomEventMappingDTO> )
+  Unable to fully structure code
+getCustomEventMappingsForTenant(java.lang.String kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datasource.CustomEventMappingDTO>> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.graphql.mutators.UpdateEventFilterMutation
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.facebook.business.cloudbridge.capig.controlplane.graphql.mutators.UpdateDomainFilterMutation
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.graphql.mutators.TestEventsMutations
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.graphql.mutators.SignalConfigMutations
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+getConnectionStatusForPixel(java.lang.String java.lang.String int long kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.capig.controlplane.graphql.data.ConnectionStatusDTO> )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [12[CASE], 7[SWITCH]], but top level block is 2[TRYBLOCK]
+createPipelineForMultiplePixel(com.facebook.business.cloudbridge.datamodels.tenant.Tenant com.facebook.business.cloudbridge.capig.controlplane.utils.AutoConfigurationPayload java.util.List<java.lang.String> java.lang.String graphql.schema.DataFetchingEnvironment kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.capig.controlplane.graphql.data.AutoConfigPayloadDTO> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [15[CASE], 10[SWITCH]], but top level block is 1[TRYBLOCK]
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.graphql.mutators.MetricMutations
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.graphql.mutators.FBLoginIDFlagMutation
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+sendFirstTimeEmail(java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.graphql.mutators.EventEnrichmentMutation
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.graphql.mutators.DataPipelineMutations
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.graphql.mutators.DataDestinationMutations
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+updateCapiConfigAndAssociatedPipelines(java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datadestination.DataDestinationDTO boolean kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+createBasicDataDestination(java.lang.String java.lang.String com.facebook.business.cloudbridge.storage.config.dataobjects.DataDestinationType com.facebook.business.cloudbridge.storage.config.dataobjects.PipelineConfig java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datadestination.DataDestinationDTO> )
+  Unable to fully structure code
+updateAppConfigSKANAndAEM(com.facebook.business.cloudbridge.storage.config.dataobjects.PipelineConfig java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.graphql.mutators.AudienceConsumerMutations
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+buildCustomAudienceConsumerConfig(java.util.Map<java.lang.String, ? extends java.lang.Object> java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.audience.vos.CustomAudienceConsumerConfig> )
+  Unable to fully structure code
+getAudienceAuthConfigMap(java.lang.String com.facebook.business.cloudbridge.storage.config.dataobjects.AuthType com.facebook.business.cloudbridge.storage.config.dataobjects.ApiKeyAuth com.facebook.business.cloudbridge.storage.config.dataobjects.BasicAuth com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datadestination.ClientCredentialsAuth kotlin.coroutines.Continuation<? super java.util.Map<java.lang.String, java.lang.String>> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [1[CASE]], but top level block is 4[SWITCH]
+
+
+com.facebook.business.cloudbridge.capig.controlplane.graphql.mutators.AHSDKDataSourceConfigMutations
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.graphql.fetchers.pipeline.PipelinesQuery
+----------------------------
+
+getPipelines(graphql.schema.DataFetchingEnvironment kotlin.coroutines.Continuation<? super graphql.execution.DataFetcherResult<com.facebook.business.cloudbridge.common.ConnectionDTO<com.facebook.business.cloudbridge.capig.controlplane.graphql.data.PipelineDTO>>> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [2[TRYBLOCK]], but top level block is 11[WHILELOOP]
+
+
+com.facebook.business.cloudbridge.capig.controlplane.graphql.fetchers.datasource.DataSourcesQuery
+----------------------------
+
+getDataSources(graphql.schema.DataFetchingEnvironment kotlin.coroutines.Continuation<? super graphql.execution.DataFetcherResult<com.facebook.business.cloudbridge.common.ConnectionDTO<com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datasource.DataSourceDTO>>> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [1[TRYBLOCK]], but top level block is 9[WHILELOOP]
+
+
+com.facebook.business.cloudbridge.capig.controlplane.graphql.fetchers.datasource.DataSourcePixelConfigQuery
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.graphql.fetchers.datasource.DataSourceEventMetricsQuery
+----------------------------
+
+getDataSourceEventMetric(java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datasource.DataSourceEventMetricSnapshotDTO> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [6[CASE], 3[SWITCH]], but top level block is 2[TRYBLOCK]
+
+
+com.facebook.business.cloudbridge.capig.controlplane.graphql.fetchers.datasource.DataSourceActivityQuery
+----------------------------
+
+getDataSourceActivity(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datasource.DataSourceActivityDTO> )
+  Unable to fully structure code
+fetchMetricsSafely(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.metricsAggregators.data.EventMetricsSnapshot> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [4[SWITCH], 7[CASE]], but top level block is 2[TRYBLOCK]
+
+
+com.facebook.business.cloudbridge.capig.controlplane.graphql.fetchers.datadestination.DataDestinationsFetcher
+----------------------------
+
+getDataDestinations(graphql.schema.DataFetchingEnvironment kotlin.coroutines.Continuation<? super graphql.execution.DataFetcherResult<com.facebook.business.cloudbridge.common.ConnectionDTO<com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datadestination.DataDestinationDTO>>> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [2[TRYBLOCK]], but top level block is 11[WHILELOOP]
+
+
+com.facebook.business.cloudbridge.capig.controlplane.graphql.fetchers.datadestination.DataDestinationEventMetricsQuery
+----------------------------
+
+getDataDestinationEventMetric(java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datadestination.DataDestinationEventMetricSnapshotDTO> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [3[SWITCH], 6[CASE]], but top level block is 2[TRYBLOCK]
+
+
+com.facebook.business.cloudbridge.capig.controlplane.graphql.fetchers.datadestination.DataDestinationActivityQuery
+----------------------------
+
+getDataDestinationActivity(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.capig.controlplane.graphql.data.datadestination.DataDestinationActivityDTO> )
+  Unable to fully structure code
+fetchMetricsWithFallback(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.metricsAggregators.data.EventMetricsSnapshot> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [4[SWITCH], 7[CASE]], but top level block is 2[TRYBLOCK]
+
+
+com.facebook.business.cloudbridge.capig.controlplane.graphql.fetchers.datadestination.AudienceQueries
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.graphql.fetchers.WhatsAppDataSourceConfigQuery
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.graphql.fetchers.WebhookDataSourceConfigQuery
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.graphql.fetchers.WebDetectionQuery
+----------------------------
+
+getWebDetection(graphql.schema.DataFetchingEnvironment kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.capig.controlplane.graphql.data.WebDetectionDTO> )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.facebook.business.cloudbridge.capig.controlplane.graphql.fetchers.TenantPipelineTotalMetricsQuery
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+fetchPipelineTotalMetrics(com.facebook.business.cloudbridge.capig.controlplane.graphql.data.PipelineDTO long long kotlin.coroutines.Continuation<? super graphql.execution.DataFetcherResult<com.facebook.business.cloudbridge.capig.controlplane.graphql.data.PipelineTotalMetricsDTO>> )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.facebook.business.cloudbridge.capig.controlplane.graphql.fetchers.TenantPipelineMetricsQuery
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+fetchPipelineMetrics(java.lang.String com.facebook.business.cloudbridge.capig.controlplane.graphql.data.PipelineDTO long long kotlin.coroutines.Continuation<? super graphql.execution.DataFetcherResult<com.facebook.business.cloudbridge.capig.controlplane.graphql.data.PipelineMetricsDTO>> )
+  Unable to fully structure code
+  Could not resolve type clashes
+fetchMetricsWithErrorHandling(java.util.List<java.lang.String> int long java.util.List<graphql.GraphQLError> kotlin.coroutines.Continuation<? super java.util.Map<java.lang.String, com.facebook.business.cloudbridge.metricsAggregators.data.EventMetricsSnapshot>> )
+  Unable to fully structure code
+getEventMetrics(java.lang.String java.util.List<java.lang.String> java.util.List<? extends com.facebook.business.cloudbridge.storage.config.dataobjects.DataSourceType> java.util.List<? extends com.facebook.business.cloudbridge.storage.config.dataobjects.DataDestinationType> int long kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.capig.controlplane.graphql.data.EventActivityPipelineDTO>> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [7[CASE], 4[SWITCH]], but top level block is 2[TRYBLOCK]
+
+
+com.facebook.business.cloudbridge.capig.controlplane.graphql.fetchers.PrepareWebsiteLauncherQuery
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+getRedirectUrls(io.vertx.ext.web.client.WebClient java.lang.String kotlin.coroutines.Continuation<? super java.util.List<java.lang.String>> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.graphql.fetchers.PluginsQuery
+----------------------------
+
+getPlugins(kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.capig.controlplane.graphql.data.Plugin>> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.graphql.fetchers.PipelineTotalMetricsQuery
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+fetchPipelineTotalMetrics(com.facebook.business.cloudbridge.capig.controlplane.graphql.data.PipelineDTO java.lang.Integer kotlin.coroutines.Continuation<? super graphql.execution.DataFetcherResult<com.facebook.business.cloudbridge.capig.controlplane.graphql.data.PipelineTotalMetricsDTO>> )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.facebook.business.cloudbridge.capig.controlplane.graphql.fetchers.PipelineMetricsQuery
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+fetchPipelineMetrics(java.lang.String com.facebook.business.cloudbridge.capig.controlplane.graphql.data.PipelineDTO java.lang.Integer kotlin.coroutines.Continuation<? super graphql.execution.DataFetcherResult<com.facebook.business.cloudbridge.capig.controlplane.graphql.data.PipelineMetricsDTO>> )
+  Unable to fully structure code
+  Could not resolve type clashes
+fetchMetricsWithErrorHandling(java.util.List<java.lang.String> java.lang.Integer java.util.List<graphql.GraphQLError> kotlin.coroutines.Continuation<? super java.util.Map<java.lang.String, com.facebook.business.cloudbridge.metricsAggregators.data.EventMetricsSnapshot>> )
+  Unable to fully structure code
+getEventMetrics(java.lang.String java.util.List<java.lang.String> java.util.List<? extends com.facebook.business.cloudbridge.storage.config.dataobjects.DataSourceType> java.util.List<? extends com.facebook.business.cloudbridge.storage.config.dataobjects.DataDestinationType> java.lang.Integer kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.capig.controlplane.graphql.data.EventActivityPipelineDTO>> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [7[CASE], 4[SWITCH]], but top level block is 2[TRYBLOCK]
+
+
+com.facebook.business.cloudbridge.capig.controlplane.graphql.fetchers.PipelineHealthQuery
+----------------------------
+
+fetchPipelineHealth(java.lang.String java.lang.String boolean kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.capig.controlplane.graphql.data.PipelineHealthDTO>> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.graphql.fetchers.PipelineHealthMetricsQuery
+----------------------------
+
+fetchPipelineHealthMetrics(java.lang.String java.lang.String boolean kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.capig.controlplane.graphql.data.PipelineHealthMetricsDTO>> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.graphql.fetchers.PermissionQuery
+----------------------------
+
+fetchPermissions(graphql.schema.DataFetchingEnvironment java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.capig.controlplane.graphql.data.TenantPermissionDTO> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.graphql.fetchers.PartnerIntegrationsQuery
+----------------------------
+
+partnerIntegrations(com.facebook.business.cloudbridge.controlplane.account.role.RoleStore kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.capig.controlplane.graphql.data.PartnerIntegrationsDTO> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.graphql.fetchers.GatewayPixelQuery
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.graphql.fetchers.FeaturesConfigFetcher
+----------------------------
+
+featuresConfig(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.capig.controlplane.graphql.data.CAPIGFeatureConfigDTO> )
+  Unable to fully structure code
+isFBEOnboardingReady(kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.graphql.fetchers.EventMetricsSnapshotQueries
+----------------------------
+
+fetchMetrics(graphql.schema.DataFetchingEnvironment java.lang.String java.util.List<java.lang.String> java.lang.Integer java.lang.String kotlin.coroutines.Continuation<? super graphql.execution.DataFetcherResult<com.facebook.business.cloudbridge.capig.controlplane.graphql.data.EventMetricsSnapshotDTO>> )
+  Unable to fully structure code
+fetchMetricsWithErrorHandling(java.lang.String java.util.List<java.lang.String> int long java.util.List<graphql.GraphQLError> kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.metricsAggregators.data.EventMetricsSnapshot> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [7[CASE], 4[SWITCH]], but top level block is 2[TRYBLOCK]
+addBlockedEvent(java.lang.String java.util.List<java.lang.String> com.facebook.business.cloudbridge.capig.controlplane.graphql.data.EventMetricsSnapshotDTO java.util.List<com.facebook.business.cloudbridge.storage.config.dataobjects.PipelineConfig> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.facebook.business.cloudbridge.capig.controlplane.graphql.fetchers.EventFiltersQuery
+----------------------------
+
+getBlockedEventTypes(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super java.util.List<java.lang.String>> )
+  Unable to fully structure code
+getEventFilterConnectionDTO(java.lang.String java.util.List<java.lang.String> java.util.List<java.lang.String> java.util.List<com.facebook.business.cloudbridge.storage.config.dataobjects.PipelineConfig> kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.capig.controlplane.graphql.data.EventFilterConnectionDTO> )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.facebook.business.cloudbridge.capig.controlplane.graphql.fetchers.DomainFiltersQuery
+----------------------------
+
+domainFiltersForAllPipelines(java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.capig.controlplane.graphql.data.DomainFilterConnectionDTO> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.graphql.fetchers.DomainConfigQuery
+----------------------------
+
+domainConfig(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.capig.controlplane.graphql.data.DomainConfigDTO> )
+  Unable to fully structure code
+isCDNEnabled(kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.graphql.fetchers.DiagnosticQueries
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+runRule(com.facebook.business.cloudbridge.datamodels.tenant.Tenant java.util.List<java.lang.String> com.facebook.business.cloudbridge.storage.config.dataobjects.NotificationSubjectType java.lang.String kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.notification.NotificationDTO>> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Extractable last case doesn't follow previous, and can't clone.
+updateMessageCenterNotification(com.facebook.business.cloudbridge.datamodels.tenant.Tenant java.lang.String java.util.List<com.facebook.business.cloudbridge.notification.Notification> kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.notification.Notification> )
+  Unable to fully structure code
+run(com.facebook.business.cloudbridge.storage.config.dataobjects.NotificationSubjectType com.facebook.business.cloudbridge.datamodels.tenant.Tenant java.lang.String kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.notification.NotificationDTO>> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Extractable last case doesn't follow previous, and can't clone.
+runDataSourceRules(com.facebook.business.cloudbridge.datamodels.tenant.Tenant java.lang.String kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.notification.Notification>> )
+  Unable to fully structure code
+runDataDestinationRules(com.facebook.business.cloudbridge.datamodels.tenant.Tenant java.lang.String kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.notification.Notification>> )
+  Unable to fully structure code
+runDataSourceRule(com.facebook.business.cloudbridge.datamodels.tenant.Tenant java.util.List<java.lang.String> java.lang.String kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.notification.Notification>> )
+  Unable to fully structure code
+runDataDestinationRule(com.facebook.business.cloudbridge.datamodels.tenant.Tenant java.util.List<java.lang.String> java.lang.String kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.notification.Notification>> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.graphql.fetchers.CustomEventMappingsQuery
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.graphql.fetchers.CustomEventMappingQuery
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.graphql.fetchers.CustomEventMappingPreviewQuery
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.graphql.fetchers.AccountStatusQuery
+----------------------------
+
+getAccountStatus(graphql.schema.DataFetchingEnvironment kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.capig.controlplane.graphql.data.AccountStatusDTO> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.graphql.fetchers.AccountSignalConfigPaginatedQuery
+----------------------------
+
+getAccountWithPagination(graphql.schema.DataFetchingEnvironment kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.common.ConnectionDTO<com.facebook.business.cloudbridge.capig.controlplane.graphql.data.SignalConfigDTO>> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.graphql.fetchers.AccountQuery
+----------------------------
+
+fetchAccount(graphql.schema.DataFetchingEnvironment java.lang.String java.lang.Integer kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.capig.controlplane.graphql.data.AccountDTO> )
+  Unable to fully structure code
+getInternal(com.facebook.business.cloudbridge.datamodels.tenant.Tenant java.lang.Integer java.lang.Long graphql.schema.DataFetchingFieldSelectionSet kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.capig.controlplane.graphql.data.AccountDTO> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.capig.controlplane.graphql.fetchers.AHSDKDataSourceConfigQuery
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+  Could not resolve type clashes

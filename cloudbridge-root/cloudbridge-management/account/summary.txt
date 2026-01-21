@@ -1,0 +1,463 @@
+Summary for /Users/kieranclaessens/sgw-pentest-prep/capig_2_4_0_jars/account.jar
+Decompiled with CFR 0.152
+
+
+com.facebook.business.cloudbridge.controlplane.account.user.admin.handler.BootstrapSystemAdminSetupHandler
+----------------------------
+
+handleCoro(io.vertx.ext.web.RoutingContext kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.controlplane.account.user.admin.handler.BootstrapSystemAdminInviteValidationHandler
+----------------------------
+
+handleCoro(io.vertx.ext.web.RoutingContext kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.controlplane.account.user.admin.handler.BootstrapSystemAdminCreationHandler
+----------------------------
+
+handleCoro(io.vertx.ext.web.RoutingContext kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.facebook.business.cloudbridge.controlplane.account.user.admin.BootstrapSystemAdminServiceImpl
+----------------------------
+
+verifyInvite(java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+create(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.datamodel.user.User> )
+  Unable to fully structure code
+checkAdminExist(kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+isInvitationValid(kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+setIsInvitationValid(boolean kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+reinstateFactoryUser(java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+updateTenantNameIfExists(java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.controlplane.account.user.UserManager
+----------------------------
+
+getUserById(java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.datamodel.user.User> )
+  Unable to fully structure code
+getUserInternal(com.facebook.business.cloudbridge.controlplane.account.management.AccountConfig kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.datamodel.user.User> )
+  Unable to fully structure code
+getUser(java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.datamodel.user.User> )
+  Unable to fully structure code
+changeRoleForUser(java.lang.String java.lang.String java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+createUser(java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.datamodel.user.UserCreationResult> )
+  Unable to fully structure code
+createUserFromAuthBackup(com.facebook.business.cloudbridge.storage.config.dataobjects.UserAuth kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.datamodel.user.UserCreationResult> )
+  Unable to fully structure code
+getInvitationLink(java.lang.String com.facebook.business.cloudbridge.email.EmailType kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+sendEmail(java.lang.String com.facebook.business.cloudbridge.email.EmailType java.lang.String java.lang.String boolean java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.email.SendEmailResponse> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [7[CASE]], but top level block is 15[SWITCH]
+getVerifyTokenForUser(java.lang.String kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+disableTokenForUser(java.lang.String io.vertx.ext.web.RoutingContext kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+verifyTokenForUser(java.lang.String java.lang.String io.vertx.ext.web.RoutingContext kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+setOTPSendTimeForUser(java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+userHasReachedOTPRateLimit(java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+getExistingOTPForUserIfAny(java.lang.String kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+generateOTPForUser(java.lang.String kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+disableOTPForUser(java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+verifyOTPForUser(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.controlplane.account.dos.OtpValidationResultDO> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Started 2 blocks at once
+check2FAStatus(java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+getUserDirectRoles(java.lang.String kotlin.coroutines.Continuation<? super java.util.List<? extends com.facebook.business.cloudbridge.datamodel.role.Role>> )
+  Unable to fully structure code
+getUsersForRoles(java.util.List<java.lang.String> kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.datamodel.user.User>> )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [1[TRYBLOCK]], but top level block is 9[WHILELOOP]
+userHasRole(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+checkIfUserExists(java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+deleteEmptyUser(java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.controlplane.account.tenant.TenantUsageUtils
+----------------------------
+
+getTotalPipelineSourceUsage(java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.datamodel.tenant.TenantUsage> )
+  Unable to fully structure code
+checkIfSubdomainIsSetup(java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.controlplane.account.tenant.TenantManager
+----------------------------
+
+getTenantsForUser(java.lang.String boolean kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.datamodel.tenant.Tenant>> )
+  Unable to fully structure code
+getAllTenant(kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.datamodel.tenant.Tenant>> )
+  Unable to fully structure code
+getTenantCount(java.lang.String kotlin.coroutines.Continuation<? super java.lang.Integer> )
+  Unable to fully structure code
+findTenantsByPixelId(java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.datamodel.tenant.Tenant> )
+  Unable to fully structure code
+getTenantByPage(int int java.lang.String java.lang.String java.lang.String boolean kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.datamodel.tenant.Tenant>> )
+  Unable to fully structure code
+getTenantByPage(int java.lang.String java.lang.String boolean kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.common.EntityPage<com.facebook.business.cloudbridge.datamodel.tenant.Tenant>> )
+  Unable to fully structure code
+getTenant(java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.datamodel.tenant.Tenant> )
+  Unable to fully structure code
+getTenantByName(java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.datamodel.tenant.Tenant> )
+  Unable to fully structure code
+getRawTenant(java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.datamodels.tenant.Tenant> )
+  Unable to fully structure code
+createTenant(com.facebook.business.cloudbridge.datamodel.tenant.TenantId java.lang.String boolean com.facebook.business.cloudbridge.controlplane.account.tenant.TenantStatus boolean kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.datamodel.tenant.Tenant> )
+  Unable to fully structure code
+updateTenant(java.lang.String java.lang.String java.lang.Integer java.lang.Boolean java.lang.Boolean kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+deleteTenant(java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+deleteEmptyTenant(java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.controlplane.account.tenant.TenantHelper
+----------------------------
+
+getTenantFromDB(java.lang.String com.facebook.business.cloudbridge.dao.tenant.TenantDbDao kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.datamodels.tenant.Tenant> )
+  Unable to fully structure code
+getActiveTenantFromDB(java.lang.String com.facebook.business.cloudbridge.dao.tenant.TenantDbDao kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.datamodels.tenant.Tenant> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.controlplane.account.services.AccountService
+----------------------------
+
+authenticate(java.lang.String java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.controlplane.account.vos.AuthResultVO> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.controlplane.account.role.RoutingContextRoleStore
+----------------------------
+
+getRoles(com.facebook.business.cloudbridge.controlplane.account.management.AccountManagementService com.facebook.business.cloudbridge.controlplane.account.headless.HeadlessClientManagementService boolean kotlin.coroutines.Continuation<? super java.util.Set<java.lang.String>> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.controlplane.account.role.RoleCreater
+----------------------------
+
+getOrCreateAgencyRoles(kotlin.coroutines.Continuation<? super java.util.Map<com.facebook.business.cloudbridge.datamodel.role.RoleAction, com.facebook.business.cloudbridge.datamodel.role.AgencyRole>> )
+  Unable to fully structure code
+getOrCreateAdvertiserRoles(com.facebook.business.cloudbridge.datamodel.tenant.TenantId kotlin.coroutines.Continuation<? super java.util.Map<com.facebook.business.cloudbridge.datamodel.role.RoleAction, com.facebook.business.cloudbridge.datamodel.role.AdvertiserRole>> )
+  Unable to fully structure code
+getOrCreateRole(java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.datamodel.role.Role> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.controlplane.account.partner.consent.RejectingPartnerConsentHandler
+----------------------------
+
+handleCoro(io.vertx.ext.web.RoutingContext kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.controlplane.account.partner.consent.RedirectingPartnerConsentHandler
+----------------------------
+
+handleCoro(io.vertx.ext.web.RoutingContext kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.controlplane.account.mfa.MFAUtilsKt
+----------------------------
+
+mfaStatusCheck(java.lang.String com.facebook.business.cloudbridge.storage.config.ConfigAccessor com.facebook.business.cloudbridge.controlplane.account.user.UserManager kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.controlplane.account.mfa.AccountMFACheckHandler
+----------------------------
+
+handleCoro(io.vertx.ext.web.RoutingContext kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.controlplane.account.mfa.AccountMFAAuthHandler
+----------------------------
+
+handleCoro(io.vertx.ext.web.RoutingContext kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.facebook.business.cloudbridge.controlplane.account.management.AccountManagementService
+----------------------------
+
+getAllRolesForUser(com.facebook.business.cloudbridge.controlplane.account.management.AccountManagementService java.lang.String kotlin.coroutines.Continuation<? super java.util.List<? extends com.facebook.business.cloudbridge.datamodel.role.Role>> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.controlplane.account.inframigration.DataMigrationAuthManager
+----------------------------
+
+canUserAccess(java.lang.String io.vertx.ext.web.RoutingContext kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+canUserAdminMigration(io.vertx.ext.web.RoutingContext java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.controlplane.account.headless.ConfigHeadlessClientManagementService
+----------------------------
+
+createClient(java.lang.String java.util.List<java.lang.String> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+createClientWithSecret(java.lang.String java.lang.String java.util.List<java.lang.String> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+getNewClientSecret(java.lang.String kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+disableClient(java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+enableClient(java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+generateClientCredentialsAccessToken(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.controlplane.account.headless.ClientTokenResponse> )
+  Unable to fully structure code
+isAccessTokenValid(java.lang.String java.util.List<java.lang.String> kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.facebook.business.cloudbridge.controlplane.account.handler.SchedulerAuthHandler
+----------------------------
+
+handleCoro(io.vertx.ext.web.RoutingContext kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+  Could not resolve type clashes
+hasValidAccessToken(io.vertx.ext.web.RoutingContext kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.controlplane.account.handler.RejectNonTokenAuthHandler
+----------------------------
+
+handleCoro(io.vertx.ext.web.RoutingContext kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.controlplane.account.handler.RejectNonHeadlessAuthHandler
+----------------------------
+
+handleCoro(io.vertx.ext.web.RoutingContext kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.controlplane.account.handler.RejectNonAgencyAuthHandler
+----------------------------
+
+handleCoro(io.vertx.ext.web.RoutingContext kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.controlplane.account.handler.RedirectNonAgencyAuthHandler
+----------------------------
+
+handleCoro(io.vertx.ext.web.RoutingContext kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.controlplane.account.handler.RedirectHubActiveHandler
+----------------------------
+
+handleCoro(io.vertx.ext.web.RoutingContext kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.controlplane.account.handler.CloudbridgePartnerAuthHandler
+----------------------------
+
+isAuthorizedOnPartner(io.vertx.ext.web.RoutingContext kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.controlplane.account.handler.CloudbridgeAuthHandler
+----------------------------
+
+hasValidAccessToken(io.vertx.ext.web.RoutingContext com.facebook.business.cloudbridge.controlplane.account.headless.HeadlessClientManagementService kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.controlplane.account.cognito.CognitoAuthProvider
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.controlplane.account.cognito.CognitoAccountManagementService
+----------------------------
+
+getAllAccounts(java.lang.String java.lang.String int kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.common.EdgeDTO<com.facebook.business.cloudbridge.datamodel.user.User>>> )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+checkAccountPassword(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+updateAccountPassword(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+getUserByUserName(java.lang.String kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.controlplane.account.management.AccountConfig>> )
+  Unable to fully structure code
+getUserById(java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.controlplane.account.management.AccountConfig> )
+  Unable to fully structure code
+getRoleByName(java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.datamodel.role.Role> )
+  Unable to fully structure code
+attachRoleToUser(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [4[SWITCH], 7[CASE]], but top level block is 1[TRYBLOCK]
+deleteRole(java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+getUsersForRole(java.lang.String kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.controlplane.account.management.AccountConfig>> )
+  Unable to fully structure code
+getDirectlyAppliedRolesForUser(java.lang.String kotlin.coroutines.Continuation<? super java.util.List<? extends com.facebook.business.cloudbridge.datamodel.role.Role>> )
+  Unable to fully structure code
+detachRoleToUser(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+createUserFromAuthBackup(com.facebook.business.cloudbridge.storage.config.dataobjects.UserAuth kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+createUserHelper(java.lang.String kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+getAttributesForUser(java.lang.String java.util.List<java.lang.String> kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.controlplane.account.management.UserAttributes> )
+  Unable to fully structure code
+addAttributesToUser(java.lang.String com.facebook.business.cloudbridge.controlplane.account.management.UserAttributes kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+removeAttributesFromUser(java.lang.String java.util.List<java.lang.String> kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+deleteUser(java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+getDirectlyAppliedRolesForUserImpl(java.lang.String kotlin.coroutines.Continuation<? super java.util.List<? extends com.facebook.business.cloudbridge.datamodel.role.Role>> )
+  Unable to fully structure code
+createGroup(java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+deleteTenantGroup(com.facebook.business.cloudbridge.datamodel.tenant.TenantId kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+checkIfGroupExists(java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+addUserToGroup(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+removeUserFromGroup(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+getAllUsersForGroup(java.lang.String kotlin.coroutines.Continuation<? super java.util.List<software.amazon.awssdk.services.cognitoidentityprovider.model.UserType>> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.controlplane.account.auth.ConfigAuthProvider
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.controlplane.account.auth.ConfigAccountManagementService
+----------------------------
+
+getAllAccounts(java.lang.String java.lang.String int kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.common.EdgeDTO<com.facebook.business.cloudbridge.datamodel.user.User>>> )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+attachRoleToUser(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+deleteRole(java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+getUsersForRole(java.lang.String kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.controlplane.account.management.AccountConfig>> )
+  Unable to fully structure code
+getDirectlyAppliedRolesForUser(java.lang.String kotlin.coroutines.Continuation<? super java.util.List<? extends com.facebook.business.cloudbridge.datamodel.role.Role>> )
+  Unable to fully structure code
+detachRoleToUser(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+createUser(java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+createUserFromAuthBackup(com.facebook.business.cloudbridge.storage.config.dataobjects.UserAuth kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+createUserHelper(java.lang.String kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+getAttributesForUser(java.lang.String java.util.List<java.lang.String> kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.controlplane.account.management.UserAttributes> )
+  Unable to fully structure code
+addAttributesToUser(java.lang.String com.facebook.business.cloudbridge.controlplane.account.management.UserAttributes kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+removeAttributesFromUser(java.lang.String java.util.List<java.lang.String> kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+getUser(java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.datamodels.user.User> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.controlplane.account.OpenApiRouteBuilder
+----------------------------
+
+buildRouter(java.lang.String kotlin.coroutines.Continuation<? super io.vertx.ext.web.openapi.router.RouterBuilder> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.controlplane.account.AuthzEngine
+----------------------------
+
+isAuthorizedOnPartner(com.facebook.business.cloudbridge.datamodel.role.RoleAction com.facebook.business.cloudbridge.controlplane.account.role.RoleStore boolean kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+isAuthorizedOnHeadless(com.facebook.business.cloudbridge.controlplane.account.role.RoleStore kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+isAuthorizedOnTenant(com.facebook.business.cloudbridge.datamodel.role.RoleAction java.lang.String com.facebook.business.cloudbridge.controlplane.account.role.RoleStore boolean boolean kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.controlplane.account.AuthManager
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+isAuthOnPartner(com.facebook.business.cloudbridge.datamodel.role.RoleAction graphql.schema.DataFetchingEnvironment boolean kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+isAuthOnTenantAdminOrPartnerManage(graphql.schema.DataFetchingEnvironment boolean kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.controlplane.account.AccountVerifyHandler
+----------------------------
+
+handleCoro(io.vertx.ext.web.RoutingContext kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.facebook.business.cloudbridge.controlplane.account.AccountForgotPasswordHandler
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.controlplane.account.AccountAuthenticationHandler
+----------------------------
+
+handleCoro(io.vertx.ext.web.RoutingContext kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+  Could not resolve type clashes

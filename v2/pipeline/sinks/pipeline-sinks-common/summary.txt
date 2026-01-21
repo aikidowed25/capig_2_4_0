@@ -1,0 +1,42 @@
+Summary for /Users/kieranclaessens/sgw-pentest-prep/capig_2_4_0_jars/pipeline-sinks-common.jar
+Decompiled with CFR 0.152
+
+
+com.meta.business.cloudbridge.service.pipeline.SinkDataMapper
+----------------------------
+
+getDataSourceTypeFromId(com.facebook.business.pipeline.api.vos.PipelineDataRequestVO )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.meta.business.cloudbridge.service.pipeline.PrivateDestPublisher
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+publish$suspendImpl(com.meta.business.cloudbridge.service.pipeline.PrivateDestPublisher java.util.List<com.facebook.business.cloudbridge.service.eventbridge.data.ProcessableEvent> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.meta.business.cloudbridge.service.pipeline.MultiDestPublisher
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+  Could not resolve type clashes
+publish$suspendImpl(com.meta.business.cloudbridge.service.pipeline.MultiDestPublisher java.util.List<com.facebook.business.cloudbridge.service.eventbridge.data.ProcessableEvent> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.service.eventbridge.pipeline.DataSinkHandler
+----------------------------
+
+consume(com.facebook.business.cloudbridge.service.eventbridge.pipeline.DataSinkHandler com.facebook.business.pipeline.api.vos.PipelineDataRequestVO kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code

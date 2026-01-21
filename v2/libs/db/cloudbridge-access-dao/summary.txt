@@ -1,0 +1,114 @@
+Summary for /Users/kieranclaessens/sgw-pentest-prep/capig_2_4_0_jars/cloudbridge-access-dao.jar
+Decompiled with CFR 0.152
+
+
+com.facebook.business.cloudbridge.config.access.user.UserAccessDaoImpl
+----------------------------
+
+getAll(kotlin.coroutines.Continuation<? super java.util.List<? extends com.facebook.business.cloudbridge.datamodels.user.User>> )
+  Unable to fully structure code
+  Could not resolve type clashes
+getByPage(int java.lang.String kotlin.coroutines.Continuation<? super java.util.List<? extends com.facebook.business.cloudbridge.datamodels.user.User>> )
+  Unable to fully structure code
+  Could not resolve type clashes
+getById(java.io.Serializable kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.datamodels.user.User> )
+  Unable to fully structure code
+  Could not resolve type clashes
+insert(com.facebook.business.cloudbridge.datamodels.user.User kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+  Could not resolve type clashes
+delete(com.facebook.business.cloudbridge.datamodels.user.User kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.facebook.business.cloudbridge.config.access.tenant.TenantAccessDaoImpl
+----------------------------
+
+getAllPartnerAllowedTenants(kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.datamodel.tenant.Tenant>> )
+  Unable to fully structure code
+  Could not resolve type clashes
+getAllPartnerAllowedTenantIds(kotlin.coroutines.Continuation<? super java.util.List<java.lang.String>> )
+  Unable to fully structure code
+  Could not resolve type clashes
+getAllTenantIds(kotlin.coroutines.Continuation<? super java.util.List<java.lang.String>> )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+getAll(kotlin.coroutines.Continuation<? super java.util.List<? extends com.facebook.business.cloudbridge.datamodels.tenant.Tenant>> )
+  Unable to fully structure code
+  Could not resolve type clashes
+getById(java.io.Serializable kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.datamodels.tenant.Tenant> )
+  Unable to fully structure code
+  Could not resolve type clashes
+insert(com.facebook.business.cloudbridge.datamodels.tenant.Tenant kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+  Could not resolve type clashes
+delete(com.facebook.business.cloudbridge.datamodels.tenant.Tenant kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+  Could not resolve type clashes
+getAfterCursor(int int java.lang.String java.lang.String java.lang.String boolean kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.datamodel.tenant.Tenant>> )
+  Unable to fully structure code
+  Could not resolve type clashes
+getAfterCursor(int java.lang.String java.lang.String boolean kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.common.EntityPage<com.facebook.business.cloudbridge.datamodel.tenant.Tenant>> )
+  Loose catch block
+invoke(com.facebook.business.cloudbridge.config.access.tenant.TenantValue )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.facebook.business.cloudbridge.config.access.tenant.TenantAccessDaoCacheWrapperImpl
+----------------------------
+
+loadInitialCache(kotlin.coroutines.Continuation<? super java.util.concurrent.ConcurrentMap<java.lang.String, com.facebook.business.cloudbridge.datamodels.tenant.Tenant>> )
+  Unable to fully structure code
+getByIdFast(java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.datamodels.tenant.Tenant> )
+  Unable to fully structure code
+getAllFast(kotlin.coroutines.Continuation<? super java.util.List<? extends com.facebook.business.cloudbridge.datamodels.tenant.Tenant>> )
+  Unable to fully structure code
+getCountFast(kotlin.coroutines.Continuation<? super java.lang.Integer> )
+  Unable to fully structure code
+applyChangelog(java.lang.String java.lang.String java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.config.access.pipelinehealth.PipelineHealthMetricsDaoImpl
+----------------------------
+
+upsertMetrics(java.lang.String com.facebook.business.cloudbridge.storage.config.dataobjects.PipelineHealthMetricsConfig kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.config.access.dataset.health.DataSetHealthCheckAccessDaoImpl
+----------------------------
+
+getAll(kotlin.coroutines.Continuation<? super java.util.List<? extends com.facebook.business.cloudbridge.datamodels.healthcheck.DataSetHealthCheck>> )
+  Unable to fully structure code
+  Could not resolve type clashes
+getAllForTenant(java.lang.String kotlin.coroutines.Continuation<? super java.util.List<? extends com.facebook.business.cloudbridge.datamodels.healthcheck.DataSetHealthCheck>> )
+  Unable to fully structure code
+  Could not resolve type clashes
+saveOrUpdateAll(java.util.List<? extends com.facebook.business.cloudbridge.datamodels.healthcheck.DataSetHealthCheck> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+saveOrUpdate(com.facebook.business.cloudbridge.datamodels.healthcheck.DataSetHealthCheck kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.facebook.business.cloudbridge.config.access.cache.ConfigImageDaoImpl
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+configImage(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.dao.cache.ConfigImage> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.config.access.BaseAccessDao
+----------------------------
+
+getTotalCount$suspendImpl(com.facebook.business.cloudbridge.config.access.BaseAccessDao<T> java.lang.String kotlin.coroutines.Continuation<? super java.lang.Long> )
+  Unable to fully structure code
+getByIds$suspendImpl(com.facebook.business.cloudbridge.config.access.BaseAccessDao<T> java.util.Collection<? extends java.io.Serializable> kotlin.coroutines.Continuation<? super java.util.List<? extends T>> )
+  Unable to fully structure code

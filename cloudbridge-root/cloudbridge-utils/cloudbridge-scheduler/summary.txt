@@ -1,0 +1,11 @@
+Summary for /Users/kieranclaessens/sgw-pentest-prep/capig_2_4_0_jars/cloudbridge-scheduler.jar
+Decompiled with CFR 0.152
+
+
+com.facebook.business.cloudbridge.SchedulerTriggerHandler
+----------------------------
+
+triggerTask(com.facebook.business.cloudbridge.infra.solutions.BuiltinSolution java.util.List<com.facebook.business.cloudbridge.scheduler.task.SchedulerTask> int kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+triggerTaskEndpoint(java.lang.String java.lang.String io.vertx.ext.web.client.WebClient kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [8[CASE], 5[SWITCH]], but top level block is 2[TRYBLOCK]

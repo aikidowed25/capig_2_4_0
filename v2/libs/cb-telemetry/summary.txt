@@ -1,0 +1,238 @@
+Summary for /Users/kieranclaessens/sgw-pentest-prep/capig_2_4_0_jars/cb-telemetry.jar
+Decompiled with CFR 0.152
+
+
+com.facebook.business.cloudbridge.cb.telemetry.impl.providers.onebox.NodeResourceMetricsProvider
+----------------------------
+
+getMetrics(kotlin.coroutines.Continuation<? super io.vertx.core.json.JsonObject> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.cb.telemetry.impl.providers.lcs.ServiceResouceMetricsProvider
+----------------------------
+
+getMetrics(kotlin.coroutines.Continuation<? super io.vertx.core.json.JsonObject> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.cb.telemetry.impl.providers.k8s.K8sCertExpireTimeMetricsProvider
+----------------------------
+
+getMetrics(kotlin.coroutines.Continuation<? super io.vertx.core.json.JsonObject> )
+  Unable to fully structure code
+getHostSvcCertExpiryTimeImpl(kotlin.coroutines.Continuation<? super java.lang.Long> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.cb.telemetry.impl.providers.k8s.HelmMetricsProvider
+----------------------------
+
+getMetrics(kotlin.coroutines.Continuation<? super io.vertx.core.json.JsonObject> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.cb.telemetry.impl.providers.gcp.GKELoadBalancerMetricsProvider
+----------------------------
+
+getMetrics(kotlin.coroutines.Continuation<? super io.vertx.core.json.JsonObject> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.cb.telemetry.impl.providers.gcp.GCPCloudBuildMetricsProvider
+----------------------------
+
+getCloudBuildTopic(kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+getMetrics(kotlin.coroutines.Continuation<? super io.vertx.core.json.JsonObject> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.cb.telemetry.impl.providers.events.ProducerEventCountProvider
+----------------------------
+
+getMetrics(kotlin.coroutines.Continuation<? super io.vertx.core.json.JsonObject> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.cb.telemetry.impl.providers.events.EventPublishErrorCodeProvider
+----------------------------
+
+getMetrics(kotlin.coroutines.Continuation<? super io.vertx.core.json.JsonObject> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.cb.telemetry.impl.providers.events.EventProviderListSelector
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.cb.telemetry.impl.providers.events.EventCountProvider
+----------------------------
+
+getMetrics(kotlin.coroutines.Continuation<? super io.vertx.core.json.JsonObject> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.cb.telemetry.impl.providers.events.EventBreakdownProvider
+----------------------------
+
+getMetrics(kotlin.coroutines.Continuation<? super io.vertx.core.json.JsonObject> )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.facebook.business.cloudbridge.cb.telemetry.impl.providers.events.AhpEventSourceAndDestinationCountProvider
+----------------------------
+
+getTenantIds(kotlin.coroutines.Continuation<? super java.util.List<java.lang.String>> )
+  Unable to fully structure code
+getPipelines(java.lang.String kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.cb.telemetry.impl.providers.events.PipelineIndexDTO>> )
+  Unable to fully structure code
+  Could not resolve type clashes
+getMetrics(kotlin.coroutines.Continuation<? super io.vertx.core.json.JsonObject> )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.facebook.business.cloudbridge.cb.telemetry.impl.providers.events.AhpEventCountProvider
+----------------------------
+
+getMetrics(kotlin.coroutines.Continuation<? super io.vertx.core.json.JsonObject> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.cb.telemetry.impl.providers.common.ScalingConfigProvider
+----------------------------
+
+getMetrics(kotlin.coroutines.Continuation<? super io.vertx.core.json.JsonObject> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.cb.telemetry.impl.providers.common.SMTPMetricsProvider
+----------------------------
+
+getMetrics(kotlin.coroutines.Continuation<? super io.vertx.core.json.JsonObject> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.cb.telemetry.impl.providers.common.PeakQPSProvider
+----------------------------
+
+getMetrics(kotlin.coroutines.Continuation<? super io.vertx.core.json.JsonObject> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.cb.telemetry.impl.providers.common.OnboardMetricsProvider
+----------------------------
+
+getMetrics(kotlin.coroutines.Continuation<? super io.vertx.core.json.JsonObject> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.cb.telemetry.impl.providers.common.HostUrlMetricsProvider
+----------------------------
+
+getMetrics(kotlin.coroutines.Continuation<? super io.vertx.core.json.JsonObject> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.cb.telemetry.impl.providers.common.FeatureMigrationProvider
+----------------------------
+
+getMetrics(kotlin.coroutines.Continuation<? super io.vertx.core.json.JsonObject> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.cb.telemetry.impl.providers.common.FeatureFlagsEnabledProvider
+----------------------------
+
+getMetrics(kotlin.coroutines.Continuation<? super io.vertx.core.json.JsonObject> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.cb.telemetry.impl.providers.common.DomainMetricsProvider
+----------------------------
+
+getMetrics(kotlin.coroutines.Continuation<? super io.vertx.core.json.JsonObject> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.cb.telemetry.impl.providers.common.CostMetricProvider
+----------------------------
+
+getMetrics(kotlin.coroutines.Continuation<? super io.vertx.core.json.JsonObject> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.cb.telemetry.impl.providers.common.CloudflareMetricsProvider
+----------------------------
+
+getMetrics(kotlin.coroutines.Continuation<? super io.vertx.core.json.JsonObject> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.cb.telemetry.impl.providers.common.AutomaticSoftwareUpdateEnabledMetricsProvider
+----------------------------
+
+getMetrics(kotlin.coroutines.Continuation<? super io.vertx.core.json.JsonObject> )
+  Unable to fully structure code
+getSubscriptionEntryForSolutionType(com.facebook.business.cloudbridge.infra.solutions.BuiltinSolutionType kotlin.coroutines.Continuation<? super kotlin.Pair<java.lang.String, java.lang.Boolean>> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.cb.telemetry.impl.providers.common.AddonSolutionsProvider
+----------------------------
+
+getMetrics(kotlin.coroutines.Continuation<? super io.vertx.core.json.JsonObject> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.cb.telemetry.impl.infraProviderLists.EKSMetricsProviderList
+----------------------------
+
+getProviders(java.util.List<? extends com.facebook.business.cloudbridge.cb.telemetry.MetricsProvider> kotlin.coroutines.Continuation<? super java.util.List<? extends com.facebook.business.cloudbridge.cb.telemetry.MetricsProvider>> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.cb.telemetry.impl.drivers.ServiceMetricDriver
+----------------------------
+
+serviceMetrics(kotlin.coroutines.Continuation<? super java.util.Map<java.lang.String, com.facebook.business.cloudbridge.cb.telemetry.TelemetryServiceResourceMetrics>> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.cb.telemetry.impl.drivers.IngressCertificateInsightDriver
+----------------------------
+
+getActivationStatus()
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.cb.telemetry.impl.drivers.HelmMetricsInsightDriver
+----------------------------
+
+getAllHelmStatusMetric(kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.cb.telemetry.HelmReleaseModel>> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.cb.telemetry.impl.containerlogs.K8sContainerLogService
+----------------------------
+
+emit(T kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+getContainerLogs(io.fabric8.kubernetes.api.model.Pod io.fabric8.kubernetes.api.model.Container kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.cb.telemetry.ContainerLogModel> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.cb.telemetry.impl.containerlogs.AppRunnerContainerLogService
+----------------------------
+
+getLogs(kotlin.coroutines.Continuation<? super kotlinx.coroutines.flow.Flow<com.facebook.business.cloudbridge.cb.telemetry.ContainerLogModel>> )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code

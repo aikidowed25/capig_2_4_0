@@ -1,0 +1,26 @@
+Summary for /Users/kieranclaessens/sgw-pentest-prep/capig_2_4_0_jars/cb-budget.jar
+Decompiled with CFR 0.152
+
+
+com.facebook.business.cloudbridge.budget.impl.aws.AWSCostService
+----------------------------
+
+getTotalCost(kotlin.coroutines.Continuation<? super java.lang.Double> )
+  Unable to fully structure code
+getProjectedCost(kotlin.coroutines.Continuation<? super java.lang.Double> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.budget.impl.aws.AWSBudgetService
+----------------------------
+
+setBudgetLimit(double kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.budget.BudgetResult> )
+  Unable to fully structure code
+getAlertLimits(kotlin.coroutines.Continuation<? super java.util.List<java.lang.Double>> )
+  Unable to fully structure code
+setAlertLimits(java.util.List<java.lang.String> double double kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.budget.BudgetResult> )
+  Unable to fully structure code
+getAllBudgetAlertEmails(kotlin.coroutines.Continuation<? super java.util.List<java.lang.String>> )
+  Unable to fully structure code
+getBudgetNotification(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.budget.BudgetNotification> )
+  Unable to fully structure code

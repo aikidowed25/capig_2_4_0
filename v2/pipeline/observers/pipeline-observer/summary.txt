@@ -1,0 +1,25 @@
+Summary for /Users/kieranclaessens/sgw-pentest-prep/capig_2_4_0_jars/pipeline-observer.jar
+Decompiled with CFR 0.152
+
+
+com.meta.business.cloudbridge.pipeline.observers.TestEventsObserver
+----------------------------
+
+observe(com.facebook.business.pipeline.api.vos.PipelineDataRequestVO kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+observeEvent(java.lang.String java.lang.String com.facebook.business.cloudbridge.service.eventbridge.data.ServerSideEvent kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.meta.business.cloudbridge.pipeline.observers.SDKVersionUpdateObserver
+----------------------------
+
+observe(com.facebook.business.pipeline.api.vos.PipelineDataRequestVO kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.meta.business.cloudbridge.pipeline.observers.PixelSdkProfilingDataObserver
+----------------------------
+
+observe(com.facebook.business.pipeline.api.vos.PipelineDataRequestVO kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code

@@ -1,0 +1,20 @@
+Summary for /Users/kieranclaessens/sgw-pentest-prep/capig_2_4_0_jars/cloudbridge-graphql.jar
+Decompiled with CFR 0.152
+
+
+com.facebook.business.cloudbridge.graphql.controlplane.auth.AuthorizationHandler
+----------------------------
+
+handleMigrationAuth(graphql.schema.DataFetchingEnvironment kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+getRoleAction(java.lang.String )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.graphql.controlplane.ControlPlaneGraphQL
+----------------------------
+
+build(kotlin.coroutines.Continuation<? super graphql.GraphQL> )
+  Unable to fully structure code
+buildTypeRegistry(kotlin.coroutines.Continuation<? super graphql.schema.idl.TypeDefinitionRegistry> )
+  Unable to fully structure code

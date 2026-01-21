@@ -1,0 +1,34 @@
+Summary for /Users/kieranclaessens/sgw-pentest-prep/capig_2_4_0_jars/cb-event-metrics.jar
+Decompiled with CFR 0.152
+
+
+com.facebook.business.cloudbridge.eventMetrics.eventMetricsCollection.GkeEventMetricsCollectionService
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+collectMetricsFromSinglePod(io.fabric8.kubernetes.api.model.Pod java.lang.String java.lang.String kotlin.jvm.functions.Function1<? super io.vertx.core.json.JsonArray, ? extends java.util.List<? extends T>> kotlin.coroutines.Continuation<? super java.util.List<? extends T>> )
+  Unable to fully structure code
+getEventNameCounterFromPod(io.fabric8.kubernetes.api.model.Pod kotlin.coroutines.Continuation<? super java.util.Map<java.lang.String, java.lang.Integer>> )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+getApiKey(kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.eventMetrics.EventMetricsServiceImpl
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+saveEventDomainMetricsForDataId(java.lang.String java.lang.String com.facebook.business.cloudbridge.storage.config.dataobjects.DomainMetricsConfig kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+sendHighVolumeMetricsTelemetry(java.util.Set<java.lang.String> java.util.Set<java.lang.String> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code

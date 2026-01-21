@@ -1,0 +1,125 @@
+Summary for /Users/kieranclaessens/sgw-pentest-prep/capig_2_4_0_jars/cb-meters.jar
+Decompiled with CFR 0.152
+
+
+com.facebook.business.cloudbridge.metricsAggregators.prometheus.queries.PrometheusQueriesImp
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.metricsAggregators.prometheus.client.PrometheusClientK8S
+----------------------------
+
+queryPrometheus(java.lang.String java.lang.Class<T> kotlin.coroutines.Continuation<? super T> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.metricsAggregators.prometheus.client.PrometheusClientGCP
+----------------------------
+
+queryPrometheus(java.lang.String java.lang.Class<T> kotlin.coroutines.Continuation<? super T> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.metricsAggregators.prometheus.client.PrometheusClientCacheWrapper
+----------------------------
+
+queryRangeVector(java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.metricsAggregators.data.RangeVectorResponse> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.metricsAggregators.prometheus.client.PrometheusClientAMP
+----------------------------
+
+queryPrometheus(java.lang.String java.lang.Class<T> kotlin.coroutines.Continuation<? super T> )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.facebook.business.cloudbridge.metricsAggregators.prometheus.PrometheusMetricsAggregator
+----------------------------
+
+fetchCountsByPixelsAndCategories(java.util.Set<java.lang.String> java.util.Set<java.lang.String> int long kotlin.coroutines.Continuation<? super java.util.Map<java.lang.String, ? extends java.util.Map<java.lang.String, com.facebook.business.cloudbridge.metricsAggregators.data.EventCounter>>> )
+  Unable to fully structure code
+fetchDataUsage(int long java.util.Set<java.lang.String> kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.metricsAggregators.data.MetricsResponse> )
+  Unable to fully structure code
+fetchRawLatestTimestampDataExternal(long kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.metricsAggregators.data.MetricsResponse> )
+  Unable to fully structure code
+fetchEventMetrics(java.util.List<java.lang.String> int long kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.metricsAggregators.data.EventMetricsSnapshot> )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+fetchTelemetryPublishErrorCodeSnapshot(java.util.List<java.lang.String> int long kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.metricsAggregators.data.TelemetryPublishErrorCodeSnapshot> )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+  Could not resolve type clashes
+fetchTelemetryDomainSnapshot(java.util.Set<java.lang.String> int long kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.metricsAggregators.data.TelemetryDomainSnapshot> )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+fetchEventMetricsPerPixel(java.util.List<java.lang.String> int long kotlin.coroutines.Continuation<? super java.util.Map<java.lang.String, com.facebook.business.cloudbridge.metricsAggregators.data.EventMetricsSnapshot>> )
+  Unable to fully structure code
+fetchCloudbridgeMetrics(int long kotlin.coroutines.Continuation<? super java.util.Map<java.lang.String, java.lang.String>> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.metricsAggregators.inMemory.InMemoryMetricsAggregator
+----------------------------
+
+fetchEventMetricsPerPixel(java.util.List<java.lang.String> int long kotlin.coroutines.Continuation<? super java.util.Map<java.lang.String, com.facebook.business.cloudbridge.metricsAggregators.data.EventMetricsSnapshot>> )
+  Unable to fully structure code

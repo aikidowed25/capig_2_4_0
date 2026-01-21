@@ -1,0 +1,25 @@
+Summary for /Users/kieranclaessens/sgw-pentest-prep/capig_2_4_0_jars/infra-solutions-api.jar
+Decompiled with CFR 0.152
+
+
+com.facebook.business.cloudbridge.infra.solutions.updates.impl.SolutionVersionsResolverBase
+----------------------------
+
+getInstalledVersions$suspendImpl(com.facebook.business.cloudbridge.infra.solutions.updates.impl.SolutionVersionsResolverBase com.facebook.business.cloudbridge.infra.solutions.BuiltinSolution kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.infra.solutions.BuiltinSolutionVersion>> )
+  Unable to fully structure code
+getVersions$suspendImpl(com.facebook.business.cloudbridge.infra.solutions.updates.impl.SolutionVersionsResolverBase com.facebook.business.cloudbridge.infra.solutions.BuiltinSolution kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.infra.solutions.updates.SolutionVersions> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.infra.solutions.updates.SolutionVersionsResolver
+----------------------------
+
+hasPendingUpdateVersion(com.facebook.business.cloudbridge.infra.solutions.updates.SolutionVersionsResolver com.facebook.business.cloudbridge.infra.solutions.BuiltinSolution kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.infra.solutions.AddonSolutionsInstallation
+----------------------------
+
+isSolutionInstallable(com.facebook.business.cloudbridge.infra.solutions.AddonSolutionsInstallation java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code

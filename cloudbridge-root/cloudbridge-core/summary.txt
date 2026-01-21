@@ -1,0 +1,25 @@
+Summary for /Users/kieranclaessens/sgw-pentest-prep/capig_2_4_0_jars/cloudbridge-core.jar
+Decompiled with CFR 0.152
+
+
+com.facebook.business.cloudbridge.util.EnhanceAdvancedMatchingUtil
+----------------------------
+
+getEventEnrichmentDTO(java.lang.String java.lang.Boolean kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.util.EventEnrichmentDTO> )
+  Unable to fully structure code
+getSendFBLoginIDDTO(java.lang.String java.lang.Boolean kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.util.SendFBLoginIDDTO> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.logging.CloudbridgeLogLevelVerticle
+----------------------------
+
+start(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.graphql.fetchers.FeatureFlagQuery
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code

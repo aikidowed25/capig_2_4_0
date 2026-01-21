@@ -1,0 +1,11 @@
+Summary for /Users/kieranclaessens/sgw-pentest-prep/capig_2_4_0_jars/cb-web-detect.jar
+Decompiled with CFR 0.152
+
+
+com.facebook.business.cloudbridge.webdetect.WebDetector
+----------------------------
+
+detectInstalledPixel(java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+detectPartnerAgent(java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.webdetect.WebDetector$Companion$CMSPlatform> )
+  Unable to fully structure code

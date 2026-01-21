@@ -1,0 +1,158 @@
+Summary for /Users/kieranclaessens/sgw-pentest-prep/capig_2_4_0_jars/cb-autoscale.jar
+Decompiled with CFR 0.152
+
+
+com.facebook.business.cloudbridge.autoscale.impl.lcs.LCSScalingManager
+----------------------------
+
+updateCapigReplicas(int kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+updateHubReplicas(int kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.autoscale.impl.lcs.LCSRateBasedAutoscale
+----------------------------
+
+getRateLimit(kotlin.coroutines.Continuation<? super java.lang.Integer> )
+  Unable to fully structure code
+setRateLimit(int kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.autoscale.RateBasedAutoscale$Result> )
+  Unable to fully structure code
+reconcile(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.autoscale.impl.lcs.LCSQPSService
+----------------------------
+
+getPeakQPSMetric(java.time.Instant kotlin.coroutines.Continuation<? super java.lang.Float> )
+  Unable to fully structure code
+getPeakQPSQuery(kotlin.coroutines.Continuation<? super software.amazon.awssdk.services.cloudwatch.model.MetricDataQuery> )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.facebook.business.cloudbridge.autoscale.impl.lcs.LCSDataPipelineBasedAutoscale
+----------------------------
+
+getDataPipelineLimit(kotlin.coroutines.Continuation<? super java.lang.Integer> )
+  Unable to fully structure code
+setDataPipelineLimit(int kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.autoscale.DataPipelineBasedAutoscale$Result> )
+  Unable to fully structure code
+reconcile(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.autoscale.impl.lcs.AppRunnerClusterAutoscaleService
+----------------------------
+
+getAutoScalingConfiguration(java.lang.String kotlin.coroutines.Continuation<? super software.amazon.awssdk.services.apprunner.model.AutoScalingConfigurationSummary> )
+  Unable to fully structure code
+waitForServiceIsReady(java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+cleanupPreviousAutoScalingConfigurationRevision(software.amazon.awssdk.services.apprunner.model.AutoScalingConfigurationSummary kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+checkCurrentAutoScalingConfiguration(software.amazon.awssdk.services.apprunner.model.AutoScalingConfigurationSummary java.lang.Integer java.lang.Integer kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.autoscale.impl.gcp.GKEScalingManager
+----------------------------
+
+updateCPULimitAndHPA(int kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [6[SWITCH], 10[CASE]], but top level block is 3[TRYBLOCK]
+updateHubCPULimitAndHPA(int boolean kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.autoscale.impl.gcp.GKERateBasedAutoscale
+----------------------------
+
+getRateLimit(kotlin.coroutines.Continuation<? super java.lang.Integer> )
+  Unable to fully structure code
+setRateLimit(int kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.autoscale.RateBasedAutoscale$Result> )
+  Unable to fully structure code
+reconcile(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.autoscale.impl.gcp.GKEQPSService
+----------------------------
+
+queryGCPMonitoring(java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.autoscale.LoadBalancerResponse> )
+  Unable to fully structure code
+getPeakEventQPS(java.time.Duration kotlin.coroutines.Continuation<? super java.lang.Float> )
+  Unable to fully structure code
+getQPSandStatusCodePerEndpoint(kotlin.coroutines.Continuation<? super java.util.Map<java.lang.String, ? extends java.util.Map<java.lang.String, java.lang.Float>>> )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.facebook.business.cloudbridge.autoscale.impl.gcp.GKEDataPipelineBasedAutoscale
+----------------------------
+
+getDataPipelineLimit(kotlin.coroutines.Continuation<? super java.lang.Integer> )
+  Unable to fully structure code
+setDataPipelineLimit(int kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.autoscale.DataPipelineBasedAutoscale$Result> )
+  Unable to fully structure code
+reconcile(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.autoscale.impl.eks.EKSScalingManager
+----------------------------
+
+updateByQPS(int kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+updateByDataPipelineLimit(int kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.autoscale.impl.eks.EKSRateBasedAutoscale
+----------------------------
+
+getRateLimit(kotlin.coroutines.Continuation<? super java.lang.Integer> )
+  Unable to fully structure code
+setRateLimit(int kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.autoscale.RateBasedAutoscale$Result> )
+  Unable to fully structure code
+reconcile(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.autoscale.impl.eks.EKSNodeBasedAutoscale
+----------------------------
+
+updateScaleInProtection(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+applyScaleInProtection(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+getMinAndMaxInstanceLimits(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.autoscale.NodeBasedAutoscale$AutoscaleLimits> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.autoscale.impl.eks.EKSDataPipelineBasedAutoscale
+----------------------------
+
+getDataPipelineLimit(kotlin.coroutines.Continuation<? super java.lang.Integer> )
+  Unable to fully structure code
+setDataPipelineLimit(int kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.autoscale.DataPipelineBasedAutoscale$Result> )
+  Unable to fully structure code
+reconcile(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.autoscale.impl.eks.EKSClientWrapper
+----------------------------
+
+getMinAndMaxInstanceLimits(java.lang.String kotlin.coroutines.Continuation<? super int[]> )
+  Unable to fully structure code
+getCurrentInstances(java.lang.String kotlin.coroutines.Continuation<? super int[]> )
+  Unable to fully structure code
+getInstancesCount(software.amazon.awssdk.services.eks.model.Nodegroup kotlin.coroutines.Continuation<? super java.lang.Integer> )
+  Unable to fully structure code
+updateMinAndMaxInstancesInASG(java.lang.String int kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+getUpdateStatus(java.lang.String java.lang.String java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code

@@ -1,0 +1,12 @@
+Summary for /Users/kieranclaessens/sgw-pentest-prep/capig_2_4_0_jars/event-filter-processor.jar
+Decompiled with CFR 0.152
+
+
+com.meta.business.cloudbridge.dataplane.processors.PipelineServiceEventFilterProcessor
+----------------------------
+
+process$suspendImpl(com.meta.business.cloudbridge.dataplane.processors.PipelineServiceEventFilterProcessor com.facebook.business.pipeline.api.vos.PipelineDataRequestVO kotlin.coroutines.Continuation<? super com.facebook.business.pipeline.api.vos.PipelineDataRequestVO> )
+  Unable to fully structure code
+processEvent(java.lang.String com.facebook.business.cloudbridge.service.eventbridge.data.ServerSideEvent com.meta.business.cloudbridge.dataplane.processors.FilterParametersConfig kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.service.eventbridge.data.ServerSideEvent> )
+  Unable to fully structure code
+  Could not resolve type clashes

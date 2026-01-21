@@ -1,0 +1,39 @@
+Summary for /Users/kieranclaessens/sgw-pentest-prep/capig_2_4_0_jars/cb-cdn.jar
+Decompiled with CFR 0.152
+
+
+com.facebook.business.cloudbridge.cdn.WrapperCDNService
+----------------------------
+
+invalidateCDN(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.cdn.CDNInvalidationResult> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.cdn.LCSCDNService
+----------------------------
+
+invalidateCDN(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.cdn.CDNInvalidationResult> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.cdn.IndependentPixelVersionUpdateHandler
+----------------------------
+
+run(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.scheduler.task.SchedulerTaskResult> )
+  Unable to fully structure code
+handleIndependentPixelVersionUpdate(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.cdn.EKSCDNService
+----------------------------
+
+invalidateCDN(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.cdn.CDNInvalidationResult> )
+  Unable to fully structure code
+
+
+com.facebook.business.cloudbridge.cdn.CloudflareCDNService
+----------------------------
+
+invalidateCDN(kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.cdn.CDNInvalidationResult> )
+  Unable to fully structure code

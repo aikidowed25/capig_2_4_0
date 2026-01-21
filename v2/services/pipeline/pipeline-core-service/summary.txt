@@ -1,0 +1,61 @@
+Summary for /Users/kieranclaessens/sgw-pentest-prep/capig_2_4_0_jars/pipeline-core-service.jar
+Decompiled with CFR 0.152
+
+
+com.meta.business.pipeline.core.plugin.processor.PltvFileProcessor
+----------------------------
+
+processWithConfig(com.facebook.business.pipeline.api.vos.PipelineDataRequestVO java.lang.String kotlin.coroutines.Continuation<? super com.facebook.business.pipeline.api.vos.PipelineDataRequestVO> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [1[CASE]], but top level block is 6[SWITCH]
+
+
+com.meta.business.pipeline.core.SourcePluginProcessorService
+----------------------------
+
+executeWithProcessors(com.facebook.business.pipeline.api.vos.PipelineDataRequestVO kotlin.coroutines.Continuation<? super com.facebook.business.pipeline.api.vos.PipelineDataRequestVO> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [0[TRYBLOCK]], but top level block is 7[WHILELOOP]
+
+
+com.meta.business.pipeline.core.ShutdownManager
+----------------------------
+
+shutdownAll(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.meta.business.pipeline.core.PipelineService
+----------------------------
+
+emit(com.facebook.business.pipeline.api.vos.PipelineDataRequestVO kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+emit(java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+stop(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.meta.business.pipeline.core.PipelineDispatcherImpl
+----------------------------
+
+dispatch(com.facebook.business.pipeline.api.vos.PipelineDataRequestVO kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+  Could not resolve type clashes
+handleDispatch(com.facebook.business.pipeline.api.vos.PipelineDataRequestVO kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [1[TRYBLOCK]], but top level block is 9[WHILELOOP]
+fetchPipelinesForDataSource(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super java.util.List<com.facebook.business.cloudbridge.storage.config.dataobjects.PipelineConfig>> )
+  Unable to fully structure code
+processPipeline(com.facebook.business.pipeline.api.vos.PipelineDataRequestVO com.facebook.business.cloudbridge.storage.config.dataobjects.PipelineConfig kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.meta.business.pipeline.core.KotlinFlowBasedDataPipeline
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+processData(com.facebook.business.pipeline.api.vos.PipelineDataRequestVO kotlin.coroutines.Continuation<? super com.facebook.business.pipeline.api.vos.PipelineDataRequestVO> )
+  Unable to fully structure code

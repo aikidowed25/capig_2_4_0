@@ -1,0 +1,2 @@
+Summary for /Users/kieranclaessens/sgw-pentest-prep/capig_2_4_0_jars/custom-data.jar
+Decompiled with CFR 0.152

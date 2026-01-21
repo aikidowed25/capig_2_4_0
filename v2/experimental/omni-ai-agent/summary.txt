@@ -1,0 +1,41 @@
+Summary for /Users/kieranclaessens/sgw-pentest-prep/capig_2_4_0_jars/omni-ai-agent.jar
+Decompiled with CFR 0.152
+
+
+com.meta.business.ubaia.webhooks.PartnerDataWebhookHandler
+----------------------------
+
+handleCoro(io.vertx.ext.web.RoutingContext kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [1[TRYBLOCK]], but top level block is 10[WHILELOOP]
+handleSingleRequest(io.vertx.core.json.JsonObject kotlin.coroutines.Continuation<? super io.vertx.core.json.JsonObject> )
+  Unable to fully structure code
+
+
+com.meta.business.ubaia.routes.OmniAiAgentEndpointHandler
+----------------------------
+
+handleCoro(io.vertx.ext.web.RoutingContext kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.meta.business.ubaia.partners.MetaAIClient
+----------------------------
+
+initiateMessage(java.lang.String io.vertx.core.http.HttpServerRequest io.vertx.ext.web.RequestBody kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.meta.business.ubaia.partners.GenericPartnerClient
+----------------------------
+
+fetchData(io.vertx.core.json.JsonObject kotlin.coroutines.Continuation<? super io.vertx.ext.web.client.HttpResponse<io.vertx.core.buffer.Buffer>> )
+  Unable to fully structure code
+makeHttpRequest(java.lang.String java.lang.String java.lang.String io.vertx.core.buffer.Buffer com.facebook.business.cloudbridge.storage.config.dataobjects.OmniAiConnectorConfig kotlin.coroutines.Continuation<? super io.vertx.ext.web.client.HttpResponse<io.vertx.core.buffer.Buffer>> )
+  Unable to fully structure code
+
+
+com.meta.business.ubaia.chat.ZendeskMessageHandler
+----------------------------
+
+handleMessage(io.vertx.ext.web.RoutingContext kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code

@@ -1,0 +1,11 @@
+Summary for /Users/kieranclaessens/sgw-pentest-prep/capig_2_4_0_jars/cloudbridge-notifications.jar
+Decompiled with CFR 0.152
+
+
+com.facebook.business.cloudbridge.NotificationQueryEngine
+----------------------------
+
+getNotifications(com.facebook.business.cloudbridge.notification.NotificationFilter com.facebook.business.cloudbridge.common.PaginationInput io.vertx.ext.web.RoutingContext kotlin.coroutines.Continuation<? super com.facebook.business.cloudbridge.common.ConnectionDTO<com.facebook.business.cloudbridge.notification.NotificationDTO>> )
+  Unable to fully structure code
+canGetTenant(io.vertx.ext.web.RoutingContext com.facebook.business.cloudbridge.notification.NotificationFilter kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
